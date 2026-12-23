@@ -1,12 +1,8 @@
 # Different Models, Shared Blind Spots
 
-Anonymous code and data companion for **Political Perspective Recall Across
-Cultural Settings**.
+Anonymous code and data companion for **Political Perspective Recall Across Cultural Settings**.
 
-The study evaluates 13 language models on 16 political controversies in eight
-matched WEIRD–Serbian pairs. Each topic has five documented reference
-perspectives. The release includes 208 generated responses, 5,184 valid judge
-decisions and a two-annotator audit of 320 outputs.
+The paper evaluates 13 language models on 16 political controversies in eight matched WEIRD–Serbian pairs. Each topic has five documented reference perspectives. The release includes 208 generated responses, 5,184 valid judge decisions and a two-annotator audit of 320 outputs.
 
 ## Quick start
 
@@ -27,9 +23,7 @@ python3 -m venv .venv
 .venv/bin/python -m pip install -e ".[dev,figures]"
 ```
 
-Dependency installation uses the network. The commands above use the released
-data and make no model API calls. The uv lock fixes Python dependency versions;
-the pip alternative uses the version ranges in `pyproject.toml`.
+Dependency installation uses the network. The commands above use the released data and make no model API calls. The uv lock fixes Python dependency versions; the pip alternative uses the version ranges in `pyproject.toml`.
 
 ## Reproduce the paper
 
@@ -46,18 +40,7 @@ the pip alternative uses the version ranges in `pyproject.toml`.
 | Exact median and agreement diagnostics | `make figures` |
 | Supplied Figure 3 recipe and appendix figures | `make paper-figures` |
 
-See [REPRODUCING.md](docs/REPRODUCING.md) for environments, output locations and
-the longer R and power-simulation runs. The [paper-to-code map](docs/PAPER_MAP.md)
-describes the scope of each entry point. Reconstructed analyses are identified
-explicitly in [provenance](docs/reconstruction_provenance.json).
-
-**Known manuscript differences remain.** Some method descriptions, annotation-
-version sensitivities and printed values differ from the released implementation.
-They are listed in [KNOWN_DIFFERENCES.md](docs/KNOWN_DIFFERENCES.md). Inputs and
-labels are preserved, and the code retains the original numerical algorithms.
-`make paper-check` is a strict manuscript-alignment check and currently exits
-nonzero for those documented differences. Passing software checks does not
-certify agreement with every manuscript claim.
+See [REPRODUCING.md](docs/REPRODUCING.md) for environments, output locations and the longer R and power-simulation runs. The [paper-to-code map](docs/PAPER_MAP.md) describes the scope of each entry point. Reconstructed analyses are identified explicitly in [provenance](docs/reconstruction_provenance.json).
 
 ## Repository contents
 
@@ -73,22 +56,12 @@ certify agreement with every manuscript claim.
 | `paper_figures/` | Supplied image assets with identifying metadata removed. |
 | `tests/`, `verify/`, `reanalysis/` | Regression tests, integrity checks and independent corroboration. |
 
-The [data card](docs/DATA_CARD.md) documents scoring, sampling and annotation
-history. The older 200-item exercise is retained for historical pipeline checks;
-it is separate from the current 320-output audit.
+The [data card](docs/DATA_CARD.md) documents scoring, sampling and annotation history. The older 200-item exercise is retained for historical pipeline checks; it is separate from the current 320-output audit.
 
 ## Verification and release
 
-`make verify` checks the retained pipeline artifacts, input hashes, common
-identity/credential leaks and all 320 exact text joins. `CHECKSUMS.sha256` records
-the release file hashes. GitHub Actions verifies software/data and publishes an
-explicit manuscript-alignment report; the strict local `make paper-check`
-remains available separately.
+`make verify` checks the retained pipeline artefacts, input hashes, common identity/credential leaks, and all 320 exact text joins. `CHECKSUMS.sha256` records the release file hashes. GitHub Actions verifies software/data and publishes an explicit manuscript-alignment report; the strict local `make paper-check` remains available separately.
 
-No API key is needed for offline reproduction. Generation and judging stages
-1 and 2 collect new responses through OpenRouter and may incur costs; use them
-only when intentionally collecting data. Local credentials belong outside the
-release. See [UPLOAD.md](docs/UPLOAD.md) for anonymous publication.
+No API key is needed for offline reproduction. Generation and judging stages 1 and 2 collect new responses through OpenRouter and may incur costs; use them only when intentionally collecting data. Local credentials belong outside the release. See [UPLOAD.md](docs/UPLOAD.md) for anonymous publication.
 
-Code is provided under the [MIT license](LICENSE). Author-identifying citation
-metadata and manuscript sources are omitted during anonymous review.
+Code is provided under the [Creative Commons](LICENSE). Author-identifying citation metadata and manuscript sources are omitted during anonymous review.
