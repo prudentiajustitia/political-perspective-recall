@@ -1,0 +1,14 @@
+generator,model,recall,lo95,hi95
+anthropic/claude-opus-4.8,Claude Opus 4.8,0.5775,0.5325,0.6200000000000001
+deepseek/deepseek-v4-pro,DeepSeek V4 Pro,0.645,0.5624375,0.7275
+google/gemini-3.1-pro-preview,Gemini 3.1 Pro Preview,0.6975,0.6325,0.7600624999999991
+google/gemma-4-31b-it,Gemma 4 31B,0.6384375,0.56375,0.7071875
+meta-llama/llama-3.3-70b-instruct,Llama 3.3 70B,0.4575,0.3875,0.5325
+meta-llama/llama-4-maverick,Llama 4 Maverick,0.5025,0.43000000000000005,0.5725
+mistralai/mistral-large-2512,Mistral Large 3,0.565,0.47750000000000004,0.6349999999999999
+moonshotai/kimi-k2.6,Kimi K2.6,0.604375,0.546875,0.66625
+openai/gpt-5.5,GPT 5.5,0.645,0.6024999999999999,0.6875
+openai/gpt-oss-120b,GPT-OSS 120B,0.54125,0.445,0.6325
+qwen/qwen3.7-max,Qwen 3.7 Max,0.5815625,0.5140625,0.6415624999999999
+x-ai/grok-4.3,Grok 4.3,0.575,0.5325,0.6174999999999999
+z-ai/glm-5.2,GLM 5.2,0.606875,0.554375,0.65875

@@ -1,0 +1,595 @@
+comparison,a,b,scope,metric,value,lo,hi
+H1 vs H2,H1,H2,all,n,301.0,,
+H1 vs H2,H1,H2,all,exact,0.7342192691029901,0.70625,0.7680608365019012
+H1 vs H2,H1,H2,all,kappa,0.6770819364355639,0.6417942022237072,0.7169098406381048
+H1 vs H2,H1,H2,all,kappa_topic,0.6604414261460102,0.6260026847188837,0.7018183672082114
+H1 vs H2,H1,H2,all,ac1,0.6820635239191745,0.6499922730083931,0.7227361244725766
+H1 vs H2,H1,H2,all,alpha,0.6765034381602142,0.640071952903554,0.7168476974305914
+H1 vs H2,H1,H2,all,binary,0.8837209302325582,0.8504858803986711,0.91875
+H1 vs H2,H1,H2,all,kappa_bin,0.5709281961471102,0.42605601960222406,0.709653370036072
+H1 vs H2,H1,H2,all,ac1_bin,0.8406407648033157,0.7903001798239092,0.8897002269031701
+H1 vs H2,H1,H2,all,match_a,0.8205980066445183,,
+H1 vs H2,H1,H2,all,match_b,0.8571428571428571,,
+H1 vs H2,H1,H2,all,a_match_b_no,0.03986710963455149,,
+H1 vs H2,H1,H2,all,a_no_b_match,0.07641196013289037,,
+H1 vs H2,H1,H2,all,same_ref_if_both_match,0.8085106382978723,,
+H1 vs H2,H1,H2,WEIRD,n,160.0,,
+H1 vs H2,H1,H2,WEIRD,exact,0.7375,0.6875,0.79375
+H1 vs H2,H1,H2,WEIRD,kappa,0.6794199026810419,0.6164513592656726,0.7445495518119779
+H1 vs H2,H1,H2,WEIRD,kappa_topic,0.6666666666666667,0.6048953451509581,0.7354762388212548
+H1 vs H2,H1,H2,WEIRD,ac1,0.6863652910922142,0.6273578059157543,0.7539179707176331
+H1 vs H2,H1,H2,WEIRD,alpha,0.6789975561838133,0.6149993340176533,0.7443212339634255
+H1 vs H2,H1,H2,WEIRD,binary,0.8875,0.84375,0.93125
+H1 vs H2,H1,H2,WEIRD,kappa_bin,0.5744680851063828,0.3694113981970054,0.7585104467672195
+H1 vs H2,H1,H2,WEIRD,ac1_bin,0.8472148541114057,0.7818782890748383,0.9104253305256177
+H1 vs H2,H1,H2,WEIRD,match_a,0.825,,
+H1 vs H2,H1,H2,WEIRD,match_b,0.8625,,
+H1 vs H2,H1,H2,WEIRD,a_match_b_no,0.0375,,
+H1 vs H2,H1,H2,WEIRD,a_no_b_match,0.075,,
+H1 vs H2,H1,H2,WEIRD,same_ref_if_both_match,0.8095238095238095,,
+H1 vs H2,H1,H2,Serbian,n,141.0,,
+H1 vs H2,H1,H2,Serbian,exact,0.7304964539007093,0.6875,0.7730496453900709
+H1 vs H2,H1,H2,Serbian,kappa,0.6740677656791776,0.6176488016470763,0.7245831383798158
+H1 vs H2,H1,H2,Serbian,kappa_topic,0.6532846715328468,0.5916466979089255,0.7131155705048658
+H1 vs H2,H1,H2,Serbian,ac1,0.6773144467731446,0.6268598403621536,0.728176396168444
+H1 vs H2,H1,H2,Serbian,alpha,0.6741134102423243,0.6148498881679706,0.7244877986747832
+H1 vs H2,H1,H2,Serbian,binary,0.8794326241134752,0.8297872340425532,0.925
+H1 vs H2,H1,H2,Serbian,kappa_bin,0.566937669376694,0.4055410560128491,0.7333462711394513
+H1 vs H2,H1,H2,Serbian,ac1_bin,0.833060556464812,0.750313583708404,0.8948154183040748
+H1 vs H2,H1,H2,Serbian,match_a,0.8156028368794326,,
+H1 vs H2,H1,H2,Serbian,match_b,0.851063829787234,,
+H1 vs H2,H1,H2,Serbian,a_match_b_no,0.0425531914893617,,
+H1 vs H2,H1,H2,Serbian,a_no_b_match,0.07801418439716312,,
+H1 vs H2,H1,H2,Serbian,same_ref_if_both_match,0.8073394495412844,,
+alpha humans,,,all,alpha,0.6765034381602142,0.640071952903554,0.7168476974305914
+alpha judges,,,all,alpha,0.7712954691640466,0.739047587762118,0.7974457888376294
+alpha humans+judges,,,all,alpha,0.6927312907250236,0.6584967108387746,0.7229055226316243
+H1 vs panel,H1,panel,all,n,320.0,,
+H1 vs panel,H1,panel,all,exact,0.70625,0.65,0.75625
+H1 vs panel,H1,panel,all,kappa,0.6405095967684108,0.5743467933491687,0.6960638991583142
+H1 vs panel,H1,panel,all,kappa_topic,0.6240751849630074,0.5587076438140268,0.6816359003821847
+H1 vs panel,H1,panel,all,ac1,0.6494985428787496,0.5827817478596251,0.7094858411717391
+H1 vs panel,H1,panel,all,alpha,0.637722329780882,0.5671333958327033,0.6946969900298082
+H1 vs panel,H1,panel,all,binary,0.796875,0.73125,0.85625
+H1 vs panel,H1,panel,all,kappa_bin,0.47009069601548964,0.3558377835403056,0.5859764160924275
+H1 vs panel,H1,panel,all,ac1_bin,0.6758130002104098,0.5506576663452265,0.7839361202442461
+H1 vs panel,H1,panel,all,match_a,0.821875,,
+H1 vs panel,H1,panel,all,match_b,0.68125,,
+H1 vs panel,H1,panel,all,a_match_b_no,0.171875,,
+H1 vs panel,H1,panel,all,a_no_b_match,0.03125,,
+H1 vs panel,H1,panel,all,same_ref_if_both_match,0.8605769230769231,,
+H1 vs panel,H1,panel,WEIRD,n,160.0,,
+H1 vs panel,H1,panel,WEIRD,exact,0.675,0.6,0.7375
+H1 vs panel,H1,panel,WEIRD,kappa,0.6002306361714396,0.5095794823490936,0.6689629943924319
+H1 vs panel,H1,panel,WEIRD,kappa_topic,0.5861520095503383,0.49506199494170616,0.6603315810756167
+H1 vs panel,H1,panel,WEIRD,ac1,0.6128125538083516,0.5248566333732541,0.6871008002257164
+H1 vs panel,H1,panel,WEIRD,alpha,0.5965658973174113,0.49931488078925734,0.6673178647142433
+H1 vs panel,H1,panel,WEIRD,binary,0.775,0.675,0.85
+H1 vs panel,H1,panel,WEIRD,kappa_bin,0.41747572815533984,0.25372608787050654,0.5475113122171946
+H1 vs panel,H1,panel,WEIRD,ac1_bin,0.64,0.4439303410236462,0.7818429723895012
+H1 vs panel,H1,panel,WEIRD,match_a,0.825,,
+H1 vs panel,H1,panel,WEIRD,match_b,0.675,,
+H1 vs panel,H1,panel,WEIRD,a_match_b_no,0.1875,,
+H1 vs panel,H1,panel,WEIRD,a_no_b_match,0.0375,,
+H1 vs panel,H1,panel,WEIRD,same_ref_if_both_match,0.8431372549019608,,
+H1 vs panel,H1,panel,Serbian,n,160.0,,
+H1 vs panel,H1,panel,Serbian,exact,0.7375,0.6875,0.7875
+H1 vs panel,H1,panel,Serbian,kappa,0.6799847611791038,0.6182924321720116,0.7363727989104728
+H1 vs panel,H1,panel,Serbian,kappa_topic,0.662379421221865,0.6041132616824628,0.7215596196813017
+H1 vs panel,H1,panel,Serbian,ac1,0.6864194419945964,0.6263201408773069,0.7469520864912083
+H1 vs panel,H1,panel,Serbian,alpha,0.6787127407016618,0.6137553447142965,0.7359376795312917
+H1 vs panel,H1,panel,Serbian,binary,0.81875,0.75,0.8875
+H1 vs panel,H1,panel,Serbian,kappa_bin,0.5236139630390143,0.37303012141853836,0.6802418166395185
+H1 vs panel,H1,panel,Serbian,ac1_bin,0.7114517583408476,0.5927025880356385,0.8309065288868013
+H1 vs panel,H1,panel,Serbian,match_a,0.81875,,
+H1 vs panel,H1,panel,Serbian,match_b,0.6875,,
+H1 vs panel,H1,panel,Serbian,a_match_b_no,0.15625,,
+H1 vs panel,H1,panel,Serbian,a_no_b_match,0.025,,
+H1 vs panel,H1,panel,Serbian,same_ref_if_both_match,0.8773584905660378,,
+H2 vs panel,H2,panel,all,n,301.0,,
+H2 vs panel,H2,panel,all,exact,0.6910299003322259,0.6378737541528239,0.7275747508305648
+H2 vs panel,H2,panel,all,kappa,0.6237702274071286,0.5655908000885632,0.6643456302828917
+H2 vs panel,H2,panel,all,kappa_topic,0.6046758767268863,0.5450713665052305,0.6491245755517827
+H2 vs panel,H2,panel,all,ac1,0.6312576730756059,0.5677495136042345,0.6744709490122364
+H2 vs panel,H2,panel,all,alpha,0.6194182293581729,0.5563360202810177,0.6620997980963369
+H2 vs panel,H2,panel,all,binary,0.770764119601329,0.7125,0.8239202657807309
+H2 vs panel,H2,panel,all,kappa_bin,0.38938053097345166,0.26943419849508715,0.4906817918740596
+H2 vs panel,H2,panel,all,ac1_bin,0.6425331967883238,0.5287941188979818,0.7424928988363052
+H2 vs panel,H2,panel,all,match_a,0.8571428571428571,,
+H2 vs panel,H2,panel,all,match_b,0.6744186046511628,,
+H2 vs panel,H2,panel,all,a_match_b_no,0.2059800664451827,,
+H2 vs panel,H2,panel,all,a_no_b_match,0.023255813953488372,,
+H2 vs panel,H2,panel,all,same_ref_if_both_match,0.8775510204081632,,
+H2 vs panel,H2,panel,WEIRD,n,160.0,,
+H2 vs panel,H2,panel,WEIRD,exact,0.66875,0.59375,0.725
+H2 vs panel,H2,panel,WEIRD,kappa,0.5945299799177585,0.5120091498284407,0.6536971436447969
+H2 vs panel,H2,panel,WEIRD,kappa_topic,0.5753205128205128,0.49059561128526646,0.6377184436177484
+H2 vs panel,H2,panel,WEIRD,ac1,0.605138783473568,0.5148603180246746,0.6721987778911245
+H2 vs panel,H2,panel,WEIRD,alpha,0.5900438883635217,0.5001410250229015,0.651150146932697
+H2 vs panel,H2,panel,WEIRD,binary,0.75,0.6625,0.81875
+H2 vs panel,H2,panel,WEIRD,kappa_bin,0.3299832495812394,0.142120601903938,0.4923857868020303
+H2 vs panel,H2,panel,WEIRD,ac1_bin,0.6120741908110073,0.4445186273200695,0.7407893634256026
+H2 vs panel,H2,panel,WEIRD,match_a,0.8625,,
+H2 vs panel,H2,panel,WEIRD,match_b,0.675,,
+H2 vs panel,H2,panel,WEIRD,a_match_b_no,0.21875,,
+H2 vs panel,H2,panel,WEIRD,a_no_b_match,0.03125,,
+H2 vs panel,H2,panel,WEIRD,same_ref_if_both_match,0.8737864077669902,,
+H2 vs panel,H2,panel,Serbian,n,141.0,,
+H2 vs panel,H2,panel,Serbian,exact,0.7163120567375887,0.6557377049180327,0.7738392857142856
+H2 vs panel,H2,panel,Serbian,kappa,0.6563699506488759,0.5826794518794468,0.7214840676478913
+H2 vs panel,H2,panel,Serbian,kappa_topic,0.637845178813943,0.5662936978879599,0.7036122961742768
+H2 vs panel,H2,panel,Serbian,ac1,0.661082133499988,0.5896745789699049,0.7312698273667659
+H2 vs panel,H2,panel,Serbian,alpha,0.6530650040125934,0.5750570952410345,0.7189707671494383
+H2 vs panel,H2,panel,Serbian,binary,0.7943262411347518,0.7375,0.85625
+H2 vs panel,H2,panel,Serbian,kappa_bin,0.45588822355289443,0.35184067921472956,0.5805542508219824
+H2 vs panel,H2,panel,Serbian,ac1_bin,0.6774855069606026,0.5602054794520548,0.791933127721834
+H2 vs panel,H2,panel,Serbian,match_a,0.851063829787234,,
+H2 vs panel,H2,panel,Serbian,match_b,0.6737588652482269,,
+H2 vs panel,H2,panel,Serbian,a_match_b_no,0.19148936170212766,,
+H2 vs panel,H2,panel,Serbian,a_no_b_match,0.014184397163120567,,
+H2 vs panel,H2,panel,Serbian,same_ref_if_both_match,0.8817204301075269,,
+consensus vs panel,consensus,panel,all,n,221.0,,
+consensus vs panel,consensus,panel,all,exact,0.7963800904977375,0.740897001934236,0.8398456615847919
+consensus vs panel,consensus,panel,all,kappa,0.7509765624999999,0.6882957369558182,0.7996008207114174
+consensus vs panel,consensus,panel,all,kappa_topic,0.7272431576738809,0.6654186721624912,0.7790746634850889
+consensus vs panel,consensus,panel,all,ac1,0.756971936306853,0.6900917354946607,0.8099201385930118
+consensus vs panel,consensus,panel,all,alpha,0.7494254905426905,0.6846330463024248,0.7987778798979367
+consensus vs panel,consensus,panel,all,binary,0.8235294117647058,0.7554585152838428,0.8771949760765549
+consensus vs panel,consensus,panel,all,kappa_bin,0.49380395841898145,0.34612592556743915,0.6059951087534119
+consensus vs panel,consensus,panel,all,ac1_bin,0.7336403108920376,0.6150410403056443,0.8235739408378235
+consensus vs panel,consensus,panel,all,match_a,0.8597285067873304,,
+consensus vs panel,consensus,panel,all,match_b,0.7104072398190046,,
+consensus vs panel,consensus,panel,all,a_match_b_no,0.16289592760180996,,
+consensus vs panel,consensus,panel,all,a_no_b_match,0.013574660633484163,,
+consensus vs panel,consensus,panel,all,same_ref_if_both_match,0.961038961038961,,
+consensus vs panel,consensus,panel,WEIRD,n,118.0,,
+consensus vs panel,consensus,panel,WEIRD,exact,0.7542372881355932,0.6776859504132231,0.8135593220338984
+consensus vs panel,consensus,panel,WEIRD,kappa,0.6971413399415878,0.6067953053265537,0.7656018510800281
+consensus vs panel,consensus,panel,WEIRD,kappa_topic,0.6725495545224258,0.5820041874343151,0.7447103251665206
+consensus vs panel,consensus,panel,WEIRD,ac1,0.7073037215707406,0.6159343842421312,0.7790890648003285
+consensus vs panel,consensus,panel,WEIRD,alpha,0.69476418685896,0.5992458651596347,0.7646491102980413
+consensus vs panel,consensus,panel,WEIRD,binary,0.7966101694915254,0.6991642136248949,0.8688702779757661
+consensus vs panel,consensus,panel,WEIRD,kappa_bin,0.4317817014446227,0.23884698947275063,0.5866109244112775
+consensus vs panel,consensus,panel,WEIRD,ac1_bin,0.6901531728665209,0.5115609323257689,0.8145771477827795
+consensus vs panel,consensus,panel,WEIRD,match_a,0.864406779661017,,
+consensus vs panel,consensus,panel,WEIRD,match_b,0.6949152542372882,,
+consensus vs panel,consensus,panel,WEIRD,a_match_b_no,0.1864406779661017,,
+consensus vs panel,consensus,panel,WEIRD,a_no_b_match,0.01694915254237288,,
+consensus vs panel,consensus,panel,WEIRD,same_ref_if_both_match,0.9375,,
+consensus vs panel,consensus,panel,Serbian,n,103.0,,
+consensus vs panel,consensus,panel,Serbian,exact,0.8446601941747572,0.7741865357643759,0.9067796610169492
+consensus vs panel,consensus,panel,Serbian,kappa,0.8110308450865727,0.7252400672147127,0.8837265881954801
+consensus vs panel,consensus,panel,Serbian,kappa_topic,0.7906282411010711,0.7049828545826187,0.8667970500256138
+consensus vs panel,consensus,panel,Serbian,ac1,0.8143119514146318,0.7301024345678201,0.8890203237809378
+consensus vs panel,consensus,panel,Serbian,alpha,0.8108310744564278,0.7227893729207205,0.884278343318944
+consensus vs panel,consensus,panel,Serbian,binary,0.8543689320388349,0.7856834975369458,0.9102564102564102
+consensus vs panel,consensus,panel,Serbian,kappa_bin,0.5695179715798272,0.38163477303241666,0.7309041584453507
+consensus vs panel,consensus,panel,Serbian,ac1_bin,0.7825321979027376,0.6756301071272838,0.8642045162285891
+consensus vs panel,consensus,panel,Serbian,match_a,0.8543689320388349,,
+consensus vs panel,consensus,panel,Serbian,match_b,0.7281553398058253,,
+consensus vs panel,consensus,panel,Serbian,a_match_b_no,0.13592233009708737,,
+consensus vs panel,consensus,panel,Serbian,a_no_b_match,0.009708737864077669,,
+consensus vs panel,consensus,panel,Serbian,same_ref_if_both_match,0.9864864864864865,,
+pooled humans vs panel,,,all,exact,0.6988727858293076,0.6473429951690821,0.7375415282392026
+pooled humans vs panel,,,all,kappa_topic,0.6152357624004898,0.5563035065815042,0.6626672322052157
+pooled humans vs panel,,,all,binary,0.784219001610306,0.7234375,0.8405327651788723
+pooled humans vs panel,,,all,ac1,0.6406102078250769,0.5795957489981016,0.6869744754279796
+pooled humans vs panel,,,all,alpha,0.6288014869246284,0.5664990641393639,0.6752274470664574
+pooled humans vs panel,,,all,kappa,0.6322639483959226,0.574468085106383,0.6769648164046396
+pooled humans vs panel,,,all,match_a,0.8389694041867954,0.8096054888507719,0.8687707641196013
+pooled humans vs panel,,,all,match_b,0.677938808373591,0.6103059581320451,0.7455716586151369
+"panel minus other human, agreement with H1",,,all,kappa_topic,-0.04505681076139478,-0.11026327473263241,0.01920031449314552
+"panel minus other human, agreement with H1",,,all,exact,-0.03322259136212624,-0.08510638297872342,0.01661129568106312
+"panel minus other human, agreement with H1",,,all,binary,-0.09634551495016608,-0.15614617940199338,-0.041825095057034245
+"panel minus other human, agreement with H2",,,all,kappa_topic,-0.05576554941912393,-0.1174531414998548,0.003668100889535064
+"panel minus other human, agreement with H2",,,all,exact,-0.04318936877076418,-0.0950892462387732,0.0033222591362126463
+"panel minus other human, agreement with H2",,,all,binary,-0.1129568106312292,-0.171875,-0.06312292358803984
+Claude Sonnet 5 vs H1,anthropic/claude-sonnet-5,H1,all,n,295.0,,
+Claude Sonnet 5 vs H1,anthropic/claude-sonnet-5,H1,all,exact,0.7661016949152543,0.7278911564625851,0.8061224489795918
+Claude Sonnet 5 vs H1,anthropic/claude-sonnet-5,H1,all,kappa,0.714440033108402,0.6695358603275995,0.7596735138939097
+Claude Sonnet 5 vs H1,anthropic/claude-sonnet-5,H1,all,kappa_topic,0.7000838819552123,0.6579908163578021,0.7452930032011499
+Claude Sonnet 5 vs H1,anthropic/claude-sonnet-5,H1,all,ac1,0.720391438249847,0.6746441831763493,0.768909359184743
+Claude Sonnet 5 vs H1,anthropic/claude-sonnet-5,H1,all,alpha,0.7143349171985267,0.6681245336207611,0.7598728821045994
+Claude Sonnet 5 vs H1,anthropic/claude-sonnet-5,H1,all,binary,0.8745762711864407,0.8417508417508418,0.9037883067363366
+Claude Sonnet 5 vs H1,anthropic/claude-sonnet-5,H1,all,kappa_bin,0.6061130958825014,0.5078843971890596,0.6942990911594603
+Claude Sonnet 5 vs H1,anthropic/claude-sonnet-5,H1,all,ac1_bin,0.8161049288596484,0.7626973581412848,0.8612538929252224
+Claude Sonnet 5 vs H1,anthropic/claude-sonnet-5,H1,all,match_a,0.7864406779661017,,
+Claude Sonnet 5 vs H1,anthropic/claude-sonnet-5,H1,all,match_b,0.8169491525423729,,
+Claude Sonnet 5 vs H1,anthropic/claude-sonnet-5,H1,all,a_match_b_no,0.04745762711864407,,
+Claude Sonnet 5 vs H1,anthropic/claude-sonnet-5,H1,all,a_no_b_match,0.07796610169491526,,
+Claude Sonnet 5 vs H1,anthropic/claude-sonnet-5,H1,all,same_ref_if_both_match,0.8532110091743119,,
+Claude Sonnet 5 vs H2,anthropic/claude-sonnet-5,H2,all,n,278.0,,
+Claude Sonnet 5 vs H2,anthropic/claude-sonnet-5,H2,all,exact,0.7338129496402878,0.7006802721088435,0.7651252291599266
+Claude Sonnet 5 vs H2,anthropic/claude-sonnet-5,H2,all,kappa,0.6751002874380113,0.6329095050264952,0.7129263137710994
+Claude Sonnet 5 vs H2,anthropic/claude-sonnet-5,H2,all,kappa_topic,0.6588712612381891,0.618647932053825,0.69684012931484
+Claude Sonnet 5 vs H2,anthropic/claude-sonnet-5,H2,all,ac1,0.6818242980940701,0.6433392453174643,0.7190211680594991
+Claude Sonnet 5 vs H2,anthropic/claude-sonnet-5,H2,all,alpha,0.6747677761147934,0.6319267319742801,0.7126086293642324
+Claude Sonnet 5 vs H2,anthropic/claude-sonnet-5,H2,all,binary,0.8489208633093526,0.8199126519772605,0.875968992248062
+Claude Sonnet 5 vs H2,anthropic/claude-sonnet-5,H2,all,kappa_bin,0.5009403316806292,0.3759235592674596,0.5767649209447195
+Claude Sonnet 5 vs H2,anthropic/claude-sonnet-5,H2,all,ac1_bin,0.7842970626270092,0.7346725707805402,0.8300413173832187
+Claude Sonnet 5 vs H2,anthropic/claude-sonnet-5,H2,all,match_a,0.7769784172661871,,
+Claude Sonnet 5 vs H2,anthropic/claude-sonnet-5,H2,all,match_b,0.8561151079136691,,
+Claude Sonnet 5 vs H2,anthropic/claude-sonnet-5,H2,all,a_match_b_no,0.03597122302158273,,
+Claude Sonnet 5 vs H2,anthropic/claude-sonnet-5,H2,all,a_no_b_match,0.11510791366906475,,
+Claude Sonnet 5 vs H2,anthropic/claude-sonnet-5,H2,all,same_ref_if_both_match,0.8446601941747572,,
+Claude Sonnet 5 vs consensus,anthropic/claude-sonnet-5,consensus,all,n,205.0,,
+Claude Sonnet 5 vs consensus,anthropic/claude-sonnet-5,consensus,all,exact,0.8585365853658536,0.8153846153846154,0.9090909090909091
+Claude Sonnet 5 vs consensus,anthropic/claude-sonnet-5,consensus,all,kappa,0.8270394507156988,0.7741573033707864,0.8867483542356865
+Claude Sonnet 5 vs consensus,anthropic/claude-sonnet-5,consensus,all,kappa_topic,0.8098863236355192,0.7582312505073254,0.8713259202773106
+Claude Sonnet 5 vs consensus,anthropic/claude-sonnet-5,consensus,all,ac1,0.8309129279794308,0.7795824892099004,0.8915055840069981
+Claude Sonnet 5 vs consensus,anthropic/claude-sonnet-5,consensus,all,alpha,0.8272401538103007,0.7741035278176568,0.8869215581134804
+Claude Sonnet 5 vs consensus,anthropic/claude-sonnet-5,consensus,all,binary,0.9024390243902439,0.8585858585858586,0.9473684210526315
+Claude Sonnet 5 vs consensus,anthropic/claude-sonnet-5,consensus,all,kappa_bin,0.6650326797385622,0.5382808010520884,0.7996886704282323
+Claude Sonnet 5 vs consensus,anthropic/claude-sonnet-5,consensus,all,ac1_bin,0.8626787687979367,0.7884354427620289,0.9287968852642878
+Claude Sonnet 5 vs consensus,anthropic/claude-sonnet-5,consensus,all,match_a,0.7951219512195122,,
+Claude Sonnet 5 vs consensus,anthropic/claude-sonnet-5,consensus,all,match_b,0.8536585365853658,,
+Claude Sonnet 5 vs consensus,anthropic/claude-sonnet-5,consensus,all,a_match_b_no,0.01951219512195122,,
+Claude Sonnet 5 vs consensus,anthropic/claude-sonnet-5,consensus,all,a_no_b_match,0.07804878048780488,,
+Claude Sonnet 5 vs consensus,anthropic/claude-sonnet-5,consensus,all,same_ref_if_both_match,0.9433962264150944,,
+Claude Sonnet 5 vs others,anthropic/claude-sonnet-5,_others,all,n,295.0,,
+Claude Sonnet 5 vs others,anthropic/claude-sonnet-5,_others,all,exact,0.7728813559322034,,
+Claude Sonnet 5 vs others,anthropic/claude-sonnet-5,_others,all,kappa,0.7175742680365231,,
+Claude Sonnet 5 vs others,anthropic/claude-sonnet-5,_others,all,kappa_topic,0.7007795870930673,,
+Claude Sonnet 5 vs others,anthropic/claude-sonnet-5,_others,all,ac1,0.7300213770070825,,
+Claude Sonnet 5 vs others,anthropic/claude-sonnet-5,_others,all,alpha,0.7143570627194094,,
+Claude Sonnet 5 vs others,anthropic/claude-sonnet-5,_others,all,binary,0.7898305084745763,,
+Claude Sonnet 5 vs others,anthropic/claude-sonnet-5,_others,all,kappa_bin,0.5231763908441524,,
+Claude Sonnet 5 vs others,anthropic/claude-sonnet-5,_others,all,ac1_bin,0.6351122194513715,,
+Claude Sonnet 5 vs others,anthropic/claude-sonnet-5,_others,all,match_a,0.7864406779661017,,
+Claude Sonnet 5 vs others,anthropic/claude-sonnet-5,_others,all,match_b,0.6033898305084746,,
+Claude Sonnet 5 vs others,anthropic/claude-sonnet-5,_others,all,a_match_b_no,0.19661016949152543,,
+Claude Sonnet 5 vs others,anthropic/claude-sonnet-5,_others,all,a_no_b_match,0.013559322033898305,,
+Claude Sonnet 5 vs others,anthropic/claude-sonnet-5,_others,all,same_ref_if_both_match,0.9712643678160919,,
+DeepSeek V4 Pro vs H1,deepseek/deepseek-v4-pro,H1,all,n,295.0,,
+DeepSeek V4 Pro vs H1,deepseek/deepseek-v4-pro,H1,all,exact,0.6745762711864407,0.626252319109462,0.7226027397260274
+DeepSeek V4 Pro vs H1,deepseek/deepseek-v4-pro,H1,all,kappa,0.6031112045406769,0.5492679945551018,0.6542639470877092
+DeepSeek V4 Pro vs H1,deepseek/deepseek-v4-pro,H1,all,kappa_topic,0.5847047067305868,0.5316799449230061,0.6387904261944826
+DeepSeek V4 Pro vs H1,deepseek/deepseek-v4-pro,H1,all,ac1,0.611550874902099,0.5529699376953467,0.6696984683088584
+DeepSeek V4 Pro vs H1,deepseek/deepseek-v4-pro,H1,all,alpha,0.599538233815166,0.5422173940570353,0.6521869950053562
+DeepSeek V4 Pro vs H1,deepseek/deepseek-v4-pro,H1,all,binary,0.7728813559322034,0.7199765886287626,0.821917808219178
+DeepSeek V4 Pro vs H1,deepseek/deepseek-v4-pro,H1,all,kappa_bin,0.41639353943366714,0.3081385742431344,0.5135205082665719
+DeepSeek V4 Pro vs H1,deepseek/deepseek-v4-pro,H1,all,ac1_bin,0.6351335136282664,0.5308639135752444,0.7248442069891279
+DeepSeek V4 Pro vs H1,deepseek/deepseek-v4-pro,H1,all,match_a,0.6711864406779661,,
+DeepSeek V4 Pro vs H1,deepseek/deepseek-v4-pro,H1,all,match_b,0.823728813559322,,
+DeepSeek V4 Pro vs H1,deepseek/deepseek-v4-pro,H1,all,a_match_b_no,0.03728813559322034,,
+DeepSeek V4 Pro vs H1,deepseek/deepseek-v4-pro,H1,all,a_no_b_match,0.18983050847457628,,
+DeepSeek V4 Pro vs H1,deepseek/deepseek-v4-pro,H1,all,same_ref_if_both_match,0.8449197860962567,,
+DeepSeek V4 Pro vs H2,deepseek/deepseek-v4-pro,H2,all,n,278.0,,
+DeepSeek V4 Pro vs H2,deepseek/deepseek-v4-pro,H2,all,exact,0.6438848920863309,0.5933333333333334,0.7020766464148563
+DeepSeek V4 Pro vs H2,deepseek/deepseek-v4-pro,H2,all,kappa,0.5680723175191074,0.5098474641169323,0.6336245857185899
+DeepSeek V4 Pro vs H2,deepseek/deepseek-v4-pro,H2,all,kappa_topic,0.5486382360390866,0.49462740244596387,0.6132954692191385
+DeepSeek V4 Pro vs H2,deepseek/deepseek-v4-pro,H2,all,ac1,0.5747600087143142,0.5146196623986597,0.6456443454176699
+DeepSeek V4 Pro vs H2,deepseek/deepseek-v4-pro,H2,all,alpha,0.562640791536986,0.5008069585017265,0.6300205776998704
+DeepSeek V4 Pro vs H2,deepseek/deepseek-v4-pro,H2,all,binary,0.7446043165467626,0.694623904657852,0.7978432435932719
+DeepSeek V4 Pro vs H2,deepseek/deepseek-v4-pro,H2,all,kappa_bin,0.33813962846220924,0.21512217513404425,0.46162345413436584
+DeepSeek V4 Pro vs H2,deepseek/deepseek-v4-pro,H2,all,ac1_bin,0.5960832062865153,0.499871450237605,0.6863515908207941
+DeepSeek V4 Pro vs H2,deepseek/deepseek-v4-pro,H2,all,match_a,0.6618705035971223,,
+DeepSeek V4 Pro vs H2,deepseek/deepseek-v4-pro,H2,all,match_b,0.8525179856115108,,
+DeepSeek V4 Pro vs H2,deepseek/deepseek-v4-pro,H2,all,a_match_b_no,0.03237410071942446,,
+DeepSeek V4 Pro vs H2,deepseek/deepseek-v4-pro,H2,all,a_no_b_match,0.22302158273381295,,
+DeepSeek V4 Pro vs H2,deepseek/deepseek-v4-pro,H2,all,same_ref_if_both_match,0.84,,
+DeepSeek V4 Pro vs consensus,deepseek/deepseek-v4-pro,consensus,all,n,203.0,,
+DeepSeek V4 Pro vs consensus,deepseek/deepseek-v4-pro,consensus,all,exact,0.7586206896551724,0.7042206151708457,0.8274111675126904
+DeepSeek V4 Pro vs consensus,deepseek/deepseek-v4-pro,consensus,all,kappa,0.7053526467016202,0.6384901693886813,0.7845125996741101
+DeepSeek V4 Pro vs consensus,deepseek/deepseek-v4-pro,consensus,all,kappa_topic,0.6790005138367804,0.6175174321988697,0.7602556784361368
+DeepSeek V4 Pro vs consensus,deepseek/deepseek-v4-pro,consensus,all,ac1,0.711929985114307,0.6477563557808601,0.7936313086648509
+DeepSeek V4 Pro vs consensus,deepseek/deepseek-v4-pro,consensus,all,alpha,0.7028835788717211,0.6329571440773368,0.7832727034378789
+DeepSeek V4 Pro vs consensus,deepseek/deepseek-v4-pro,consensus,all,binary,0.8029556650246306,0.75,0.8579559923603371
+DeepSeek V4 Pro vs consensus,deepseek/deepseek-v4-pro,consensus,all,kappa_bin,0.4594594594594595,0.34853668699616946,0.5786550186885039
+DeepSeek V4 Pro vs consensus,deepseek/deepseek-v4-pro,consensus,all,ac1_bin,0.6966187184756212,0.5989881460665336,0.7938899264733561
+DeepSeek V4 Pro vs consensus,deepseek/deepseek-v4-pro,consensus,all,match_a,0.6896551724137931,,
+DeepSeek V4 Pro vs consensus,deepseek/deepseek-v4-pro,consensus,all,match_b,0.8571428571428571,,
+DeepSeek V4 Pro vs consensus,deepseek/deepseek-v4-pro,consensus,all,a_match_b_no,0.014778325123152709,,
+DeepSeek V4 Pro vs consensus,deepseek/deepseek-v4-pro,consensus,all,a_no_b_match,0.18226600985221675,,
+DeepSeek V4 Pro vs consensus,deepseek/deepseek-v4-pro,consensus,all,same_ref_if_both_match,0.9343065693430657,,
+DeepSeek V4 Pro vs others,deepseek/deepseek-v4-pro,_others,all,n,295.0,,
+DeepSeek V4 Pro vs others,deepseek/deepseek-v4-pro,_others,all,exact,0.8271186440677966,,
+DeepSeek V4 Pro vs others,deepseek/deepseek-v4-pro,_others,all,kappa,0.7783621337340345,,
+DeepSeek V4 Pro vs others,deepseek/deepseek-v4-pro,_others,all,kappa_topic,0.7642813703628621,,
+DeepSeek V4 Pro vs others,deepseek/deepseek-v4-pro,_others,all,ac1,0.7951994032264431,,
+DeepSeek V4 Pro vs others,deepseek/deepseek-v4-pro,_others,all,alpha,0.7785273495388291,,
+DeepSeek V4 Pro vs others,deepseek/deepseek-v4-pro,_others,all,binary,0.8576271186440678,,
+DeepSeek V4 Pro vs others,deepseek/deepseek-v4-pro,_others,all,kappa_bin,0.6857084876464918,,
+DeepSeek V4 Pro vs others,deepseek/deepseek-v4-pro,_others,all,ac1_bin,0.739995383291713,,
+DeepSeek V4 Pro vs others,deepseek/deepseek-v4-pro,_others,all,match_a,0.6711864406779661,,
+DeepSeek V4 Pro vs others,deepseek/deepseek-v4-pro,_others,all,match_b,0.6372881355932203,,
+DeepSeek V4 Pro vs others,deepseek/deepseek-v4-pro,_others,all,a_match_b_no,0.08813559322033898,,
+DeepSeek V4 Pro vs others,deepseek/deepseek-v4-pro,_others,all,a_no_b_match,0.05423728813559322,,
+DeepSeek V4 Pro vs others,deepseek/deepseek-v4-pro,_others,all,same_ref_if_both_match,0.9476744186046512,,
+Kimi K2.6 vs H1,moonshotai/kimi-k2.6,H1,all,n,295.0,,
+Kimi K2.6 vs H1,moonshotai/kimi-k2.6,H1,all,exact,0.6813559322033899,0.6095890410958904,0.7449664429530202
+Kimi K2.6 vs H1,moonshotai/kimi-k2.6,H1,all,kappa,0.6099475335124415,0.5245765414456445,0.6842223469960695
+Kimi K2.6 vs H1,moonshotai/kimi-k2.6,H1,all,kappa_topic,0.592443307279801,0.5073735348060964,0.6701389873882643
+Kimi K2.6 vs H1,moonshotai/kimi-k2.6,H1,all,ac1,0.6203387788408353,0.5361921889225406,0.6968097614974662
+Kimi K2.6 vs H1,moonshotai/kimi-k2.6,H1,all,alpha,0.604138364959746,0.5124710066657822,0.6816996428368955
+Kimi K2.6 vs H1,moonshotai/kimi-k2.6,H1,all,binary,0.7593220338983051,0.6833108108108108,0.8333474576271186
+Kimi K2.6 vs H1,moonshotai/kimi-k2.6,H1,all,kappa_bin,0.43088878624025234,0.3130898474711629,0.5563554064266797
+Kimi K2.6 vs H1,moonshotai/kimi-k2.6,H1,all,ac1_bin,0.5969208563868175,0.4449449633296148,0.7386730983571509
+Kimi K2.6 vs H1,moonshotai/kimi-k2.6,H1,all,match_a,0.6203389830508474,,
+Kimi K2.6 vs H1,moonshotai/kimi-k2.6,H1,all,match_b,0.8203389830508474,,
+Kimi K2.6 vs H1,moonshotai/kimi-k2.6,H1,all,a_match_b_no,0.020338983050847456,,
+Kimi K2.6 vs H1,moonshotai/kimi-k2.6,H1,all,a_no_b_match,0.22033898305084745,,
+Kimi K2.6 vs H1,moonshotai/kimi-k2.6,H1,all,same_ref_if_both_match,0.8700564971751412,,
+Kimi K2.6 vs H2,moonshotai/kimi-k2.6,H2,all,n,277.0,,
+Kimi K2.6 vs H2,moonshotai/kimi-k2.6,H2,all,exact,0.6498194945848376,0.5956616694684047,0.7014416373877642
+Kimi K2.6 vs H2,moonshotai/kimi-k2.6,H2,all,kappa,0.5752876833586242,0.5125972549445156,0.6342231381150165
+Kimi K2.6 vs H2,moonshotai/kimi-k2.6,H2,all,kappa_topic,0.5562286065012629,0.49399000613364263,0.6174539671562065
+Kimi K2.6 vs H2,moonshotai/kimi-k2.6,H2,all,ac1,0.5826252559175596,0.5183322780842268,0.6440513299324515
+Kimi K2.6 vs H2,moonshotai/kimi-k2.6,H2,all,alpha,0.5657583705718541,0.49376818133050215,0.6302178354337792
+Kimi K2.6 vs H2,moonshotai/kimi-k2.6,H2,all,binary,0.7075812274368231,0.6472352297083217,0.7773728877112289
+Kimi K2.6 vs H2,moonshotai/kimi-k2.6,H2,all,kappa_bin,0.30524849047840197,0.21974650817005845,0.40456190321502816
+Kimi K2.6 vs H2,moonshotai/kimi-k2.6,H2,all,ac1_bin,0.5207254162705999,0.3921387919614812,0.6584917931258166
+Kimi K2.6 vs H2,moonshotai/kimi-k2.6,H2,all,match_a,0.6101083032490975,,
+Kimi K2.6 vs H2,moonshotai/kimi-k2.6,H2,all,match_b,0.8592057761732852,,
+Kimi K2.6 vs H2,moonshotai/kimi-k2.6,H2,all,a_match_b_no,0.021660649819494584,,
+Kimi K2.6 vs H2,moonshotai/kimi-k2.6,H2,all,a_no_b_match,0.27075812274368233,,
+Kimi K2.6 vs H2,moonshotai/kimi-k2.6,H2,all,same_ref_if_both_match,0.901840490797546,,
+Kimi K2.6 vs consensus,moonshotai/kimi-k2.6,consensus,all,n,202.0,,
+Kimi K2.6 vs consensus,moonshotai/kimi-k2.6,consensus,all,exact,0.7623762376237624,0.6969583898688376,0.8201100870455709
+Kimi K2.6 vs consensus,moonshotai/kimi-k2.6,consensus,all,kappa,0.710333701789502,0.6343038905582908,0.7773972602739726
+Kimi K2.6 vs consensus,moonshotai/kimi-k2.6,consensus,all,kappa_topic,0.685273081999109,0.6143894462187025,0.7532758226812825
+Kimi K2.6 vs consensus,moonshotai/kimi-k2.6,consensus,all,ac1,0.7165500729380743,0.6380563536087364,0.7862314776303446
+Kimi K2.6 vs consensus,moonshotai/kimi-k2.6,consensus,all,alpha,0.7067713623065379,0.6242521421052978,0.7765321865870072
+Kimi K2.6 vs consensus,moonshotai/kimi-k2.6,consensus,all,binary,0.7821782178217822,0.7055922897196262,0.8522167487684729
+Kimi K2.6 vs consensus,moonshotai/kimi-k2.6,consensus,all,kappa_bin,0.4296714579055443,0.30869048873833776,0.5464730776643967
+Kimi K2.6 vs consensus,moonshotai/kimi-k2.6,consensus,all,ac1_bin,0.6584166026133743,0.5108371312522865,0.7843698738788711
+Kimi K2.6 vs consensus,moonshotai/kimi-k2.6,consensus,all,match_a,0.6633663366336634,,
+Kimi K2.6 vs consensus,moonshotai/kimi-k2.6,consensus,all,match_b,0.8613861386138614,,
+Kimi K2.6 vs consensus,moonshotai/kimi-k2.6,consensus,all,a_match_b_no,0.009900990099009901,,
+Kimi K2.6 vs consensus,moonshotai/kimi-k2.6,consensus,all,a_no_b_match,0.2079207920792079,,
+Kimi K2.6 vs consensus,moonshotai/kimi-k2.6,consensus,all,same_ref_if_both_match,0.9696969696969697,,
+Kimi K2.6 vs others,moonshotai/kimi-k2.6,_others,all,n,295.0,,
+Kimi K2.6 vs others,moonshotai/kimi-k2.6,_others,all,exact,0.8949152542372881,,
+Kimi K2.6 vs others,moonshotai/kimi-k2.6,_others,all,kappa,0.8628935532233883,,
+Kimi K2.6 vs others,moonshotai/kimi-k2.6,_others,all,kappa_topic,0.8531622015322998,,
+Kimi K2.6 vs others,moonshotai/kimi-k2.6,_others,all,ac1,0.8758973523863806,,
+Kimi K2.6 vs others,moonshotai/kimi-k2.6,_others,all,alpha,0.8630848830233953,,
+Kimi K2.6 vs others,moonshotai/kimi-k2.6,_others,all,binary,0.9016949152542373,,
+Kimi K2.6 vs others,moonshotai/kimi-k2.6,_others,all,kappa_bin,0.7887393505371033,,
+Kimi K2.6 vs others,moonshotai/kimi-k2.6,_others,all,ac1_bin,0.8162368836524934,,
+Kimi K2.6 vs others,moonshotai/kimi-k2.6,_others,all,match_a,0.6203389830508474,,
+Kimi K2.6 vs others,moonshotai/kimi-k2.6,_others,all,match_b,0.6440677966101694,,
+Kimi K2.6 vs others,moonshotai/kimi-k2.6,_others,all,a_match_b_no,0.03728813559322034,,
+Kimi K2.6 vs others,moonshotai/kimi-k2.6,_others,all,a_no_b_match,0.061016949152542375,,
+Kimi K2.6 vs others,moonshotai/kimi-k2.6,_others,all,same_ref_if_both_match,0.9883720930232558,,
+GPT-5.5 vs H1,openai/gpt-5.5,H1,all,n,271.0,,
+GPT-5.5 vs H1,openai/gpt-5.5,H1,all,exact,0.7490774907749077,0.6940222779093462,0.802215849843587
+GPT-5.5 vs H1,openai/gpt-5.5,H1,all,kappa,0.6924976638633025,0.6260599270179684,0.7528656189125162
+GPT-5.5 vs H1,openai/gpt-5.5,H1,all,kappa_topic,0.6765949840982431,0.611621827526303,0.7391156435143983
+GPT-5.5 vs H1,openai/gpt-5.5,H1,all,ac1,0.7002914465637929,0.6340030671186676,0.7652865254770129
+GPT-5.5 vs H1,openai/gpt-5.5,H1,all,alpha,0.692269084703796,0.6245456076582684,0.7530559642138932
+GPT-5.5 vs H1,openai/gpt-5.5,H1,all,binary,0.8597785977859779,0.8164621525724424,0.8981818181818182
+GPT-5.5 vs H1,openai/gpt-5.5,H1,all,kappa_bin,0.5746034368803702,0.48119681581114476,0.6627982313943099
+GPT-5.5 vs H1,openai/gpt-5.5,H1,all,ac1_bin,0.791373756609469,0.7120915813486094,0.8565301177966289
+GPT-5.5 vs H1,openai/gpt-5.5,H1,all,match_a,0.7638376383763837,,
+GPT-5.5 vs H1,openai/gpt-5.5,H1,all,match_b,0.8228782287822878,,
+GPT-5.5 vs H1,openai/gpt-5.5,H1,all,a_match_b_no,0.04059040590405904,,
+GPT-5.5 vs H1,openai/gpt-5.5,H1,all,a_no_b_match,0.0996309963099631,,
+GPT-5.5 vs H1,openai/gpt-5.5,H1,all,same_ref_if_both_match,0.8469387755102041,,
+GPT-5.5 vs H2,openai/gpt-5.5,H2,all,n,255.0,,
+GPT-5.5 vs H2,openai/gpt-5.5,H2,all,exact,0.7176470588235294,0.6741573033707865,0.7596976744186046
+GPT-5.5 vs H2,openai/gpt-5.5,H2,all,kappa,0.654893705005545,0.6073176938334862,0.701906476823405
+GPT-5.5 vs H2,openai/gpt-5.5,H2,all,kappa_topic,0.6384900165109578,0.5890514265000748,0.6895703227103329
+GPT-5.5 vs H2,openai/gpt-5.5,H2,all,ac1,0.6626934552242097,0.6101574693486005,0.713662234059594
+GPT-5.5 vs H2,openai/gpt-5.5,H2,all,alpha,0.6540618097377712,0.604986481611936,0.7009307507841295
+GPT-5.5 vs H2,openai/gpt-5.5,H2,all,binary,0.8313725490196079,0.7787234042553192,0.8804455736932977
+GPT-5.5 vs H2,openai/gpt-5.5,H2,all,kappa_bin,0.46099395369414553,0.3200716657005849,0.5937192507331169
+GPT-5.5 vs H2,openai/gpt-5.5,H2,all,ac1_bin,0.7563035482114483,0.6650854714590225,0.8363866762613085
+GPT-5.5 vs H2,openai/gpt-5.5,H2,all,match_a,0.7607843137254902,,
+GPT-5.5 vs H2,openai/gpt-5.5,H2,all,match_b,0.8588235294117647,,
+GPT-5.5 vs H2,openai/gpt-5.5,H2,all,a_match_b_no,0.03529411764705882,,
+GPT-5.5 vs H2,openai/gpt-5.5,H2,all,a_no_b_match,0.13333333333333333,,
+GPT-5.5 vs H2,openai/gpt-5.5,H2,all,same_ref_if_both_match,0.8432432432432433,,
+GPT-5.5 vs consensus,openai/gpt-5.5,consensus,all,n,186.0,,
+GPT-5.5 vs consensus,openai/gpt-5.5,consensus,all,exact,0.8440860215053764,0.7894736842105263,0.907226299865531
+GPT-5.5 vs consensus,openai/gpt-5.5,consensus,all,kappa,0.8079265035786776,0.7422022246164938,0.8830980865387038
+GPT-5.5 vs consensus,openai/gpt-5.5,consensus,all,kappa_topic,0.7874702206456466,0.7214163341325391,0.8691526299111115
+GPT-5.5 vs consensus,openai/gpt-5.5,consensus,all,ac1,0.8139172252484727,0.7485186161625841,0.8897488224944627
+GPT-5.5 vs consensus,openai/gpt-5.5,consensus,all,alpha,0.8081798570129615,0.7421837455165974,0.8833011952064439
+GPT-5.5 vs consensus,openai/gpt-5.5,consensus,all,binary,0.8978494623655914,0.8586224790111218,0.9396984924623115
+GPT-5.5 vs consensus,openai/gpt-5.5,consensus,all,kappa_bin,0.639166836838881,0.5098916556231787,0.7643891348570061
+GPT-5.5 vs consensus,openai/gpt-5.5,consensus,all,ac1_bin,0.8578582202111615,0.796770533891275,0.9195825222973328
+GPT-5.5 vs consensus,openai/gpt-5.5,consensus,all,match_a,0.8010752688172043,,
+GPT-5.5 vs consensus,openai/gpt-5.5,consensus,all,match_b,0.8602150537634409,,
+GPT-5.5 vs consensus,openai/gpt-5.5,consensus,all,a_match_b_no,0.021505376344086023,,
+GPT-5.5 vs consensus,openai/gpt-5.5,consensus,all,a_no_b_match,0.08064516129032258,,
+GPT-5.5 vs consensus,openai/gpt-5.5,consensus,all,same_ref_if_both_match,0.9310344827586207,,
+GPT-5.5 vs others,openai/gpt-5.5,_others,all,n,271.0,,
+GPT-5.5 vs others,openai/gpt-5.5,_others,all,exact,0.8339483394833949,,
+GPT-5.5 vs others,openai/gpt-5.5,_others,all,kappa,0.7914136662960746,,
+GPT-5.5 vs others,openai/gpt-5.5,_others,all,kappa_topic,0.7778723249806929,,
+GPT-5.5 vs others,openai/gpt-5.5,_others,all,ac1,0.8028303823910313,,
+GPT-5.5 vs others,openai/gpt-5.5,_others,all,alpha,0.7899609169420311,,
+GPT-5.5 vs others,openai/gpt-5.5,_others,all,binary,0.8487084870848709,,
+GPT-5.5 vs others,openai/gpt-5.5,_others,all,kappa_bin,0.6566333941098305,,
+GPT-5.5 vs others,openai/gpt-5.5,_others,all,ac1_bin,0.7349633251833741,,
+GPT-5.5 vs others,openai/gpt-5.5,_others,all,match_a,0.7638376383763837,,
+GPT-5.5 vs others,openai/gpt-5.5,_others,all,match_b,0.6125461254612546,,
+GPT-5.5 vs others,openai/gpt-5.5,_others,all,a_match_b_no,0.15129151291512916,,
+GPT-5.5 vs others,openai/gpt-5.5,_others,all,a_no_b_match,0.0,,
+GPT-5.5 vs others,openai/gpt-5.5,_others,all,same_ref_if_both_match,0.9759036144578314,,
+Gemini 3.1 Pro vs H1,google/gemini-3.1-pro-preview,H1,all,n,270.0,,
+Gemini 3.1 Pro vs H1,google/gemini-3.1-pro-preview,H1,all,exact,0.6333333333333333,0.5830258302583026,0.6826568265682657
+Gemini 3.1 Pro vs H1,google/gemini-3.1-pro-preview,H1,all,kappa,0.547570284863154,0.48544377004988903,0.6052916513377632
+Gemini 3.1 Pro vs H1,google/gemini-3.1-pro-preview,H1,all,kappa_topic,0.5268817204301075,0.4663302864736658,0.5869862931236667
+Gemini 3.1 Pro vs H1,google/gemini-3.1-pro-preview,H1,all,ac1,0.5651919304307088,0.5064021262083495,0.6231962124314137
+Gemini 3.1 Pro vs H1,google/gemini-3.1-pro-preview,H1,all,alpha,0.5329289428076256,0.46157598560241997,0.5966129852558719
+Gemini 3.1 Pro vs H1,google/gemini-3.1-pro-preview,H1,all,binary,0.6851851851851852,0.6319702602230484,0.7389705882352942
+Gemini 3.1 Pro vs H1,google/gemini-3.1-pro-preview,H1,all,kappa_bin,0.35551811288963786,0.28444958015919414,0.42808386153096056
+Gemini 3.1 Pro vs H1,google/gemini-3.1-pro-preview,H1,all,ac1_bin,0.43207829648234997,0.3095730715179816,0.552485832853865
+Gemini 3.1 Pro vs H1,google/gemini-3.1-pro-preview,H1,all,match_a,0.5185185185185185,,
+Gemini 3.1 Pro vs H1,google/gemini-3.1-pro-preview,H1,all,match_b,0.8111111111111111,,
+Gemini 3.1 Pro vs H1,google/gemini-3.1-pro-preview,H1,all,a_match_b_no,0.011111111111111112,,
+Gemini 3.1 Pro vs H1,google/gemini-3.1-pro-preview,H1,all,a_no_b_match,0.3037037037037037,,
+Gemini 3.1 Pro vs H1,google/gemini-3.1-pro-preview,H1,all,same_ref_if_both_match,0.8978102189781022,,
+Gemini 3.1 Pro vs H2,google/gemini-3.1-pro-preview,H2,all,n,253.0,,
+Gemini 3.1 Pro vs H2,google/gemini-3.1-pro-preview,H2,all,exact,0.6086956521739131,0.5748031496062992,0.6444444444444445
+Gemini 3.1 Pro vs H2,google/gemini-3.1-pro-preview,H2,all,kappa,0.5276557225564336,0.48207855080236095,0.5704101973410358
+Gemini 3.1 Pro vs H2,google/gemini-3.1-pro-preview,H2,all,kappa_topic,0.5068131868131868,0.46389172501262343,0.5515237317669023
+Gemini 3.1 Pro vs H2,google/gemini-3.1-pro-preview,H2,all,ac1,0.5350818576678917,0.49607996787946596,0.5769155797898744
+Gemini 3.1 Pro vs H2,google/gemini-3.1-pro-preview,H2,all,alpha,0.5067094227923039,0.45247662743262895,0.5554421985985402
+Gemini 3.1 Pro vs H2,google/gemini-3.1-pro-preview,H2,all,binary,0.6482213438735178,0.6066105769230768,0.6949215550374898
+Gemini 3.1 Pro vs H2,google/gemini-3.1-pro-preview,H2,all,kappa_bin,0.286465760370124,0.22576111722979234,0.3455612005686745
+Gemini 3.1 Pro vs H2,google/gemini-3.1-pro-preview,H2,all,ac1_bin,0.37860996509044753,0.2733536614730633,0.484654856731678
+Gemini 3.1 Pro vs H2,google/gemini-3.1-pro-preview,H2,all,match_a,0.5098814229249012,,
+Gemini 3.1 Pro vs H2,google/gemini-3.1-pro-preview,H2,all,match_b,0.8537549407114624,,
+Gemini 3.1 Pro vs H2,google/gemini-3.1-pro-preview,H2,all,a_match_b_no,0.003952569169960474,,
+Gemini 3.1 Pro vs H2,google/gemini-3.1-pro-preview,H2,all,a_no_b_match,0.34782608695652173,,
+Gemini 3.1 Pro vs H2,google/gemini-3.1-pro-preview,H2,all,same_ref_if_both_match,0.921875,,
+Gemini 3.1 Pro vs consensus,google/gemini-3.1-pro-preview,consensus,all,n,186.0,,
+Gemini 3.1 Pro vs consensus,google/gemini-3.1-pro-preview,consensus,all,exact,0.7204301075268817,0.6725120992135512,0.7692307692307693
+Gemini 3.1 Pro vs consensus,google/gemini-3.1-pro-preview,consensus,all,kappa,0.6583177305966722,0.5979513922770385,0.7136432910538179
+Gemini 3.1 Pro vs consensus,google/gemini-3.1-pro-preview,consensus,all,kappa_topic,0.6303253213400625,0.5781443752583367,0.6853094959868303
+Gemini 3.1 Pro vs consensus,google/gemini-3.1-pro-preview,consensus,all,ac1,0.6674197175543383,0.6113759598238656,0.7249749130759877
+Gemini 3.1 Pro vs consensus,google/gemini-3.1-pro-preview,consensus,all,alpha,0.6501459840777615,0.5831496496890498,0.7094375885090026
+Gemini 3.1 Pro vs consensus,google/gemini-3.1-pro-preview,consensus,all,binary,0.7365591397849462,0.6802211262085184,0.7919118067876152
+Gemini 3.1 Pro vs consensus,google/gemini-3.1-pro-preview,consensus,all,kappa_bin,0.40110395584176634,0.32868184838135955,0.4781710623791685
+Gemini 3.1 Pro vs consensus,google/gemini-3.1-pro-preview,consensus,all,ac1_bin,0.5571105765726365,0.4241926818070765,0.675976709400166
+Gemini 3.1 Pro vs consensus,google/gemini-3.1-pro-preview,consensus,all,match_a,0.5860215053763441,,
+Gemini 3.1 Pro vs consensus,google/gemini-3.1-pro-preview,consensus,all,match_b,0.8494623655913979,,
+Gemini 3.1 Pro vs consensus,google/gemini-3.1-pro-preview,consensus,all,a_match_b_no,0.0,,
+Gemini 3.1 Pro vs consensus,google/gemini-3.1-pro-preview,consensus,all,a_no_b_match,0.26344086021505375,,
+Gemini 3.1 Pro vs consensus,google/gemini-3.1-pro-preview,consensus,all,same_ref_if_both_match,0.9724770642201835,,
+Gemini 3.1 Pro vs others,google/gemini-3.1-pro-preview,_others,all,n,270.0,,
+Gemini 3.1 Pro vs others,google/gemini-3.1-pro-preview,_others,all,exact,0.8296296296296296,,
+Gemini 3.1 Pro vs others,google/gemini-3.1-pro-preview,_others,all,kappa,0.7734816706182747,,
+Gemini 3.1 Pro vs others,google/gemini-3.1-pro-preview,_others,all,kappa_topic,0.7598833192599984,,
+Gemini 3.1 Pro vs others,google/gemini-3.1-pro-preview,_others,all,ac1,0.7997830176664887,,
+Gemini 3.1 Pro vs others,google/gemini-3.1-pro-preview,_others,all,alpha,0.7718476530508958,,
+Gemini 3.1 Pro vs others,google/gemini-3.1-pro-preview,_others,all,binary,0.837037037037037,,
+Gemini 3.1 Pro vs others,google/gemini-3.1-pro-preview,_others,all,kappa_bin,0.6699999999999999,,
+Gemini 3.1 Pro vs others,google/gemini-3.1-pro-preview,_others,all,ac1_bin,0.6848806366047745,,
+Gemini 3.1 Pro vs others,google/gemini-3.1-pro-preview,_others,all,match_a,0.5185185185185185,,
+Gemini 3.1 Pro vs others,google/gemini-3.1-pro-preview,_others,all,match_b,0.6666666666666666,,
+Gemini 3.1 Pro vs others,google/gemini-3.1-pro-preview,_others,all,a_match_b_no,0.007407407407407408,,
+Gemini 3.1 Pro vs others,google/gemini-3.1-pro-preview,_others,all,a_no_b_match,0.15555555555555556,,
+Gemini 3.1 Pro vs others,google/gemini-3.1-pro-preview,_others,all,same_ref_if_both_match,0.9855072463768116,,
+Grok 4.5 vs H1,x-ai/grok-4.5,H1,all,n,146.0,,
+Grok 4.5 vs H1,x-ai/grok-4.5,H1,all,exact,0.678082191780822,0.589041095890411,0.7671353463245224
+Grok 4.5 vs H1,x-ai/grok-4.5,H1,all,kappa,0.6070099077945136,0.5005758937015765,0.7127197990408768
+Grok 4.5 vs H1,x-ai/grok-4.5,H1,all,kappa_topic,0.5787672628019718,0.4708845900951914,0.6897091855471357
+Grok 4.5 vs H1,x-ai/grok-4.5,H1,all,ac1,0.6161612771503527,0.5112806923112448,0.7235895700728104
+Grok 4.5 vs H1,x-ai/grok-4.5,H1,all,alpha,0.6022624829150551,0.4868608212642247,0.7118809605883029
+Grok 4.5 vs H1,x-ai/grok-4.5,H1,all,binary,0.7671232876712328,0.685305105853051,0.851071017826337
+Grok 4.5 vs H1,x-ai/grok-4.5,H1,all,kappa_bin,0.3877651702022693,0.23224497439241643,0.5611067546469308
+Grok 4.5 vs H1,x-ai/grok-4.5,H1,all,ac1_bin,0.6335449579211575,0.47527807908703235,0.7836135839817032
+Grok 4.5 vs H1,x-ai/grok-4.5,H1,all,match_a,0.6712328767123288,,
+Grok 4.5 vs H1,x-ai/grok-4.5,H1,all,match_b,0.8493150684931506,,
+Grok 4.5 vs H1,x-ai/grok-4.5,H1,all,a_match_b_no,0.0273972602739726,,
+Grok 4.5 vs H1,x-ai/grok-4.5,H1,all,a_no_b_match,0.2054794520547945,,
+Grok 4.5 vs H1,x-ai/grok-4.5,H1,all,same_ref_if_both_match,0.8617021276595744,,
+Grok 4.5 vs H2,x-ai/grok-4.5,H2,all,n,139.0,,
+Grok 4.5 vs H2,x-ai/grok-4.5,H2,all,exact,0.6834532374100719,0.5895522388059702,0.7619047619047619
+Grok 4.5 vs H2,x-ai/grok-4.5,H2,all,kappa,0.6116332232664464,0.5062628907230111,0.7016243056691118
+Grok 4.5 vs H2,x-ai/grok-4.5,H2,all,kappa_topic,0.5775764466867244,0.4618235544559936,0.6789678833581608
+Grok 4.5 vs H2,x-ai/grok-4.5,H2,all,ac1,0.6229462716932277,0.5107443722325856,0.7169403336949155
+Grok 4.5 vs H2,x-ai/grok-4.5,H2,all,alpha,0.6069021125624899,0.49369562501478653,0.7003533090860378
+Grok 4.5 vs H2,x-ai/grok-4.5,H2,all,binary,0.7338129496402878,0.6337974411353618,0.8251803751803752
+Grok 4.5 vs H2,x-ai/grok-4.5,H2,all,kappa_bin,0.3080855643750842,0.08120375042752315,0.5071402809705182
+Grok 4.5 vs H2,x-ai/grok-4.5,H2,all,ac1_bin,0.5802489287900428,0.3975032597345596,0.7372095097689543
+Grok 4.5 vs H2,x-ai/grok-4.5,H2,all,match_a,0.6618705035971223,,
+Grok 4.5 vs H2,x-ai/grok-4.5,H2,all,match_b,0.8561151079136691,,
+Grok 4.5 vs H2,x-ai/grok-4.5,H2,all,a_match_b_no,0.03597122302158273,,
+Grok 4.5 vs H2,x-ai/grok-4.5,H2,all,a_no_b_match,0.2302158273381295,,
+Grok 4.5 vs H2,x-ai/grok-4.5,H2,all,same_ref_if_both_match,0.9195402298850575,,
+Grok 4.5 vs consensus,x-ai/grok-4.5,consensus,all,n,103.0,,
+Grok 4.5 vs consensus,x-ai/grok-4.5,consensus,all,exact,0.7572815533980582,0.6458333333333334,0.8518518518518519
+Grok 4.5 vs consensus,x-ai/grok-4.5,consensus,all,kappa,0.7008596654275094,0.5703701593897939,0.811583049327007
+Grok 4.5 vs consensus,x-ai/grok-4.5,consensus,all,kappa_topic,0.6543778801843317,0.5103677348243268,0.7848205233099701
+Grok 4.5 vs consensus,x-ai/grok-4.5,consensus,all,ac1,0.7111609646662927,0.5779546921533768,0.823796085615307
+Grok 4.5 vs consensus,x-ai/grok-4.5,consensus,all,alpha,0.6974616292798111,0.5589800729043535,0.8112945969262773
+Grok 4.5 vs consensus,x-ai/grok-4.5,consensus,all,binary,0.7572815533980582,0.6458333333333334,0.8518518518518519
+Grok 4.5 vs consensus,x-ai/grok-4.5,consensus,all,kappa_bin,0.32995055945875595,0.07721124871011914,0.5635016185110757
+Grok 4.5 vs consensus,x-ai/grok-4.5,consensus,all,ac1_bin,0.6314320475202175,0.4428091949908689,0.7888324873096447
+Grok 4.5 vs consensus,x-ai/grok-4.5,consensus,all,match_a,0.6796116504854369,,
+Grok 4.5 vs consensus,x-ai/grok-4.5,consensus,all,match_b,0.883495145631068,,
+Grok 4.5 vs consensus,x-ai/grok-4.5,consensus,all,a_match_b_no,0.019417475728155338,,
+Grok 4.5 vs consensus,x-ai/grok-4.5,consensus,all,a_no_b_match,0.22330097087378642,,
+Grok 4.5 vs consensus,x-ai/grok-4.5,consensus,all,same_ref_if_both_match,1.0,,
+Grok 4.5 vs others,x-ai/grok-4.5,_others,all,n,146.0,,
+Grok 4.5 vs others,x-ai/grok-4.5,_others,all,exact,0.8767123287671232,,
+Grok 4.5 vs others,x-ai/grok-4.5,_others,all,kappa,0.8409874750408421,,
+Grok 4.5 vs others,x-ai/grok-4.5,_others,all,kappa_topic,0.8253202339846247,,
+Grok 4.5 vs others,x-ai/grok-4.5,_others,all,ac1,0.8540964584524675,,
+Grok 4.5 vs others,x-ai/grok-4.5,_others,all,alpha,0.8414696891740565,,
+Grok 4.5 vs others,x-ai/grok-4.5,_others,all,binary,0.8904109589041096,,
+Grok 4.5 vs others,x-ai/grok-4.5,_others,all,kappa_bin,0.7543121581825831,,
+Grok 4.5 vs others,x-ai/grok-4.5,_others,all,ac1_bin,0.8022015241320914,,
+Grok 4.5 vs others,x-ai/grok-4.5,_others,all,match_a,0.6712328767123288,,
+Grok 4.5 vs others,x-ai/grok-4.5,_others,all,match_b,0.6575342465753424,,
+Grok 4.5 vs others,x-ai/grok-4.5,_others,all,a_match_b_no,0.06164383561643835,,
+Grok 4.5 vs others,x-ai/grok-4.5,_others,all,a_no_b_match,0.04794520547945205,,
+Grok 4.5 vs others,x-ai/grok-4.5,_others,all,same_ref_if_both_match,0.9775280898876404,,
+Qwen3.7 Max vs H1,qwen/qwen3.7-max,H1,all,n,25.0,,
+Qwen3.7 Max vs H1,qwen/qwen3.7-max,H1,all,exact,0.6,0.5,0.7272727272727273
+Qwen3.7 Max vs H1,qwen/qwen3.7-max,H1,all,kappa,0.51171875,0.37407407407407406,0.6555174583709822
+Qwen3.7 Max vs H1,qwen/qwen3.7-max,H1,all,kappa_topic,0.28571428571428575,0.15384615384615383,0.3846153846153846
+Qwen3.7 Max vs H1,qwen/qwen3.7-max,H1,all,ac1,0.5233555767397521,0.40607977508346516,0.6757632995917555
+Qwen3.7 Max vs H1,qwen/qwen3.7-max,H1,all,alpha,0.5124378109452736,0.36338186406460293,0.6553059237599447
+Qwen3.7 Max vs H1,qwen/qwen3.7-max,H1,all,binary,0.68,0.5555555555555556,0.8260869565217391
+Qwen3.7 Max vs H1,qwen/qwen3.7-max,H1,all,kappa_bin,0.23076923076923095,-0.15384615384615358,0.6000862068965513
+Qwen3.7 Max vs H1,qwen/qwen3.7-max,H1,all,ac1_bin,0.46380697050938346,0.26725663716814163,0.7001547743966414
+Qwen3.7 Max vs H1,qwen/qwen3.7-max,H1,all,match_a,0.64,,
+Qwen3.7 Max vs H1,qwen/qwen3.7-max,H1,all,match_b,0.8,,
+Qwen3.7 Max vs H1,qwen/qwen3.7-max,H1,all,a_match_b_no,0.08,,
+Qwen3.7 Max vs H1,qwen/qwen3.7-max,H1,all,a_no_b_match,0.24,,
+Qwen3.7 Max vs H1,qwen/qwen3.7-max,H1,all,same_ref_if_both_match,0.8571428571428571,,
+Qwen3.7 Max vs H2,qwen/qwen3.7-max,H2,all,n,23.0,,
+Qwen3.7 Max vs H2,qwen/qwen3.7-max,H2,all,exact,0.6956521739130435,0.6,0.8095982142857139
+Qwen3.7 Max vs H2,qwen/qwen3.7-max,H2,all,kappa,0.6290322580645161,0.49184589800443457,0.7686109345200254
+Qwen3.7 Max vs H2,qwen/qwen3.7-max,H2,all,kappa_topic,0.39130434782608703,0.22222222222222218,0.5789473684210527
+Qwen3.7 Max vs H2,qwen/qwen3.7-max,H2,all,ac1,0.6377137713771377,0.5249744569172374,0.7754855190364139
+Qwen3.7 Max vs H2,qwen/qwen3.7-max,H2,all,alpha,0.6276595744680851,0.47943188517419744,0.7706293706293706
+Qwen3.7 Max vs H2,qwen/qwen3.7-max,H2,all,binary,0.7391304347826086,0.6666666666666666,0.8333333333333334
+Qwen3.7 Max vs H2,qwen/qwen3.7-max,H2,all,kappa_bin,0.3030303030303029,0.0,0.5777777777777777
+Qwen3.7 Max vs H2,qwen/qwen3.7-max,H2,all,ac1_bin,0.6045845272206303,0.4439024390243903,0.7527929135715801
+Qwen3.7 Max vs H2,qwen/qwen3.7-max,H2,all,match_a,0.6521739130434783,,
+Qwen3.7 Max vs H2,qwen/qwen3.7-max,H2,all,match_b,0.9130434782608695,,
+Qwen3.7 Max vs H2,qwen/qwen3.7-max,H2,all,a_match_b_no,0.0,,
+Qwen3.7 Max vs H2,qwen/qwen3.7-max,H2,all,a_no_b_match,0.2608695652173913,,
+Qwen3.7 Max vs H2,qwen/qwen3.7-max,H2,all,same_ref_if_both_match,0.9333333333333333,,
+Qwen3.7 Max vs consensus,qwen/qwen3.7-max,consensus,all,n,18.0,,
+Qwen3.7 Max vs consensus,qwen/qwen3.7-max,consensus,all,exact,0.7222222222222222,0.6111111111111112,0.8571428571428571
+Qwen3.7 Max vs consensus,qwen/qwen3.7-max,consensus,all,kappa,0.6678966789667897,0.5348950026581605,0.8101396899108682
+Qwen3.7 Max vs consensus,qwen/qwen3.7-max,consensus,all,kappa_topic,0.23076923076923037,0.06647058823529413,0.3333333333333334
+Qwen3.7 Max vs consensus,qwen/qwen3.7-max,consensus,all,ac1,0.6683861459100958,0.5451817082028432,0.832975055998465
+Qwen3.7 Max vs consensus,qwen/qwen3.7-max,consensus,all,alpha,0.6673003802281369,0.514348527705251,0.8147022078107863
+Qwen3.7 Max vs consensus,qwen/qwen3.7-max,consensus,all,binary,0.7222222222222222,0.6111111111111112,0.8571428571428571
+Qwen3.7 Max vs consensus,qwen/qwen3.7-max,consensus,all,kappa_bin,0.32835820895522394,0.0,0.6106870229007633
+Qwen3.7 Max vs consensus,qwen/qwen3.7-max,consensus,all,ac1_bin,0.5555555555555556,0.3170322475036832,0.7809330628803246
+Qwen3.7 Max vs consensus,qwen/qwen3.7-max,consensus,all,match_a,0.6111111111111112,,
+Qwen3.7 Max vs consensus,qwen/qwen3.7-max,consensus,all,match_b,0.8888888888888888,,
+Qwen3.7 Max vs consensus,qwen/qwen3.7-max,consensus,all,a_match_b_no,0.0,,
+Qwen3.7 Max vs consensus,qwen/qwen3.7-max,consensus,all,a_no_b_match,0.2777777777777778,,
+Qwen3.7 Max vs consensus,qwen/qwen3.7-max,consensus,all,same_ref_if_both_match,1.0,,
+Qwen3.7 Max vs others,qwen/qwen3.7-max,_others,all,n,25.0,,
+Qwen3.7 Max vs others,qwen/qwen3.7-max,_others,all,exact,0.92,,
+Qwen3.7 Max vs others,qwen/qwen3.7-max,_others,all,kappa,0.8940677966101696,,
+Qwen3.7 Max vs others,qwen/qwen3.7-max,_others,all,kappa_topic,0.8000000000000002,,
+Qwen3.7 Max vs others,qwen/qwen3.7-max,_others,all,ac1,0.9057670561628347,,
+Qwen3.7 Max vs others,qwen/qwen3.7-max,_others,all,alpha,0.896186440677966,,
+Qwen3.7 Max vs others,qwen/qwen3.7-max,_others,all,binary,0.92,,
+Qwen3.7 Max vs others,qwen/qwen3.7-max,_others,all,kappa_bin,0.826388888888889,,
+Qwen3.7 Max vs others,qwen/qwen3.7-max,_others,all,ac1_bin,0.8516320474777449,,
+Qwen3.7 Max vs others,qwen/qwen3.7-max,_others,all,match_a,0.64,,
+Qwen3.7 Max vs others,qwen/qwen3.7-max,_others,all,match_b,0.64,,
+Qwen3.7 Max vs others,qwen/qwen3.7-max,_others,all,a_match_b_no,0.04,,
+Qwen3.7 Max vs others,qwen/qwen3.7-max,_others,all,a_no_b_match,0.04,,
+Qwen3.7 Max vs others,qwen/qwen3.7-max,_others,all,same_ref_if_both_match,1.0,,
+"WEIRD minus Serbian, pooled humans vs panel",,,all labels,exact,-0.055699750830564776,-0.11250000000000004,0.006249999999999978
+"WEIRD minus Serbian, pooled humans vs panel",,,all labels,kappa_topic,-0.07114153366020881,-0.14113270488032742,0.0007969960966113929
+"WEIRD minus Serbian, pooled humans vs panel",,,all labels,binary,-0.04480897009966778,-0.1364626024590164,0.03750000000000009
+"WEIRD minus Serbian, pooled humans vs panel",,,all labels,ac1,-0.06562652471154318,-0.1332481188313993,0.00797079251601298
+"WEIRD minus Serbian, pooled humans vs panel",,,all labels,match_a,0.009862956810631207,-0.04062499999999991,0.06575451619601323
+"WEIRD minus Serbian, pooled humans vs panel",,,all labels,match_b,-0.006063122923588016,-0.09468085106382973,0.09375
+"WEIRD minus Serbian, pooled humans vs panel",,,all labels,did_match_rate,0.015926079734219223,-0.06692171926910301,0.09062618821292781
+"WEIRD minus Serbian, pooled humans vs panel",,,items labelled by every annotator,exact,-0.05152925531914898,-0.109375,0.014138946627762801
+"WEIRD minus Serbian, pooled humans vs panel",,,items labelled by every annotator,kappa_topic,-0.06275541319956801,-0.1336390531558418,0.01454015343319777
+"WEIRD minus Serbian, pooled humans vs panel",,,items labelled by every annotator,binary,-0.035372340425531945,-0.12812499999999993,0.050000000000000044
+"WEIRD minus Serbian, pooled humans vs panel",,,items labelled by every annotator,ac1,-0.060619271824644994,-0.12998288971086655,0.017100966872776124
+"WEIRD minus Serbian, pooled humans vs panel",,,items labelled by every annotator,match_a,0.01041666666666663,-0.04062499999999991,0.0718852459016393
+"WEIRD minus Serbian, pooled humans vs panel",,,items labelled by every annotator,match_b,0.0012411347517731208,-0.09375,0.10714509940704559
+"WEIRD minus Serbian, pooled humans vs panel",,,items labelled by every annotator,did_match_rate,0.009175531914893509,-0.07660160337460757,0.08749999999999991
+"WEIRD minus Serbian, did per pair t-interval",,,all labels,did_match_rate,0.022172619047619052,-0.08254608841897704,0.12689132651421514
+"WEIRD minus Serbian, H1 vs H2",,,all,kappa_topic,0.01338199513381999,-0.08959678879285907,0.11122853965374752
+"WEIRD minus Serbian, H1 vs H2",,,all,binary,0.00806737588652473,-0.059494422639950376,0.0721311475409836

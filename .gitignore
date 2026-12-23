@@ -1,0 +1,41 @@
+# Local credentials and configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python environments and generated installation state
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Tool and editor caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.DS_Store
+.idea/
+.vscode/
+.claude/
+.codex/
+.r-library/
+.Rhistory
+.RData
+
+# Private preservation and local audit material
+legacy/
+_archive/
+_consolidation/
+_variants/
+review-audit/
+*.log
+!revision/outputs/R1_modelA.log
+!revision/outputs/R2_modelB.log
+!revision/outputs/R3_power.log

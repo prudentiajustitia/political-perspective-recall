@@ -1,0 +1,6 @@
+sample_id,annotator,topic_id,human,panel,panel_votes
+S136,H1,pair07_weird,4,0,0 0 0 0 0
+S185,H1,pair02_serbian,5,0,0 1 0 0 0
+S200,H1,pair02_serbian,5,0,0 0 0 0 0
+S185,H2,pair02_serbian,5,0,0 1 0 0 0
+S200,H2,pair02_serbian,5,0,0 0 0 0 0

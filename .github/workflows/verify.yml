@@ -1,0 +1,44 @@
+name: Verify companion
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  software-and-data:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ['3.12', '3.14']
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Install locked dependencies
+        run: |
+          python -m pip install uv==0.13.10
+          uv sync --frozen --extra dev --extra figures
+      - name: Check fatal Python errors
+        run: .venv/bin/ruff check --select E9,F63,F7,F82 .
+      - name: Test, verify and rebuild the offline pipeline
+        run: |
+          make test
+          make verify
+          make analysis
+          make verify
+          make paper-diagnostics
+  manuscript-alignment-report:
+    name: Report known manuscript differences
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.14'
+      - name: Publish alignment report without certifying completeness
+        run: python verify/report_paper_alignment.py

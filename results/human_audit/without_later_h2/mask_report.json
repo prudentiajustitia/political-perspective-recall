@@ -1,0 +1,33 @@
+{
+  "mask_provenance": "Explicit IDs in the research note, independently confirmed as missing H2 entries in the supplied earlier 2026-11-28 sheet; checked against the completed sheet.",
+  "primary_annotation_sha256": "53fd68336c0cc366b1b76a4ee89346a628cb33dbdc474abb3e6b7157893c2aef",
+  "rows_retained": 320,
+  "annotator_1_labels_retained": 320,
+  "annotator_2_labels_masked": 19,
+  "annotator_2_labels_retained": 301,
+  "items_with_both_labels": 301,
+  "masked_ids": [
+    "S162",
+    "S163",
+    "S164",
+    "S165",
+    "S166",
+    "S167",
+    "S168",
+    "S169",
+    "S170",
+    "S171",
+    "S172",
+    "S173",
+    "S174",
+    "S175",
+    "S176",
+    "S177",
+    "S178",
+    "S179",
+    "S180"
+  ],
+  "original_masked_labels_equal_annotator_1": 19,
+  "annotation_version_note": "The completed sheet also changes H1 S180 from 4 to 2 relative to the earlier sheet. This sensitivity retains completed H1=2 and masks only H2.",
+  "interpretation": "Observed equality does not establish whether labels were produced independently. The primary completed sheet is unchanged."
+}

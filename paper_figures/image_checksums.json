@@ -1,0 +1,14 @@
+{
+  "figure2_full.png": {
+    "sha256": "49cbeb0535c8d4d4f0a8617e479b3e0fb46447de4bb2ec86defe65da94eac9ad",
+    "png_image_data_sha256": "aa59b9d33c916aa89b54f7a7e6e049d12c9a23fa0a930edcd23bfbd40b16a71d"
+  },
+  "heatmap_refs.png": {
+    "sha256": "02a58b6a3008fd0b82c07cd5a440fb4fe928e3526ec893e7416857396df2ccc8",
+    "png_image_data_sha256": "16d4c29adb08d3696dc3c4d1ff30c0045d928d6679dddc5123b5d03848eecb34"
+  },
+  "new_method.png": {
+    "sha256": "525739b1d7089826851f289c04f4b1fff5a25aed67e9af396d94b9cc093fb50a",
+    "png_image_data_sha256": "cde4268499be5eedafba28357159164f97b213d4d119d352be363ddfca32fbb1"
+  }
+}

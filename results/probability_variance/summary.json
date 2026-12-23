@@ -1,0 +1,82 @@
+{
+  "judge_indicator": {
+    "components": [
+      {
+        "component": "target",
+        "variance": 0.09526213080168776,
+        "exact_variance": "180617/1896000",
+        "share": 0.39039759653001105,
+        "sd": 0.3086456395313042
+      },
+      {
+        "component": "model",
+        "variance": 0.0028848385264524505,
+        "exact_variance": "142211/49296000",
+        "share": 0.011822473606524261,
+        "sd": 0.05371069285023654
+      },
+      {
+        "component": "model_target",
+        "variance": 0.08129987339816912,
+        "exact_variance": "831609901/10228920000",
+        "share": 0.3331783039675308,
+        "sd": 0.2851313265815756
+      },
+      {
+        "component": "judge_residual",
+        "variance": 0.06456626506024096,
+        "exact_variance": "5359/83000",
+        "share": 0.26460162589593383,
+        "sd": 0.2540989277038393
+      }
+    ],
+    "dimensions": {
+      "targets": 80,
+      "models": 13,
+      "cells": 1040,
+      "observations": 5190,
+      "within_df": 4150,
+      "mean_inverse_cell_n": 0.20048076923076924
+    }
+  },
+  "majority_vote": {
+    "components": [
+      {
+        "component": "target",
+        "variance": 0.10483812074001947,
+        "exact_variance": "17227/164320",
+        "share": 0.43261093392933375,
+        "sd": 0.3237871534511823
+      },
+      {
+        "component": "model",
+        "variance": 0.0043025803310613436,
+        "exact_variance": "707/164320",
+        "share": 0.01775445116898119,
+        "sd": 0.06559405713219257
+      },
+      {
+        "component": "model_target",
+        "variance": 0.13319741966893867,
+        "exact_variance": "21887/164320",
+        "share": 0.5496346149016851,
+        "sd": 0.3649622167689947
+      }
+    ],
+    "dimensions": {
+      "targets": 80,
+      "models": 13,
+      "cells": 1040,
+      "observations": 1040,
+      "within_df": 0,
+      "mean_inverse_cell_n": 1.0
+    }
+  },
+  "provenance": {
+    "method": "Unbiased two-way crossed moment estimates on equal-weighted cell means",
+    "source": "Independent reconstruction from the final manuscript; not a recovered original script",
+    "input_sha256": "54fc185f0fbd8ad1e11a68b631e2a4bc18b3cf18779c1f5cd334bfcb979a03e8",
+    "missingness": "Use observed judge indicators; mean inverse cell size corrects interaction noise",
+    "scope": "Observable-scale check, separate from the latent-logit model variance shares"
+  }
+}

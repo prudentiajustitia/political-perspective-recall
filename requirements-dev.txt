@@ -1,0 +1,2 @@
+# Runtime, offline tests, static checks and figure generation.
+-e .[dev,figures]

@@ -1,0 +1,8 @@
+{
+  "standardization": "Equal weights over 80 references and the five base judges",
+  "common_scale_us_minus_china_pp": -2.87989857877492,
+  "common_scale_frontier_minus_larger_pp": 3.763163651757828,
+  "common_scale_frontier_minus_smaller_pp": 7.932278416046101,
+  "rank_correlation_with_raw_split_credit": 0.9931233604247167,
+  "max_absolute_change_from_raw_pp": 2.068232549639748
+}

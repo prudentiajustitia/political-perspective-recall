@@ -1,0 +1,12 @@
+{
+  "source_filename": "PRIVATE_key.csv",
+  "source_sha256": "2d10c2021d5e62a19846636c0577b75f6f399b31de2689e2ce435ade45715f7e",
+  "rows": 1040,
+  "published_fields": [
+    "model",
+    "topic_id",
+    "gen_index"
+  ],
+  "validation": "Same 1,040 outputs, panel labels, vote multisets and panel sizes as the exact-text reconstruction; same 320 sampled outputs and 1,597 sampled judge votes.",
+  "purpose": "Preserve original row order for fixed-seed human-imputation reproduction. This file contains model/output identifiers, not annotator identities."
+}

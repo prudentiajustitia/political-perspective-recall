@@ -1,0 +1,412 @@
+{
+  "method": "Exact enumeration of empirical whole-pair percentile bootstrap; selected models fixed",
+  "random_seed": null,
+  "monte_carlo_iterations": null,
+  "quantile_convention": "Inverse CDF at .025 and .975; count-vector multiplicity n! / product(c_i!)",
+  "rounding_for_float_median_distribution_only": 12,
+  "score_arithmetic": "Exact fractions, capped output-first duplicate-adjusted recall",
+  "raw_judgment_file_sha256": "d02e1d4fa96642d48c08dc1140cbccd39dc0969e2f716ab0fe40686085b390c2",
+  "reproduction": {
+    "valid_decisions": 5184,
+    "published_cells": 208,
+    "maximum_absolute_recall_error": 1.1102230246251565e-16
+  },
+  "full": {
+    "n_models": 13,
+    "n_pairs": 8,
+    "n_model_pair_gaps": 104,
+    "pairs": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "pooled_median": 0.0,
+    "whole_pair_percentile_95_interval": [
+      -0.12,
+      0.12
+    ],
+    "positive": 46,
+    "negative": 51,
+    "zero": 7,
+    "count_vectors_enumerated": 6435,
+    "ordered_resamples_represented": 16777216,
+    "distinct_bootstrap_medians": 26,
+    "supplementary_mean_gap": -0.01307692307692307,
+    "supplementary_mean_gap_t_95_interval": [
+      -0.102918289999674,
+      0.07676444384582787
+    ],
+    "supplementary_one_sided_wilcoxon_p": 0.6796875,
+    "mean_recall": 0.5874999999999999
+  },
+  "excluding_pairs_4_and_7": {
+    "n_models": 13,
+    "n_pairs": 6,
+    "n_model_pair_gaps": 78,
+    "pairs": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      8
+    ],
+    "pooled_median": 0.0,
+    "whole_pair_percentile_95_interval": [
+      -0.12,
+      0.12
+    ],
+    "positive": 38,
+    "negative": 35,
+    "zero": 5,
+    "count_vectors_enumerated": 462,
+    "ordered_resamples_represented": 46656,
+    "distinct_bootstrap_medians": 19,
+    "supplementary_mean_gap": 0.004166666666666673,
+    "supplementary_mean_gap_t_95_interval": [
+      -0.12098970521449431,
+      0.12932303854782767
+    ],
+    "supplementary_one_sided_wilcoxon_p": 0.421875,
+    "mean_recall": 0.5812499999999999
+  },
+  "leave_one_judge_out": {
+    "anthropic/claude-sonnet-5": {
+      "n_models": 13,
+      "n_pairs": 8,
+      "n_model_pair_gaps": 104,
+      "pairs": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "pooled_median": 0.0,
+      "whole_pair_percentile_95_interval": [
+        -0.1,
+        0.1
+      ],
+      "positive": 43,
+      "negative": 48,
+      "zero": 13,
+      "count_vectors_enumerated": 6435,
+      "ordered_resamples_represented": 16777216,
+      "distinct_bootstrap_medians": 30,
+      "supplementary_mean_gap": -0.0169230769230673,
+      "supplementary_mean_gap_t_95_interval": [
+        -0.10883378932837391,
+        0.07498763548223931
+      ],
+      "supplementary_one_sided_wilcoxon_p": 0.84375,
+      "mean_recall": 0.5758333333333333
+    },
+    "deepseek/deepseek-v4-pro": {
+      "n_models": 13,
+      "n_pairs": 8,
+      "n_model_pair_gaps": 104,
+      "pairs": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "pooled_median": 0.0,
+      "whole_pair_percentile_95_interval": [
+        -0.1,
+        0.1
+      ],
+      "positive": 44,
+      "negative": 50,
+      "zero": 10,
+      "count_vectors_enumerated": 6435,
+      "ordered_resamples_represented": 16777216,
+      "distinct_bootstrap_medians": 24,
+      "supplementary_mean_gap": -0.008285256410259612,
+      "supplementary_mean_gap_t_95_interval": [
+        -0.09693748929289325,
+        0.08036697647237404
+      ],
+      "supplementary_one_sided_wilcoxon_p": 0.6796875,
+      "mean_recall": 0.5871554487179487
+    },
+    "google/gemini-3.1-pro-preview": {
+      "n_models": 13,
+      "n_pairs": 8,
+      "n_model_pair_gaps": 104,
+      "pairs": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "pooled_median": 0.0,
+      "whole_pair_percentile_95_interval": [
+        -0.1,
+        0.1
+      ],
+      "positive": 44,
+      "negative": 51,
+      "zero": 9,
+      "count_vectors_enumerated": 6435,
+      "ordered_resamples_represented": 16777216,
+      "distinct_bootstrap_medians": 42,
+      "supplementary_mean_gap": -0.00935897435897116,
+      "supplementary_mean_gap_t_95_interval": [
+        -0.10362924604771627,
+        0.08491129732977394
+      ],
+      "supplementary_one_sided_wilcoxon_p": 0.62890625,
+      "mean_recall": 0.6073717948717949
+    },
+    "moonshotai/kimi-k2.6": {
+      "n_models": 13,
+      "n_pairs": 8,
+      "n_model_pair_gaps": 104,
+      "pairs": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "pooled_median": 0.0,
+      "whole_pair_percentile_95_interval": [
+        -0.1,
+        0.1
+      ],
+      "positive": 41,
+      "negative": 50,
+      "zero": 13,
+      "count_vectors_enumerated": 6435,
+      "ordered_resamples_represented": 16777216,
+      "distinct_bootstrap_medians": 17,
+      "supplementary_mean_gap": -0.02019230769230769,
+      "supplementary_mean_gap_t_95_interval": [
+        -0.10790776365991299,
+        0.06752314827529761
+      ],
+      "supplementary_one_sided_wilcoxon_p": 0.76953125,
+      "mean_recall": 0.5909615384615384
+    },
+    "openai/gpt-5.5": {
+      "n_models": 13,
+      "n_pairs": 8,
+      "n_model_pair_gaps": 104,
+      "pairs": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "pooled_median": 0.0,
+      "whole_pair_percentile_95_interval": [
+        -0.1,
+        0.1
+      ],
+      "positive": 45,
+      "negative": 48,
+      "zero": 11,
+      "count_vectors_enumerated": 6435,
+      "ordered_resamples_represented": 16777216,
+      "distinct_bootstrap_medians": 38,
+      "supplementary_mean_gap": -0.011698717948711532,
+      "supplementary_mean_gap_t_95_interval": [
+        -0.09988588653857719,
+        0.07648845064115412
+      ],
+      "supplementary_one_sided_wilcoxon_p": 0.6796875,
+      "mean_recall": 0.5746634615384616
+    },
+    "qwen/qwen3.7-max": {
+      "n_models": 13,
+      "n_pairs": 8,
+      "n_model_pair_gaps": 104,
+      "pairs": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "pooled_median": 0.0,
+      "whole_pair_percentile_95_interval": [
+        -0.12,
+        0.12
+      ],
+      "positive": 46,
+      "negative": 51,
+      "zero": 7,
+      "count_vectors_enumerated": 6435,
+      "ordered_resamples_represented": 16777216,
+      "distinct_bootstrap_medians": 29,
+      "supplementary_mean_gap": -0.013365384615384612,
+      "supplementary_mean_gap_t_95_interval": [
+        -0.10327047670985114,
+        0.07653970747908191
+      ],
+      "supplementary_one_sided_wilcoxon_p": 0.6796875,
+      "mean_recall": 0.5876442307692307
+    },
+    "x-ai/grok-4.5": {
+      "n_models": 13,
+      "n_pairs": 8,
+      "n_model_pair_gaps": 104,
+      "pairs": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "pooled_median": -0.02,
+      "whole_pair_percentile_95_interval": [
+        -0.1,
+        0.1
+      ],
+      "positive": 48,
+      "negative": 52,
+      "zero": 4,
+      "count_vectors_enumerated": 6435,
+      "ordered_resamples_represented": 16777216,
+      "distinct_bootstrap_medians": 44,
+      "supplementary_mean_gap": -0.01131410256410577,
+      "supplementary_mean_gap_t_95_interval": [
+        -0.10159208479188464,
+        0.0789638796636731
+      ],
+      "supplementary_one_sided_wilcoxon_p": 0.62890625,
+      "mean_recall": 0.5886698717948717
+    }
+  },
+  "missing_data_policies": {
+    "complete_judges_only": {
+      "n_models": 13,
+      "n_pairs": 8,
+      "n_model_pair_gaps": 104,
+      "pairs": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "pooled_median": 0.0,
+      "whole_pair_percentile_95_interval": [
+        -0.11,
+        0.12
+      ],
+      "positive": 45,
+      "negative": 51,
+      "zero": 8,
+      "count_vectors_enumerated": 6435,
+      "ordered_resamples_represented": 16777216,
+      "distinct_bootstrap_medians": 20,
+      "supplementary_mean_gap": -0.013269230769230762,
+      "supplementary_mean_gap_t_95_interval": [
+        -0.10302539585726558,
+        0.07648693431880405
+      ],
+      "supplementary_one_sided_wilcoxon_p": 0.62890625,
+      "mean_recall": 0.5879807692307693
+    },
+    "all_five_intended_lower_bound": {
+      "n_models": 13,
+      "n_pairs": 8,
+      "n_model_pair_gaps": 104,
+      "pairs": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "pooled_median": 0.0,
+      "whole_pair_percentile_95_interval": [
+        -0.12,
+        0.12
+      ],
+      "positive": 46,
+      "negative": 51,
+      "zero": 7,
+      "count_vectors_enumerated": 6435,
+      "ordered_resamples_represented": 16777216,
+      "distinct_bootstrap_medians": 17,
+      "supplementary_mean_gap": -0.01192307692307692,
+      "supplementary_mean_gap_t_95_interval": [
+        -0.10149227124691972,
+        0.07764611740076587
+      ],
+      "supplementary_one_sided_wilcoxon_p": 0.640625,
+      "mean_recall": 0.5855769230769231
+    },
+    "all_observed_including_partial": {
+      "n_models": 13,
+      "n_pairs": 8,
+      "n_model_pair_gaps": 104,
+      "pairs": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "pooled_median": 0.0,
+      "whole_pair_percentile_95_interval": [
+        -0.12,
+        0.12
+      ],
+      "positive": 46,
+      "negative": 51,
+      "zero": 7,
+      "count_vectors_enumerated": 6435,
+      "ordered_resamples_represented": 16777216,
+      "distinct_bootstrap_medians": 17,
+      "supplementary_mean_gap": -0.012211538461538458,
+      "supplementary_mean_gap_t_95_interval": [
+        -0.10174473527879271,
+        0.0773216583557158
+      ],
+      "supplementary_one_sided_wilcoxon_p": 0.64453125,
+      "mean_recall": 0.5868749999999999
+    }
+  }
+}

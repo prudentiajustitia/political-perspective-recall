@@ -1,0 +1,169 @@
+Fitting the reduced augmented model from Appendix C.2
+
+== augmented_reduced singular: FALSE AIC: 3419.236 
+           grp        var1 var2       vcov     sdcor
+1 model:ref_id (Intercept) <NA> 11.8071683 3.4361560
+2       ref_id (Intercept) <NA> 25.9449575 5.0936193
+3        model (Intercept) <NA>  0.5516297 0.7427178
+                                       Estimate Std. Error     z value
+(Intercept)                           2.3283398  0.6564077   3.5470942
+setting                              -0.2876445  1.2048160  -0.2387456
+judge_fdeepseek/deepseek-v4-pro      -0.8537973  0.1915447  -4.4574304
+judge_fgoogle/gemini-3.1-pro-preview -2.4512151  0.2129659 -11.5098969
+judge_fmoonshotai/kimi-k2.6          -1.1698395  0.1942445  -6.0225094
+judge_fopenai/gpt-5.5                 0.2053177  0.1985501   1.0340849
+judge_fqwen/qwen3.7-max              -1.0013954  0.5862443  -1.7081538
+judge_fx-ai/grok-4.5                 -1.0108193  0.2461087  -4.1072069
+                                         Pr(>|z|)
+(Intercept)                          3.895053e-04
+setting                              8.113029e-01
+judge_fdeepseek/deepseek-v4-pro      8.294795e-06
+judge_fgoogle/gemini-3.1-pro-preview 1.176189e-30
+judge_fmoonshotai/kimi-k2.6          1.717334e-09
+judge_fopenai/gpt-5.5                3.010965e-01
+judge_fqwen/qwen3.7-max              8.760781e-02
+judge_fx-ai/grok-4.5                 4.004725e-05
+              group   variance      share
+1      model:ref_id 11.8071683 0.28386967
+2            ref_id 25.9449575 0.62377247
+3             model  0.5516297 0.01326236
+4 logistic_residual  3.2898681 0.07909549
+Fitting the augmented judge-by-setting model
+
+== augmented_interaction singular: FALSE AIC: 3420.394 
+           grp        var1 var2       vcov     sdcor
+1 model:ref_id (Intercept) <NA> 11.9563453 3.4577949
+2       ref_id (Intercept) <NA> 26.3478525 5.1330159
+3        model (Intercept) <NA>  0.5600655 0.7483753
+                                                Estimate Std. Error
+(Intercept)                                   2.35839078  0.6616927
+setting                                       0.09682715  1.2405001
+judge_fdeepseek/deepseek-v4-pro              -0.88127489  0.1932134
+judge_fgoogle/gemini-3.1-pro-preview         -2.48140467  0.2148125
+judge_fmoonshotai/kimi-k2.6                  -1.18090915  0.1955840
+judge_fopenai/gpt-5.5                         0.19515831  0.1996603
+judge_fqwen/qwen3.7-max                      -1.02498447  0.5890615
+judge_fx-ai/grok-4.5                         -1.03677240  0.2479535
+setting:judge_fdeepseek/deepseek-v4-pro      -0.74160203  0.3841756
+setting:judge_fgoogle/gemini-3.1-pro-preview -0.75401953  0.4119861
+setting:judge_fmoonshotai/kimi-k2.6           0.16762621  0.3866030
+setting:judge_fopenai/gpt-5.5                -0.37141716  0.3988088
+setting:judge_fqwen/qwen3.7-max               0.27872500  1.1628053
+setting:judge_fx-ai/grok-4.5                 -0.79398153  0.4905265
+                                                  z value     Pr(>|z|)
+(Intercept)                                    3.56417841 3.649976e-04
+setting                                        0.07805493 9.377844e-01
+judge_fdeepseek/deepseek-v4-pro               -4.56114788 5.087473e-06
+judge_fgoogle/gemini-3.1-pro-preview         -11.55148856 7.255281e-31
+judge_fmoonshotai/kimi-k2.6                   -6.03786155 1.561700e-09
+judge_fopenai/gpt-5.5                          0.97745175 3.283456e-01
+judge_fqwen/qwen3.7-max                       -1.74002959 8.185382e-02
+judge_fx-ai/grok-4.5                          -4.18131738 2.898250e-05
+setting:judge_fdeepseek/deepseek-v4-pro       -1.93037229 5.356073e-02
+setting:judge_fgoogle/gemini-3.1-pro-preview  -1.83020617 6.721912e-02
+setting:judge_fmoonshotai/kimi-k2.6            0.43358749 6.645880e-01
+setting:judge_fopenai/gpt-5.5                 -0.93131627 3.516900e-01
+setting:judge_fqwen/qwen3.7-max                0.23970049 8.105625e-01
+setting:judge_fx-ai/grok-4.5                  -1.61863113 1.055267e-01
+              group   variance      share
+1      model:ref_id 11.9563453 0.28363401
+2            ref_id 26.3478525 0.62503607
+3             model  0.5600655 0.01328614
+4 logistic_residual  3.2898681 0.07804379
+Data: jr
+Models:
+reduced: recovered ~ setting + judge_f + (1 | ref_id) + (1 | model:ref_id) + (1 | model)
+interact: recovered ~ setting + judge_f + (1 | ref_id) + (1 | model:ref_id) + (1 | model) + setting:judge_f
+         npar    AIC    BIC  logLik -2*log(L)  Chisq Df Pr(>Chisq)  
+reduced    11 3419.2 3491.3 -1698.6    3397.2                       
+interact   17 3420.4 3531.8 -1693.2    3386.4 10.842  6    0.09337 .
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+Fitting full augmented and baseline specifications
+boundary (singular) fit: see help('isSingular')
+
+== augmented_full singular: TRUE AIC: 3427.236 
+                 grp        var1 var2         vcov        sdcor
+1       model.ref_id (Intercept) <NA> 1.180716e+01 3.436154e+00
+2 model.pair.setting (Intercept) <NA> 0.000000e+00 0.000000e+00
+3             ref_id (Intercept) <NA> 2.594487e+01 5.093611e+00
+4       pair.setting (Intercept) <NA> 9.906898e-15 9.953340e-08
+5              model     setting <NA> 0.000000e+00 0.000000e+00
+6            model.1 (Intercept) <NA> 5.516286e-01 7.427170e-01
+7               pair (Intercept) <NA> 0.000000e+00 0.000000e+00
+                                       Estimate Std. Error     z value
+(Intercept)                           2.3283313  0.6378187   3.6504597
+setting                              -0.2876493  1.1808854  -0.2435878
+judge_fdeepseek/deepseek-v4-pro      -0.8537966  0.1856893  -4.5979840
+judge_fgoogle/gemini-3.1-pro-preview -2.4512136  0.1994249 -12.2914111
+judge_fmoonshotai/kimi-k2.6          -1.1698383  0.1878553  -6.2273355
+judge_fopenai/gpt-5.5                 0.2053185  0.1918885   1.0699885
+judge_fqwen/qwen3.7-max              -1.0013929  0.5915724  -1.6927647
+judge_fx-ai/grok-4.5                 -1.0108175  0.2391024  -4.2275512
+                                         Pr(>|z|)
+(Intercept)                          2.617713e-04
+setting                              8.075501e-01
+judge_fdeepseek/deepseek-v4-pro      4.265987e-06
+judge_fgoogle/gemini-3.1-pro-preview 1.007321e-34
+judge_fmoonshotai/kimi-k2.6          4.744345e-10
+judge_fopenai/gpt-5.5                2.846245e-01
+judge_fqwen/qwen3.7-max              9.050026e-02
+judge_fx-ai/grok-4.5                 2.362484e-05
+               group     variance        share
+1       model.ref_id 1.180716e+01 2.838701e-01
+2 model.pair.setting 0.000000e+00 0.000000e+00
+3             ref_id 2.594487e+01 6.237719e-01
+4       pair.setting 9.906898e-15 2.381837e-16
+5              model 0.000000e+00 0.000000e+00
+6            model.1 5.516286e-01 1.326237e-02
+7               pair 0.000000e+00 0.000000e+00
+8  logistic_residual 3.289868e+00 7.909568e-02
+boundary (singular) fit: see help('isSingular')
+
+== baseline singular: TRUE AIC: 4472.775 
+                 grp        var1 var2      vcov     sdcor
+1 model.pair.setting (Intercept) <NA> 0.7716212 0.8784197
+2             ref_id (Intercept) <NA> 8.1736502 2.8589596
+3       pair.setting (Intercept) <NA> 0.0000000 0.0000000
+4              model     setting <NA> 0.0000000 0.0000000
+5            model.1 (Intercept) <NA> 0.1908403 0.4368527
+6               pair (Intercept) <NA> 0.0000000 0.0000000
+                                        Estimate Std. Error    z value
+(Intercept)                           1.13670065  0.3635559  3.1266190
+setting                              -0.07337571  0.6639756 -0.1105096
+judge_fdeepseek/deepseek-v4-pro      -0.42217349  0.1296648 -3.2558847
+judge_fgoogle/gemini-3.1-pro-preview -1.20807288  0.1343820 -8.9898408
+judge_fmoonshotai/kimi-k2.6          -0.57691395  0.1296891 -4.4484377
+judge_fopenai/gpt-5.5                 0.09495821  0.1349847  0.7034739
+judge_fqwen/qwen3.7-max              -0.47455258  0.3676585 -1.2907427
+judge_fx-ai/grok-4.5                 -0.49193414  0.1655503 -2.9715088
+                                         Pr(>|z|)
+(Intercept)                          1.768289e-03
+setting                              9.120052e-01
+judge_fdeepseek/deepseek-v4-pro      1.130396e-03
+judge_fgoogle/gemini-3.1-pro-preview 2.475887e-19
+judge_fmoonshotai/kimi-k2.6          8.649714e-06
+judge_fopenai/gpt-5.5                4.817604e-01
+judge_fqwen/qwen3.7-max              1.967929e-01
+judge_fx-ai/grok-4.5                 2.963404e-03
+               group  variance      share
+1 model.pair.setting 0.7716212 0.06209742
+2             ref_id 8.1736502 0.65778718
+3       pair.setting 0.0000000 0.00000000
+4              model 0.0000000 0.00000000
+5            model.1 0.1908403 0.01535817
+6               pair 0.0000000 0.00000000
+7  logistic_residual 3.2898681 0.26475724
+Data: jr
+Models:
+baseline: recovered ~ setting + judge_f + (1 | model) + (0 + setting | model) + (1 | pair) + (1 | pair:setting) + (1 | ref_id) + (1 | model:pair:setting)
+full: recovered ~ setting + judge_f + ((1 | model) + (0 + setting | model)) + (1 | pair) + (1 | pair:setting) + (1 | ref_id) + (1 | model:pair:setting) + (1 | model:ref_id)
+         npar    AIC    BIC  logLik -2*log(L)  Chisq Df Pr(>Chisq)    
+baseline   14 4472.8 4564.5 -2222.4    4444.8                         
+full       15 3427.2 3525.6 -1698.6    3397.2 1047.5  1  < 2.2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+Profiling setting in the fixed-judge baseline
+           2.5 %   97.5 %
+setting -1.40562 1.255096
+Completed independent augmented-model reconstruction

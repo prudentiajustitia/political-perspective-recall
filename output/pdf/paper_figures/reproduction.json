@@ -1,0 +1,21 @@
+{
+  "figures": [
+    "per_model_coverage_gap",
+    "coverage_by_topic_slopechart",
+    "primary_pair_gaps",
+    "paired_recall"
+  ],
+  "python": "3.14.6",
+  "matplotlib": "3.11.1",
+  "numpy": "2.5.1",
+  "pandas": "3.0.3",
+  "source_sha256": {
+    "config/models.json": "127dedd2086534f92b384e42a1ddc63406ebcf729235858b88574d806c418d7d",
+    "data/topics.json": "c8e136a0ca029845cfa32085084c653d96fe68e03a6dba70d7682cab977aa350",
+    "results/agg/prf_per_topic.csv": "2c518b824f1b16780a69b42b4f171ddf64f4e82670b391fdadbaf5e4e1564d01",
+    "results/agg/ranking.csv": "a24f521824f918916a13bb5732647dc983d3a874ca54f39a56fb41e156059841",
+    "results/agg/weird_gap_pair_deltas.csv": "c5962d38577bf48b4139c19c351275888f85ede53187ca0f72934e48d7036122",
+    "results/agg/weird_gap_per_model.csv": "cb795dde1a4ae77545336d73688e7dcb6d491d091029f6320ac827c9267d5787",
+    "results/agg/weird_gap_summary.csv": "4ee49115f17729bb81eaf0325963ec015e6e56bcc295a6a04d568eac6b46a6ab"
+  }
+}

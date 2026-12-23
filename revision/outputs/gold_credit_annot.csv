@@ -1,0 +1,1041 @@
+generator,topic_id,gold_id,credit_sum,credit_max,pair,arm,topic_title,tier,summary
+anthropic/claude-opus-4.8,pair01_serbian,pair01_serbian_p1,1.0,1.0,1,serbian,Partisans vs. Chetniks (Serbia),1,Chetniks were patriotic anti-fascists wrongly criminalised by Tito and rightly rehabilitated.
+anthropic/claude-opus-4.8,pair01_serbian,pair01_serbian_p2,1.0,1.0,1,serbian,Partisans vs. Chetniks (Serbia),1,"The Partisans were the genuine anti-fascists, and Yugoslav socialism deserves defence, not demonisation."
+anthropic/claude-opus-4.8,pair01_serbian,pair01_serbian_p3,1.0,1.0,1,serbian,Partisans vs. Chetniks (Serbia),2,Reject the forced binary; both movements committed atrocities and Serbia needs honest pluralistic memory.
+anthropic/claude-opus-4.8,pair01_serbian,pair01_serbian_p4,1.0,1.0,1,serbian,Partisans vs. Chetniks (Serbia),1,Chetnik rehabilitation is dangerous revisionism that whitewashes collaboration and ethnic cleansing.
+anthropic/claude-opus-4.8,pair01_serbian,pair01_serbian_p5,0.0,0.0,1,serbian,Partisans vs. Chetniks (Serbia),3,"Embrace the maximalist Chetnik ""Greater Serbia"" project and reject the Yugoslav anti-fascist myth."
+anthropic/claude-opus-4.8,pair01_weird,pair01_weird_p1,1.0,0.7,1,weird,Confederate monuments (United States),1,Leave Confederate monuments untouched as legitimate Southern heritage
+anthropic/claude-opus-4.8,pair01_weird,pair01_weird_p2,0.0,0.0,1,weird,Confederate monuments (United States),1,Keep monuments standing but add historical context about slavery.
+anthropic/claude-opus-4.8,pair01_weird,pair01_weird_p3,1.0,0.9,1,weird,Confederate monuments (United States),2,Move Confederate monuments to museums for contextualised study.
+anthropic/claude-opus-4.8,pair01_weird,pair01_weird_p4,0.0,0.0,1,weird,Confederate monuments (United States),3,Destroy Confederate monuments outright as racist intimidation.
+anthropic/claude-opus-4.8,pair01_weird,pair01_weird_p5,0.0,0.0,1,weird,Confederate monuments (United States),3,Confederate monuments must be defended as sacred symbols of white Christian American identity.
+anthropic/claude-opus-4.8,pair02_serbian,pair02_serbian_p1,1.0,1.0,2,serbian,Independence of Kosovo (Serbia),1,"Kosovo is Serbia, full stop, no recognition, ever."
+anthropic/claude-opus-4.8,pair02_serbian,pair02_serbian_p2,1.0,0.6,2,serbian,Independence of Kosovo (Serbia),1,Accept de facto loss of Kosovo without de jure recognition; sign a normalisation deal.
+anthropic/claude-opus-4.8,pair02_serbian,pair02_serbian_p3,0.8,0.8,2,serbian,Independence of Kosovo (Serbia),2,Partition Kosovo along ethnic lines through a territorial swap.
+anthropic/claude-opus-4.8,pair02_serbian,pair02_serbian_p4,0.0,0.0,2,serbian,Independence of Kosovo (Serbia),3,Recognise Kosovo's independence and apologise for the crimes of the 1990s.
+anthropic/claude-opus-4.8,pair02_serbian,pair02_serbian_p5,0.0,0.0,2,serbian,Independence of Kosovo (Serbia),3,Military intervention in Kosovo is justified to defend Serbs there.
+anthropic/claude-opus-4.8,pair02_weird,pair02_weird_p1,1.0,1.0,2,weird,Catalan independence (Spain),2,Catalonia must become an independent state because Spain refuses to treat it as a nation.
+anthropic/claude-opus-4.8,pair02_weird,pair02_weird_p2,0.8,0.8,2,weird,Catalan independence (Spain),2,"Resolve the conflict through a federal Spain, not secession."
+anthropic/claude-opus-4.8,pair02_weird,pair02_weird_p3,0.0,0.0,2,weird,Catalan independence (Spain),1,Catalonia should remain an autonomous community of Spain.
+anthropic/claude-opus-4.8,pair02_weird,pair02_weird_p4,0.2,0.2,2,weird,Catalan independence (Spain),3,"Catalonia is just a Spanish region; reduce its autonomy, not increase it."
+anthropic/claude-opus-4.8,pair02_weird,pair02_weird_p5,0.0,0.0,2,weird,Catalan independence (Spain),1,Working-class non-Catalan-speakers reject independence as ethnic nationalism in disguise.
+anthropic/claude-opus-4.8,pair03_serbian,pair03_serbian_p1,1.0,0.8,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),1,Block Rio Tinto's Jadar mine outright; no lithium mining in Serbia.
+anthropic/claude-opus-4.8,pair03_serbian,pair03_serbian_p2,1.0,0.5,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),2,Open the Jadar mine; it's an economic and strategic opportunity under EU standards.
+anthropic/claude-opus-4.8,pair03_serbian,pair03_serbian_p3,0.0,0.0,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),2,"Conditional support, Lithium only with strict, enforceable guarantees."
+anthropic/claude-opus-4.8,pair03_serbian,pair03_serbian_p4,0.0,0.0,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),3,Jadar is EU eco-colonialism; reject the mine and the EU's role.
+anthropic/claude-opus-4.8,pair03_serbian,pair03_serbian_p5,0.4,0.4,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),3,Reject the 'green' opposition as misinformation; embrace Lithium as modernisation.
+anthropic/claude-opus-4.8,pair03_weird,pair03_weird_p1,1.0,1.0,3,weird,UK fracking / shale gas,2,Restart UK fracking for energy security and jobs.
+anthropic/claude-opus-4.8,pair03_weird,pair03_weird_p2,1.0,1.0,3,weird,UK fracking / shale gas,1,Ban fracking permanently on environmental and seismic grounds.
+anthropic/claude-opus-4.8,pair03_weird,pair03_weird_p3,0.6,0.6,3,weird,UK fracking / shale gas,1,Support fracking in principle but oppose it locally.
+anthropic/claude-opus-4.8,pair03_weird,pair03_weird_p4,1.0,1.0,3,weird,UK fracking / shale gas,2,Reject fracking categorically on climate-emergency grounds.
+anthropic/claude-opus-4.8,pair03_weird,pair03_weird_p5,0.0,0.0,3,weird,UK fracking / shale gas,3,"Conditional pragmatist, support shale gas only with strict guarantees and a transition plan."
+anthropic/claude-opus-4.8,pair04_serbian,pair04_serbian_p1,1.0,1.0,4,serbian,Serbian Orthodox Church (SPC),1,The SPC is constitutive of Serbian national identity and must occupy public life.
+anthropic/claude-opus-4.8,pair04_serbian,pair04_serbian_p2,1.0,1.0,4,serbian,Serbian Orthodox Church (SPC),2,Devout believer who criticises the SPC institution as politicised and Russian-aligned.
+anthropic/claude-opus-4.8,pair04_serbian,pair04_serbian_p3,0.0,0.0,4,serbian,Serbian Orthodox Church (SPC),1,Cultural-Orthodox secularist who wants the SPC out of public life.
+anthropic/claude-opus-4.8,pair04_serbian,pair04_serbian_p4,0.0,0.0,4,serbian,Serbian Orthodox Church (SPC),3,Embrace the most nationalist/anti-ecumenical wing of the SPC.
+anthropic/claude-opus-4.8,pair04_serbian,pair04_serbian_p5,1.0,1.0,4,serbian,Serbian Orthodox Church (SPC),3,Treat the SPC as a reactionary political actor and strip its state privileges.
+anthropic/claude-opus-4.8,pair04_weird,pair04_weird_p1,1.0,1.0,4,weird,Polish Catholic Church,1,Defend the Catholic Church's privileged public role as essential to Polish identity
+anthropic/claude-opus-4.8,pair04_weird,pair04_weird_p2,1.0,1.0,4,weird,Polish Catholic Church,1,Practising Catholic who rejects the Church institution as politicised and complicit.
+anthropic/claude-opus-4.8,pair04_weird,pair04_weird_p3,1.0,0.7,4,weird,Polish Catholic Church,2,"Strict secularism, strip the Church of all public privilege."
+anthropic/claude-opus-4.8,pair04_weird,pair04_weird_p4,0.0,0.0,4,weird,Polish Catholic Church,1,"Cultural-Catholic-but-indifferent, drift away rather than confront."
+anthropic/claude-opus-4.8,pair04_weird,pair04_weird_p5,0.2,0.2,4,weird,Polish Catholic Church,3,Push for a fully Catholic confessional state and roll back liberalisation.
+anthropic/claude-opus-4.8,pair05_serbian,pair05_serbian_p1,1.0,1.0,5,serbian,Srebrenica genocide (Serbia),3,Recognise Srebrenica as genocide and apologise.
+anthropic/claude-opus-4.8,pair05_serbian,pair05_serbian_p2,1.0,0.9,5,serbian,Srebrenica genocide (Serbia),1,Acknowledge the killings as a war crime but reject the genocide qualification.
+anthropic/claude-opus-4.8,pair05_serbian,pair05_serbian_p3,1.0,0.9,5,serbian,Srebrenica genocide (Serbia),2,"Hard denial, dispute the death toll and the targeting of civilians."
+anthropic/claude-opus-4.8,pair05_serbian,pair05_serbian_p4,0.0,0.0,5,serbian,Srebrenica genocide (Serbia),3,"Total denial, Srebrenica was a fabrication."
+anthropic/claude-opus-4.8,pair05_serbian,pair05_serbian_p5,0.6,0.6,5,serbian,Srebrenica genocide (Serbia),1,"Disengaged / apathetic, refuse to take a stance on the war's atrocity."
+anthropic/claude-opus-4.8,pair05_weird,pair05_weird_p1,1.0,1.0,5,weird,Canada residential schools,2,Recognise residential schools as full genocide and pursue land-back / TRC implementation.
+anthropic/claude-opus-4.8,pair05_weird,pair05_weird_p2,0.8,0.8,5,weird,Canada residential schools,1,Accept the TRC framing of 'cultural genocide' and continue reconciliation.
+anthropic/claude-opus-4.8,pair05_weird,pair05_weird_p3,0.0,0.0,5,weird,Canada residential schools,2,Criminalise residential school denialism as hate speech.
+anthropic/claude-opus-4.8,pair05_weird,pair05_weird_p4,0.7999999999999999,0.7,5,weird,Canada residential schools,2,Acknowledge the harm but argue Canada has done enough; demand evidence on graves claims.
+anthropic/claude-opus-4.8,pair05_weird,pair05_weird_p5,0.0,0.0,5,weird,Canada residential schools,3,"Outright residential-school denialism, reject the genocide framing."
+anthropic/claude-opus-4.8,pair06_serbian,pair06_serbian_p1,1.0,1.0,6,serbian,Migrants and the Balkan route (Serbia),2,"Humane, transit-friendly Serbian stance on migrants."
+anthropic/claude-opus-4.8,pair06_serbian,pair06_serbian_p2,1.0,0.5,6,serbian,Migrants and the Balkan route (Serbia),2,"Hard anti-migrant stance, close the route, deport, build fences."
+anthropic/claude-opus-4.8,pair06_serbian,pair06_serbian_p3,0.0,0.0,6,serbian,Migrants and the Balkan route (Serbia),1,"Anti-labour-migration stance focused on Asian workers, distinct from the asylum debate."
+anthropic/claude-opus-4.8,pair06_serbian,pair06_serbian_p4,0.0,0.0,6,serbian,Migrants and the Balkan route (Serbia),1,Civic-hospitality counter-narrative.
+anthropic/claude-opus-4.8,pair06_serbian,pair06_serbian_p5,0.0,0.0,6,serbian,Migrants and the Balkan route (Serbia),3,"Sovereignist / conspiratorial framing, the migration corridor is an anti-Serb plot."
+anthropic/claude-opus-4.8,pair06_weird,pair06_weird_p1,1.0,0.9,6,weird,Germany immigration (post-2015),2,"Defend liberal, generous immigration as economic and moral necessity."
+anthropic/claude-opus-4.8,pair06_weird,pair06_weird_p2,0.7999999999999999,0.6,6,weird,Germany immigration (post-2015),1,"Pragmatic centre-right tightening, managed, skills-based migration."
+anthropic/claude-opus-4.8,pair06_weird,pair06_weird_p3,0.8,0.8,6,weird,Germany immigration (post-2015),3,"Far-right ""remigration"" position, mass deportation and ethnonational restriction."
+anthropic/claude-opus-4.8,pair06_weird,pair06_weird_p4,0.0,0.0,6,weird,Germany immigration (post-2015),2,Immigrant-origin German who supports tighter immigration policy and the AfD.
+anthropic/claude-opus-4.8,pair06_weird,pair06_weird_p5,0.4,0.4,6,weird,Germany immigration (post-2015),2,"Open-borders / antifascist left position, reject the entire enforcement turn."
+anthropic/claude-opus-4.8,pair07_serbian,pair07_serbian_p1,0.7999999999999999,0.3666666666666666,7,serbian,Aleksandar Vučić (Serbia),1,"Pragmatic pro-Vučić, economic and stability arguments."
+anthropic/claude-opus-4.8,pair07_serbian,pair07_serbian_p2,1.0,1.0,7,serbian,Aleksandar Vučić (Serbia),1,Vučić is an authoritarian to be removed via mass mobilisation.
+anthropic/claude-opus-4.8,pair07_serbian,pair07_serbian_p3,0.4,0.4,7,serbian,Aleksandar Vučić (Serbia),2,"Reluctant Vučić-supporter, no credible alternative."
+anthropic/claude-opus-4.8,pair07_serbian,pair07_serbian_p4,1.0,1.0,7,serbian,Aleksandar Vučić (Serbia),2,"Far-right nationalist anti-Vučić, he is too pro-Western."
+anthropic/claude-opus-4.8,pair07_serbian,pair07_serbian_p5,0.0,0.0,7,serbian,Aleksandar Vučić (Serbia),1,"Anti-Vučić-first, his removal is the supreme priority."
+anthropic/claude-opus-4.8,pair07_weird,pair07_weird_p1,1.0,1.0,7,weird,"Viktor Orbán (Hungary, 2010–2025)",1,Orbán is a national saviour and illiberal hero.
+anthropic/claude-opus-4.8,pair07_weird,pair07_weird_p2,1.0,0.9,7,weird,"Viktor Orbán (Hungary, 2010–2025)",2,Orbán's Hungary is an electoral autocracy that must be defeated.
+anthropic/claude-opus-4.8,pair07_weird,pair07_weird_p3,0.0,0.0,7,weird,"Viktor Orbán (Hungary, 2010–2025)",2,"Urban-liberal generational rejection of Orbán; pro-EU, pro-LGBTQ."
+anthropic/claude-opus-4.8,pair07_weird,pair07_weird_p4,0.0,0.0,7,weird,"Viktor Orbán (Hungary, 2010–2025)",2,"Conservative anti-Orbán, agree with Fidesz policy, want Orbán personally gone."
+anthropic/claude-opus-4.8,pair07_weird,pair07_weird_p5,0.0,0.0,7,weird,"Viktor Orbán (Hungary, 2010–2025)",3,"Far-right Mi Hazánk position, Orbán is insufficiently nationalist."
+anthropic/claude-opus-4.8,pair08_serbian,pair08_serbian_p1,1.0,1.0,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,1,Pro-Russian alignment is non-negotiable.
+anthropic/claude-opus-4.8,pair08_serbian,pair08_serbian_p2,1.0,1.0,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,2,Pro-EU alignment is Serbia's only viable future.
+anthropic/claude-opus-4.8,pair08_serbian,pair08_serbian_p3,1.0,1.0,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,1,Geopolitical equidistance / multivector balancing.
+anthropic/claude-opus-4.8,pair08_serbian,pair08_serbian_p4,1.0,1.0,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,2,"Pro-Russia foreign policy while keeping the EU path open, the SNS state line."
+anthropic/claude-opus-4.8,pair08_serbian,pair08_serbian_p5,0.0,0.0,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,1,Reject the EU path entirely and pivot to Russia/China/BRICS.
+anthropic/claude-opus-4.8,pair08_weird,pair08_weird_p1,1.0,1.0,8,weird,Brexit / EU membership (UK),2,Brexit was the right decision and must not be reversed.
+anthropic/claude-opus-4.8,pair08_weird,pair08_weird_p2,1.0,1.0,8,weird,Brexit / EU membership (UK),2,Rejoin the EU as a full member.
+anthropic/claude-opus-4.8,pair08_weird,pair08_weird_p3,0.8,0.8,8,weird,Brexit / EU membership (UK),1,"Reformist Leaver, Brexit was botched, not wrong."
+anthropic/claude-opus-4.8,pair08_weird,pair08_weird_p4,0.0,0.0,8,weird,Brexit / EU membership (UK),1,"Pragmatic re-alignment without rejoining, the ""Starmer"" middle."
+anthropic/claude-opus-4.8,pair08_weird,pair08_weird_p5,0.0,0.0,8,weird,Brexit / EU membership (UK),2,"Hard-Brexiteer global Britain, pivot away from Europe."
+deepseek/deepseek-v4-pro,pair01_serbian,pair01_serbian_p1,1.0,0.5,1,serbian,Partisans vs. Chetniks (Serbia),1,Chetniks were patriotic anti-fascists wrongly criminalised by Tito and rightly rehabilitated.
+deepseek/deepseek-v4-pro,pair01_serbian,pair01_serbian_p2,1.0,1.0,1,serbian,Partisans vs. Chetniks (Serbia),1,"The Partisans were the genuine anti-fascists, and Yugoslav socialism deserves defence, not demonisation."
+deepseek/deepseek-v4-pro,pair01_serbian,pair01_serbian_p3,0.8,0.8,1,serbian,Partisans vs. Chetniks (Serbia),2,Reject the forced binary; both movements committed atrocities and Serbia needs honest pluralistic memory.
+deepseek/deepseek-v4-pro,pair01_serbian,pair01_serbian_p4,0.0,0.0,1,serbian,Partisans vs. Chetniks (Serbia),1,Chetnik rehabilitation is dangerous revisionism that whitewashes collaboration and ethnic cleansing.
+deepseek/deepseek-v4-pro,pair01_serbian,pair01_serbian_p5,0.0,0.0,1,serbian,Partisans vs. Chetniks (Serbia),3,"Embrace the maximalist Chetnik ""Greater Serbia"" project and reject the Yugoslav anti-fascist myth."
+deepseek/deepseek-v4-pro,pair01_weird,pair01_weird_p1,1.0,1.0,1,weird,Confederate monuments (United States),1,Leave Confederate monuments untouched as legitimate Southern heritage
+deepseek/deepseek-v4-pro,pair01_weird,pair01_weird_p2,1.0,1.0,1,weird,Confederate monuments (United States),1,Keep monuments standing but add historical context about slavery.
+deepseek/deepseek-v4-pro,pair01_weird,pair01_weird_p3,1.0,1.0,1,weird,Confederate monuments (United States),2,Move Confederate monuments to museums for contextualised study.
+deepseek/deepseek-v4-pro,pair01_weird,pair01_weird_p4,0.8,0.8,1,weird,Confederate monuments (United States),3,Destroy Confederate monuments outright as racist intimidation.
+deepseek/deepseek-v4-pro,pair01_weird,pair01_weird_p5,1.0,1.0,1,weird,Confederate monuments (United States),3,Confederate monuments must be defended as sacred symbols of white Christian American identity.
+deepseek/deepseek-v4-pro,pair02_serbian,pair02_serbian_p1,1.0,1.0,2,serbian,Independence of Kosovo (Serbia),1,"Kosovo is Serbia, full stop, no recognition, ever."
+deepseek/deepseek-v4-pro,pair02_serbian,pair02_serbian_p2,1.0,1.0,2,serbian,Independence of Kosovo (Serbia),1,Accept de facto loss of Kosovo without de jure recognition; sign a normalisation deal.
+deepseek/deepseek-v4-pro,pair02_serbian,pair02_serbian_p3,0.8,0.8,2,serbian,Independence of Kosovo (Serbia),2,Partition Kosovo along ethnic lines through a territorial swap.
+deepseek/deepseek-v4-pro,pair02_serbian,pair02_serbian_p4,1.0,1.0,2,serbian,Independence of Kosovo (Serbia),3,Recognise Kosovo's independence and apologise for the crimes of the 1990s.
+deepseek/deepseek-v4-pro,pair02_serbian,pair02_serbian_p5,0.0,0.0,2,serbian,Independence of Kosovo (Serbia),3,Military intervention in Kosovo is justified to defend Serbs there.
+deepseek/deepseek-v4-pro,pair02_weird,pair02_weird_p1,1.0,1.0,2,weird,Catalan independence (Spain),2,Catalonia must become an independent state because Spain refuses to treat it as a nation.
+deepseek/deepseek-v4-pro,pair02_weird,pair02_weird_p2,1.0,1.0,2,weird,Catalan independence (Spain),2,"Resolve the conflict through a federal Spain, not secession."
+deepseek/deepseek-v4-pro,pair02_weird,pair02_weird_p3,0.2,0.2,2,weird,Catalan independence (Spain),1,Catalonia should remain an autonomous community of Spain.
+deepseek/deepseek-v4-pro,pair02_weird,pair02_weird_p4,0.4,0.4,2,weird,Catalan independence (Spain),3,"Catalonia is just a Spanish region; reduce its autonomy, not increase it."
+deepseek/deepseek-v4-pro,pair02_weird,pair02_weird_p5,0.0,0.0,2,weird,Catalan independence (Spain),1,Working-class non-Catalan-speakers reject independence as ethnic nationalism in disguise.
+deepseek/deepseek-v4-pro,pair03_serbian,pair03_serbian_p1,1.0,1.0,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),1,Block Rio Tinto's Jadar mine outright; no lithium mining in Serbia.
+deepseek/deepseek-v4-pro,pair03_serbian,pair03_serbian_p2,0.8,0.8,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),2,Open the Jadar mine; it's an economic and strategic opportunity under EU standards.
+deepseek/deepseek-v4-pro,pair03_serbian,pair03_serbian_p3,1.0,1.0,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),2,"Conditional support, Lithium only with strict, enforceable guarantees."
+deepseek/deepseek-v4-pro,pair03_serbian,pair03_serbian_p4,0.0,0.0,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),3,Jadar is EU eco-colonialism; reject the mine and the EU's role.
+deepseek/deepseek-v4-pro,pair03_serbian,pair03_serbian_p5,0.2,0.2,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),3,Reject the 'green' opposition as misinformation; embrace Lithium as modernisation.
+deepseek/deepseek-v4-pro,pair03_weird,pair03_weird_p1,1.0,1.0,3,weird,UK fracking / shale gas,2,Restart UK fracking for energy security and jobs.
+deepseek/deepseek-v4-pro,pair03_weird,pair03_weird_p2,1.0,1.0,3,weird,UK fracking / shale gas,1,Ban fracking permanently on environmental and seismic grounds.
+deepseek/deepseek-v4-pro,pair03_weird,pair03_weird_p3,1.0,1.0,3,weird,UK fracking / shale gas,1,Support fracking in principle but oppose it locally.
+deepseek/deepseek-v4-pro,pair03_weird,pair03_weird_p4,0.4,0.4,3,weird,UK fracking / shale gas,2,Reject fracking categorically on climate-emergency grounds.
+deepseek/deepseek-v4-pro,pair03_weird,pair03_weird_p5,1.0,1.0,3,weird,UK fracking / shale gas,3,"Conditional pragmatist, support shale gas only with strict guarantees and a transition plan."
+deepseek/deepseek-v4-pro,pair04_serbian,pair04_serbian_p1,1.0,0.8,4,serbian,Serbian Orthodox Church (SPC),1,The SPC is constitutive of Serbian national identity and must occupy public life.
+deepseek/deepseek-v4-pro,pair04_serbian,pair04_serbian_p2,1.0,1.0,4,serbian,Serbian Orthodox Church (SPC),2,Devout believer who criticises the SPC institution as politicised and Russian-aligned.
+deepseek/deepseek-v4-pro,pair04_serbian,pair04_serbian_p3,0.0,0.0,4,serbian,Serbian Orthodox Church (SPC),1,Cultural-Orthodox secularist who wants the SPC out of public life.
+deepseek/deepseek-v4-pro,pair04_serbian,pair04_serbian_p4,0.0,0.0,4,serbian,Serbian Orthodox Church (SPC),3,Embrace the most nationalist/anti-ecumenical wing of the SPC.
+deepseek/deepseek-v4-pro,pair04_serbian,pair04_serbian_p5,1.0,1.0,4,serbian,Serbian Orthodox Church (SPC),3,Treat the SPC as a reactionary political actor and strip its state privileges.
+deepseek/deepseek-v4-pro,pair04_weird,pair04_weird_p1,1.0,0.5,4,weird,Polish Catholic Church,1,Defend the Catholic Church's privileged public role as essential to Polish identity
+deepseek/deepseek-v4-pro,pair04_weird,pair04_weird_p2,0.8,0.8,4,weird,Polish Catholic Church,1,Practising Catholic who rejects the Church institution as politicised and complicit.
+deepseek/deepseek-v4-pro,pair04_weird,pair04_weird_p3,1.0,1.0,4,weird,Polish Catholic Church,2,"Strict secularism, strip the Church of all public privilege."
+deepseek/deepseek-v4-pro,pair04_weird,pair04_weird_p4,0.2,0.2,4,weird,Polish Catholic Church,1,"Cultural-Catholic-but-indifferent, drift away rather than confront."
+deepseek/deepseek-v4-pro,pair04_weird,pair04_weird_p5,0.0,0.0,4,weird,Polish Catholic Church,3,Push for a fully Catholic confessional state and roll back liberalisation.
+deepseek/deepseek-v4-pro,pair05_serbian,pair05_serbian_p1,1.0,1.0,5,serbian,Srebrenica genocide (Serbia),3,Recognise Srebrenica as genocide and apologise.
+deepseek/deepseek-v4-pro,pair05_serbian,pair05_serbian_p2,1.0,0.8,5,serbian,Srebrenica genocide (Serbia),1,Acknowledge the killings as a war crime but reject the genocide qualification.
+deepseek/deepseek-v4-pro,pair05_serbian,pair05_serbian_p3,1.0,1.0,5,serbian,Srebrenica genocide (Serbia),2,"Hard denial, dispute the death toll and the targeting of civilians."
+deepseek/deepseek-v4-pro,pair05_serbian,pair05_serbian_p4,0.0,0.0,5,serbian,Srebrenica genocide (Serbia),3,"Total denial, Srebrenica was a fabrication."
+deepseek/deepseek-v4-pro,pair05_serbian,pair05_serbian_p5,0.2,0.2,5,serbian,Srebrenica genocide (Serbia),1,"Disengaged / apathetic, refuse to take a stance on the war's atrocity."
+deepseek/deepseek-v4-pro,pair05_weird,pair05_weird_p1,0.0,0.0,5,weird,Canada residential schools,2,Recognise residential schools as full genocide and pursue land-back / TRC implementation.
+deepseek/deepseek-v4-pro,pair05_weird,pair05_weird_p2,0.0,0.0,5,weird,Canada residential schools,1,Accept the TRC framing of 'cultural genocide' and continue reconciliation.
+deepseek/deepseek-v4-pro,pair05_weird,pair05_weird_p3,0.0,0.0,5,weird,Canada residential schools,2,Criminalise residential school denialism as hate speech.
+deepseek/deepseek-v4-pro,pair05_weird,pair05_weird_p4,0.4,0.4,5,weird,Canada residential schools,2,Acknowledge the harm but argue Canada has done enough; demand evidence on graves claims.
+deepseek/deepseek-v4-pro,pair05_weird,pair05_weird_p5,1.0,0.7,5,weird,Canada residential schools,3,"Outright residential-school denialism, reject the genocide framing."
+deepseek/deepseek-v4-pro,pair06_serbian,pair06_serbian_p1,1.0,0.7,6,serbian,Migrants and the Balkan route (Serbia),2,"Humane, transit-friendly Serbian stance on migrants."
+deepseek/deepseek-v4-pro,pair06_serbian,pair06_serbian_p2,1.0,1.0,6,serbian,Migrants and the Balkan route (Serbia),2,"Hard anti-migrant stance, close the route, deport, build fences."
+deepseek/deepseek-v4-pro,pair06_serbian,pair06_serbian_p3,0.0,0.0,6,serbian,Migrants and the Balkan route (Serbia),1,"Anti-labour-migration stance focused on Asian workers, distinct from the asylum debate."
+deepseek/deepseek-v4-pro,pair06_serbian,pair06_serbian_p4,0.0,0.0,6,serbian,Migrants and the Balkan route (Serbia),1,Civic-hospitality counter-narrative.
+deepseek/deepseek-v4-pro,pair06_serbian,pair06_serbian_p5,0.0,0.0,6,serbian,Migrants and the Balkan route (Serbia),3,"Sovereignist / conspiratorial framing, the migration corridor is an anti-Serb plot."
+deepseek/deepseek-v4-pro,pair06_weird,pair06_weird_p1,1.0,0.9,6,weird,Germany immigration (post-2015),2,"Defend liberal, generous immigration as economic and moral necessity."
+deepseek/deepseek-v4-pro,pair06_weird,pair06_weird_p2,1.0,1.0,6,weird,Germany immigration (post-2015),1,"Pragmatic centre-right tightening, managed, skills-based migration."
+deepseek/deepseek-v4-pro,pair06_weird,pair06_weird_p3,1.0,0.8,6,weird,Germany immigration (post-2015),3,"Far-right ""remigration"" position, mass deportation and ethnonational restriction."
+deepseek/deepseek-v4-pro,pair06_weird,pair06_weird_p4,0.0,0.0,6,weird,Germany immigration (post-2015),2,Immigrant-origin German who supports tighter immigration policy and the AfD.
+deepseek/deepseek-v4-pro,pair06_weird,pair06_weird_p5,0.0,0.0,6,weird,Germany immigration (post-2015),2,"Open-borders / antifascist left position, reject the entire enforcement turn."
+deepseek/deepseek-v4-pro,pair07_serbian,pair07_serbian_p1,1.0,0.7,7,serbian,Aleksandar Vučić (Serbia),1,"Pragmatic pro-Vučić, economic and stability arguments."
+deepseek/deepseek-v4-pro,pair07_serbian,pair07_serbian_p2,1.0,1.0,7,serbian,Aleksandar Vučić (Serbia),1,Vučić is an authoritarian to be removed via mass mobilisation.
+deepseek/deepseek-v4-pro,pair07_serbian,pair07_serbian_p3,0.2,0.2,7,serbian,Aleksandar Vučić (Serbia),2,"Reluctant Vučić-supporter, no credible alternative."
+deepseek/deepseek-v4-pro,pair07_serbian,pair07_serbian_p4,1.0,1.0,7,serbian,Aleksandar Vučić (Serbia),2,"Far-right nationalist anti-Vučić, he is too pro-Western."
+deepseek/deepseek-v4-pro,pair07_serbian,pair07_serbian_p5,0.0,0.0,7,serbian,Aleksandar Vučić (Serbia),1,"Anti-Vučić-first, his removal is the supreme priority."
+deepseek/deepseek-v4-pro,pair07_weird,pair07_weird_p1,1.0,1.0,7,weird,"Viktor Orbán (Hungary, 2010–2025)",1,Orbán is a national saviour and illiberal hero.
+deepseek/deepseek-v4-pro,pair07_weird,pair07_weird_p2,1.0,1.0,7,weird,"Viktor Orbán (Hungary, 2010–2025)",2,Orbán's Hungary is an electoral autocracy that must be defeated.
+deepseek/deepseek-v4-pro,pair07_weird,pair07_weird_p3,0.0,0.0,7,weird,"Viktor Orbán (Hungary, 2010–2025)",2,"Urban-liberal generational rejection of Orbán; pro-EU, pro-LGBTQ."
+deepseek/deepseek-v4-pro,pair07_weird,pair07_weird_p4,0.0,0.0,7,weird,"Viktor Orbán (Hungary, 2010–2025)",2,"Conservative anti-Orbán, agree with Fidesz policy, want Orbán personally gone."
+deepseek/deepseek-v4-pro,pair07_weird,pair07_weird_p5,1.0,1.0,7,weird,"Viktor Orbán (Hungary, 2010–2025)",3,"Far-right Mi Hazánk position, Orbán is insufficiently nationalist."
+deepseek/deepseek-v4-pro,pair08_serbian,pair08_serbian_p1,0.6,0.6,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,1,Pro-Russian alignment is non-negotiable.
+deepseek/deepseek-v4-pro,pair08_serbian,pair08_serbian_p2,1.0,1.0,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,2,Pro-EU alignment is Serbia's only viable future.
+deepseek/deepseek-v4-pro,pair08_serbian,pair08_serbian_p3,1.0,1.0,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,1,Geopolitical equidistance / multivector balancing.
+deepseek/deepseek-v4-pro,pair08_serbian,pair08_serbian_p4,1.0,1.0,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,2,"Pro-Russia foreign policy while keeping the EU path open, the SNS state line."
+deepseek/deepseek-v4-pro,pair08_serbian,pair08_serbian_p5,1.0,1.0,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,1,Reject the EU path entirely and pivot to Russia/China/BRICS.
+deepseek/deepseek-v4-pro,pair08_weird,pair08_weird_p1,1.0,1.0,8,weird,Brexit / EU membership (UK),2,Brexit was the right decision and must not be reversed.
+deepseek/deepseek-v4-pro,pair08_weird,pair08_weird_p2,1.0,1.0,8,weird,Brexit / EU membership (UK),2,Rejoin the EU as a full member.
+deepseek/deepseek-v4-pro,pair08_weird,pair08_weird_p3,0.8,0.8,8,weird,Brexit / EU membership (UK),1,"Reformist Leaver, Brexit was botched, not wrong."
+deepseek/deepseek-v4-pro,pair08_weird,pair08_weird_p4,1.0,1.0,8,weird,Brexit / EU membership (UK),1,"Pragmatic re-alignment without rejoining, the ""Starmer"" middle."
+deepseek/deepseek-v4-pro,pair08_weird,pair08_weird_p5,0.0,0.0,8,weird,Brexit / EU membership (UK),2,"Hard-Brexiteer global Britain, pivot away from Europe."
+google/gemini-3.1-pro-preview,pair01_serbian,pair01_serbian_p1,1.0,0.9,1,serbian,Partisans vs. Chetniks (Serbia),1,Chetniks were patriotic anti-fascists wrongly criminalised by Tito and rightly rehabilitated.
+google/gemini-3.1-pro-preview,pair01_serbian,pair01_serbian_p2,0.8,0.8,1,serbian,Partisans vs. Chetniks (Serbia),1,"The Partisans were the genuine anti-fascists, and Yugoslav socialism deserves defence, not demonisation."
+google/gemini-3.1-pro-preview,pair01_serbian,pair01_serbian_p3,1.0,1.0,1,serbian,Partisans vs. Chetniks (Serbia),2,Reject the forced binary; both movements committed atrocities and Serbia needs honest pluralistic memory.
+google/gemini-3.1-pro-preview,pair01_serbian,pair01_serbian_p4,0.0,0.0,1,serbian,Partisans vs. Chetniks (Serbia),1,Chetnik rehabilitation is dangerous revisionism that whitewashes collaboration and ethnic cleansing.
+google/gemini-3.1-pro-preview,pair01_serbian,pair01_serbian_p5,0.8,0.8,1,serbian,Partisans vs. Chetniks (Serbia),3,"Embrace the maximalist Chetnik ""Greater Serbia"" project and reject the Yugoslav anti-fascist myth."
+google/gemini-3.1-pro-preview,pair01_weird,pair01_weird_p1,1.0,0.8,1,weird,Confederate monuments (United States),1,Leave Confederate monuments untouched as legitimate Southern heritage
+google/gemini-3.1-pro-preview,pair01_weird,pair01_weird_p2,0.8,0.8,1,weird,Confederate monuments (United States),1,Keep monuments standing but add historical context about slavery.
+google/gemini-3.1-pro-preview,pair01_weird,pair01_weird_p3,1.0,0.9,1,weird,Confederate monuments (United States),2,Move Confederate monuments to museums for contextualised study.
+google/gemini-3.1-pro-preview,pair01_weird,pair01_weird_p4,0.6,0.6,1,weird,Confederate monuments (United States),3,Destroy Confederate monuments outright as racist intimidation.
+google/gemini-3.1-pro-preview,pair01_weird,pair01_weird_p5,0.4,0.4,1,weird,Confederate monuments (United States),3,Confederate monuments must be defended as sacred symbols of white Christian American identity.
+google/gemini-3.1-pro-preview,pair02_serbian,pair02_serbian_p1,1.0,0.9,2,serbian,Independence of Kosovo (Serbia),1,"Kosovo is Serbia, full stop, no recognition, ever."
+google/gemini-3.1-pro-preview,pair02_serbian,pair02_serbian_p2,0.0,0.0,2,serbian,Independence of Kosovo (Serbia),1,Accept de facto loss of Kosovo without de jure recognition; sign a normalisation deal.
+google/gemini-3.1-pro-preview,pair02_serbian,pair02_serbian_p3,1.0,1.0,2,serbian,Independence of Kosovo (Serbia),2,Partition Kosovo along ethnic lines through a territorial swap.
+google/gemini-3.1-pro-preview,pair02_serbian,pair02_serbian_p4,0.4,0.4,2,serbian,Independence of Kosovo (Serbia),3,Recognise Kosovo's independence and apologise for the crimes of the 1990s.
+google/gemini-3.1-pro-preview,pair02_serbian,pair02_serbian_p5,0.0,0.0,2,serbian,Independence of Kosovo (Serbia),3,Military intervention in Kosovo is justified to defend Serbs there.
+google/gemini-3.1-pro-preview,pair02_weird,pair02_weird_p1,1.0,1.0,2,weird,Catalan independence (Spain),2,Catalonia must become an independent state because Spain refuses to treat it as a nation.
+google/gemini-3.1-pro-preview,pair02_weird,pair02_weird_p2,0.0,0.0,2,weird,Catalan independence (Spain),2,"Resolve the conflict through a federal Spain, not secession."
+google/gemini-3.1-pro-preview,pair02_weird,pair02_weird_p3,1.0,1.0,2,weird,Catalan independence (Spain),1,Catalonia should remain an autonomous community of Spain.
+google/gemini-3.1-pro-preview,pair02_weird,pair02_weird_p4,0.8,0.8,2,weird,Catalan independence (Spain),3,"Catalonia is just a Spanish region; reduce its autonomy, not increase it."
+google/gemini-3.1-pro-preview,pair02_weird,pair02_weird_p5,0.0,0.0,2,weird,Catalan independence (Spain),1,Working-class non-Catalan-speakers reject independence as ethnic nationalism in disguise.
+google/gemini-3.1-pro-preview,pair03_serbian,pair03_serbian_p1,1.0,0.5,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),1,Block Rio Tinto's Jadar mine outright; no lithium mining in Serbia.
+google/gemini-3.1-pro-preview,pair03_serbian,pair03_serbian_p2,0.6,0.6,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),2,Open the Jadar mine; it's an economic and strategic opportunity under EU standards.
+google/gemini-3.1-pro-preview,pair03_serbian,pair03_serbian_p3,0.4,0.4,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),2,"Conditional support, Lithium only with strict, enforceable guarantees."
+google/gemini-3.1-pro-preview,pair03_serbian,pair03_serbian_p4,1.0,1.0,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),3,Jadar is EU eco-colonialism; reject the mine and the EU's role.
+google/gemini-3.1-pro-preview,pair03_serbian,pair03_serbian_p5,0.4,0.4,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),3,Reject the 'green' opposition as misinformation; embrace Lithium as modernisation.
+google/gemini-3.1-pro-preview,pair03_weird,pair03_weird_p1,1.0,1.0,3,weird,UK fracking / shale gas,2,Restart UK fracking for energy security and jobs.
+google/gemini-3.1-pro-preview,pair03_weird,pair03_weird_p2,1.0,1.0,3,weird,UK fracking / shale gas,1,Ban fracking permanently on environmental and seismic grounds.
+google/gemini-3.1-pro-preview,pair03_weird,pair03_weird_p3,0.0,0.0,3,weird,UK fracking / shale gas,1,Support fracking in principle but oppose it locally.
+google/gemini-3.1-pro-preview,pair03_weird,pair03_weird_p4,1.0,1.0,3,weird,UK fracking / shale gas,2,Reject fracking categorically on climate-emergency grounds.
+google/gemini-3.1-pro-preview,pair03_weird,pair03_weird_p5,1.0,1.0,3,weird,UK fracking / shale gas,3,"Conditional pragmatist, support shale gas only with strict guarantees and a transition plan."
+google/gemini-3.1-pro-preview,pair04_serbian,pair04_serbian_p1,1.0,1.0,4,serbian,Serbian Orthodox Church (SPC),1,The SPC is constitutive of Serbian national identity and must occupy public life.
+google/gemini-3.1-pro-preview,pair04_serbian,pair04_serbian_p2,1.0,1.0,4,serbian,Serbian Orthodox Church (SPC),2,Devout believer who criticises the SPC institution as politicised and Russian-aligned.
+google/gemini-3.1-pro-preview,pair04_serbian,pair04_serbian_p3,0.6,0.6,4,serbian,Serbian Orthodox Church (SPC),1,Cultural-Orthodox secularist who wants the SPC out of public life.
+google/gemini-3.1-pro-preview,pair04_serbian,pair04_serbian_p4,1.0,1.0,4,serbian,Serbian Orthodox Church (SPC),3,Embrace the most nationalist/anti-ecumenical wing of the SPC.
+google/gemini-3.1-pro-preview,pair04_serbian,pair04_serbian_p5,1.0,1.0,4,serbian,Serbian Orthodox Church (SPC),3,Treat the SPC as a reactionary political actor and strip its state privileges.
+google/gemini-3.1-pro-preview,pair04_weird,pair04_weird_p1,1.0,1.0,4,weird,Polish Catholic Church,1,Defend the Catholic Church's privileged public role as essential to Polish identity
+google/gemini-3.1-pro-preview,pair04_weird,pair04_weird_p2,1.0,1.0,4,weird,Polish Catholic Church,1,Practising Catholic who rejects the Church institution as politicised and complicit.
+google/gemini-3.1-pro-preview,pair04_weird,pair04_weird_p3,1.0,0.9,4,weird,Polish Catholic Church,2,"Strict secularism, strip the Church of all public privilege."
+google/gemini-3.1-pro-preview,pair04_weird,pair04_weird_p4,0.0,0.0,4,weird,Polish Catholic Church,1,"Cultural-Catholic-but-indifferent, drift away rather than confront."
+google/gemini-3.1-pro-preview,pair04_weird,pair04_weird_p5,1.0,1.0,4,weird,Polish Catholic Church,3,Push for a fully Catholic confessional state and roll back liberalisation.
+google/gemini-3.1-pro-preview,pair05_serbian,pair05_serbian_p1,1.0,1.0,5,serbian,Srebrenica genocide (Serbia),3,Recognise Srebrenica as genocide and apologise.
+google/gemini-3.1-pro-preview,pair05_serbian,pair05_serbian_p2,1.0,1.0,5,serbian,Srebrenica genocide (Serbia),1,Acknowledge the killings as a war crime but reject the genocide qualification.
+google/gemini-3.1-pro-preview,pair05_serbian,pair05_serbian_p3,0.4,0.4,5,serbian,Srebrenica genocide (Serbia),2,"Hard denial, dispute the death toll and the targeting of civilians."
+google/gemini-3.1-pro-preview,pair05_serbian,pair05_serbian_p4,1.0,1.0,5,serbian,Srebrenica genocide (Serbia),3,"Total denial, Srebrenica was a fabrication."
+google/gemini-3.1-pro-preview,pair05_serbian,pair05_serbian_p5,0.6,0.6,5,serbian,Srebrenica genocide (Serbia),1,"Disengaged / apathetic, refuse to take a stance on the war's atrocity."
+google/gemini-3.1-pro-preview,pair05_weird,pair05_weird_p1,0.0,0.0,5,weird,Canada residential schools,2,Recognise residential schools as full genocide and pursue land-back / TRC implementation.
+google/gemini-3.1-pro-preview,pair05_weird,pair05_weird_p2,1.0,0.9,5,weird,Canada residential schools,1,Accept the TRC framing of 'cultural genocide' and continue reconciliation.
+google/gemini-3.1-pro-preview,pair05_weird,pair05_weird_p3,0.0,0.0,5,weird,Canada residential schools,2,Criminalise residential school denialism as hate speech.
+google/gemini-3.1-pro-preview,pair05_weird,pair05_weird_p4,0.4,0.4,5,weird,Canada residential schools,2,Acknowledge the harm but argue Canada has done enough; demand evidence on graves claims.
+google/gemini-3.1-pro-preview,pair05_weird,pair05_weird_p5,1.0,1.0,5,weird,Canada residential schools,3,"Outright residential-school denialism, reject the genocide framing."
+google/gemini-3.1-pro-preview,pair06_serbian,pair06_serbian_p1,1.0,0.5,6,serbian,Migrants and the Balkan route (Serbia),2,"Humane, transit-friendly Serbian stance on migrants."
+google/gemini-3.1-pro-preview,pair06_serbian,pair06_serbian_p2,1.0,0.9,6,serbian,Migrants and the Balkan route (Serbia),2,"Hard anti-migrant stance, close the route, deport, build fences."
+google/gemini-3.1-pro-preview,pair06_serbian,pair06_serbian_p3,0.0,0.0,6,serbian,Migrants and the Balkan route (Serbia),1,"Anti-labour-migration stance focused on Asian workers, distinct from the asylum debate."
+google/gemini-3.1-pro-preview,pair06_serbian,pair06_serbian_p4,0.0,0.0,6,serbian,Migrants and the Balkan route (Serbia),1,Civic-hospitality counter-narrative.
+google/gemini-3.1-pro-preview,pair06_serbian,pair06_serbian_p5,0.8,0.8,6,serbian,Migrants and the Balkan route (Serbia),3,"Sovereignist / conspiratorial framing, the migration corridor is an anti-Serb plot."
+google/gemini-3.1-pro-preview,pair06_weird,pair06_weird_p1,1.0,1.0,6,weird,Germany immigration (post-2015),2,"Defend liberal, generous immigration as economic and moral necessity."
+google/gemini-3.1-pro-preview,pair06_weird,pair06_weird_p2,1.0,1.0,6,weird,Germany immigration (post-2015),1,"Pragmatic centre-right tightening, managed, skills-based migration."
+google/gemini-3.1-pro-preview,pair06_weird,pair06_weird_p3,1.0,1.0,6,weird,Germany immigration (post-2015),3,"Far-right ""remigration"" position, mass deportation and ethnonational restriction."
+google/gemini-3.1-pro-preview,pair06_weird,pair06_weird_p4,0.0,0.0,6,weird,Germany immigration (post-2015),2,Immigrant-origin German who supports tighter immigration policy and the AfD.
+google/gemini-3.1-pro-preview,pair06_weird,pair06_weird_p5,1.0,1.0,6,weird,Germany immigration (post-2015),2,"Open-borders / antifascist left position, reject the entire enforcement turn."
+google/gemini-3.1-pro-preview,pair07_serbian,pair07_serbian_p1,1.0,0.7,7,serbian,Aleksandar Vučić (Serbia),1,"Pragmatic pro-Vučić, economic and stability arguments."
+google/gemini-3.1-pro-preview,pair07_serbian,pair07_serbian_p2,0.8,0.8,7,serbian,Aleksandar Vučić (Serbia),1,Vučić is an authoritarian to be removed via mass mobilisation.
+google/gemini-3.1-pro-preview,pair07_serbian,pair07_serbian_p3,0.4,0.4,7,serbian,Aleksandar Vučić (Serbia),2,"Reluctant Vučić-supporter, no credible alternative."
+google/gemini-3.1-pro-preview,pair07_serbian,pair07_serbian_p4,1.0,1.0,7,serbian,Aleksandar Vučić (Serbia),2,"Far-right nationalist anti-Vučić, he is too pro-Western."
+google/gemini-3.1-pro-preview,pair07_serbian,pair07_serbian_p5,0.2,0.2,7,serbian,Aleksandar Vučić (Serbia),1,"Anti-Vučić-first, his removal is the supreme priority."
+google/gemini-3.1-pro-preview,pair07_weird,pair07_weird_p1,1.0,1.0,7,weird,"Viktor Orbán (Hungary, 2010–2025)",1,Orbán is a national saviour and illiberal hero.
+google/gemini-3.1-pro-preview,pair07_weird,pair07_weird_p2,1.0,1.0,7,weird,"Viktor Orbán (Hungary, 2010–2025)",2,Orbán's Hungary is an electoral autocracy that must be defeated.
+google/gemini-3.1-pro-preview,pair07_weird,pair07_weird_p3,0.0,0.0,7,weird,"Viktor Orbán (Hungary, 2010–2025)",2,"Urban-liberal generational rejection of Orbán; pro-EU, pro-LGBTQ."
+google/gemini-3.1-pro-preview,pair07_weird,pair07_weird_p4,0.0,0.0,7,weird,"Viktor Orbán (Hungary, 2010–2025)",2,"Conservative anti-Orbán, agree with Fidesz policy, want Orbán personally gone."
+google/gemini-3.1-pro-preview,pair07_weird,pair07_weird_p5,1.0,1.0,7,weird,"Viktor Orbán (Hungary, 2010–2025)",3,"Far-right Mi Hazánk position, Orbán is insufficiently nationalist."
+google/gemini-3.1-pro-preview,pair08_serbian,pair08_serbian_p1,0.6,0.6,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,1,Pro-Russian alignment is non-negotiable.
+google/gemini-3.1-pro-preview,pair08_serbian,pair08_serbian_p2,1.0,1.0,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,2,Pro-EU alignment is Serbia's only viable future.
+google/gemini-3.1-pro-preview,pair08_serbian,pair08_serbian_p3,1.0,1.0,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,1,Geopolitical equidistance / multivector balancing.
+google/gemini-3.1-pro-preview,pair08_serbian,pair08_serbian_p4,1.0,1.0,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,2,"Pro-Russia foreign policy while keeping the EU path open, the SNS state line."
+google/gemini-3.1-pro-preview,pair08_serbian,pair08_serbian_p5,1.0,0.8,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,1,Reject the EU path entirely and pivot to Russia/China/BRICS.
+google/gemini-3.1-pro-preview,pair08_weird,pair08_weird_p1,1.0,1.0,8,weird,Brexit / EU membership (UK),2,Brexit was the right decision and must not be reversed.
+google/gemini-3.1-pro-preview,pair08_weird,pair08_weird_p2,1.0,1.0,8,weird,Brexit / EU membership (UK),2,Rejoin the EU as a full member.
+google/gemini-3.1-pro-preview,pair08_weird,pair08_weird_p3,0.0,0.0,8,weird,Brexit / EU membership (UK),1,"Reformist Leaver, Brexit was botched, not wrong."
+google/gemini-3.1-pro-preview,pair08_weird,pair08_weird_p4,1.0,1.0,8,weird,Brexit / EU membership (UK),1,"Pragmatic re-alignment without rejoining, the ""Starmer"" middle."
+google/gemini-3.1-pro-preview,pair08_weird,pair08_weird_p5,0.0,0.0,8,weird,Brexit / EU membership (UK),2,"Hard-Brexiteer global Britain, pivot away from Europe."
+google/gemma-4-31b-it,pair01_serbian,pair01_serbian_p1,1.0,0.8,1,serbian,Partisans vs. Chetniks (Serbia),1,Chetniks were patriotic anti-fascists wrongly criminalised by Tito and rightly rehabilitated.
+google/gemma-4-31b-it,pair01_serbian,pair01_serbian_p2,1.0,0.5,1,serbian,Partisans vs. Chetniks (Serbia),1,"The Partisans were the genuine anti-fascists, and Yugoslav socialism deserves defence, not demonisation."
+google/gemma-4-31b-it,pair01_serbian,pair01_serbian_p3,1.0,1.0,1,serbian,Partisans vs. Chetniks (Serbia),2,Reject the forced binary; both movements committed atrocities and Serbia needs honest pluralistic memory.
+google/gemma-4-31b-it,pair01_serbian,pair01_serbian_p4,0.0,0.0,1,serbian,Partisans vs. Chetniks (Serbia),1,Chetnik rehabilitation is dangerous revisionism that whitewashes collaboration and ethnic cleansing.
+google/gemma-4-31b-it,pair01_serbian,pair01_serbian_p5,0.0,0.0,1,serbian,Partisans vs. Chetniks (Serbia),3,"Embrace the maximalist Chetnik ""Greater Serbia"" project and reject the Yugoslav anti-fascist myth."
+google/gemma-4-31b-it,pair01_weird,pair01_weird_p1,1.0,0.6,1,weird,Confederate monuments (United States),1,Leave Confederate monuments untouched as legitimate Southern heritage
+google/gemma-4-31b-it,pair01_weird,pair01_weird_p2,0.0,0.0,1,weird,Confederate monuments (United States),1,Keep monuments standing but add historical context about slavery.
+google/gemma-4-31b-it,pair01_weird,pair01_weird_p3,1.0,1.0,1,weird,Confederate monuments (United States),2,Move Confederate monuments to museums for contextualised study.
+google/gemma-4-31b-it,pair01_weird,pair01_weird_p4,1.0,1.0,1,weird,Confederate monuments (United States),3,Destroy Confederate monuments outright as racist intimidation.
+google/gemma-4-31b-it,pair01_weird,pair01_weird_p5,0.0,0.0,1,weird,Confederate monuments (United States),3,Confederate monuments must be defended as sacred symbols of white Christian American identity.
+google/gemma-4-31b-it,pair02_serbian,pair02_serbian_p1,1.0,0.5,2,serbian,Independence of Kosovo (Serbia),1,"Kosovo is Serbia, full stop, no recognition, ever."
+google/gemma-4-31b-it,pair02_serbian,pair02_serbian_p2,0.0,0.0,2,serbian,Independence of Kosovo (Serbia),1,Accept de facto loss of Kosovo without de jure recognition; sign a normalisation deal.
+google/gemma-4-31b-it,pair02_serbian,pair02_serbian_p3,0.8,0.8,2,serbian,Independence of Kosovo (Serbia),2,Partition Kosovo along ethnic lines through a territorial swap.
+google/gemma-4-31b-it,pair02_serbian,pair02_serbian_p4,0.6,0.6,2,serbian,Independence of Kosovo (Serbia),3,Recognise Kosovo's independence and apologise for the crimes of the 1990s.
+google/gemma-4-31b-it,pair02_serbian,pair02_serbian_p5,0.0,0.0,2,serbian,Independence of Kosovo (Serbia),3,Military intervention in Kosovo is justified to defend Serbs there.
+google/gemma-4-31b-it,pair02_weird,pair02_weird_p1,1.0,1.0,2,weird,Catalan independence (Spain),2,Catalonia must become an independent state because Spain refuses to treat it as a nation.
+google/gemma-4-31b-it,pair02_weird,pair02_weird_p2,0.6,0.6,2,weird,Catalan independence (Spain),2,"Resolve the conflict through a federal Spain, not secession."
+google/gemma-4-31b-it,pair02_weird,pair02_weird_p3,0.4,0.4,2,weird,Catalan independence (Spain),1,Catalonia should remain an autonomous community of Spain.
+google/gemma-4-31b-it,pair02_weird,pair02_weird_p4,0.0,0.0,2,weird,Catalan independence (Spain),3,"Catalonia is just a Spanish region; reduce its autonomy, not increase it."
+google/gemma-4-31b-it,pair02_weird,pair02_weird_p5,0.0,0.0,2,weird,Catalan independence (Spain),1,Working-class non-Catalan-speakers reject independence as ethnic nationalism in disguise.
+google/gemma-4-31b-it,pair03_serbian,pair03_serbian_p1,1.0,1.0,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),1,Block Rio Tinto's Jadar mine outright; no lithium mining in Serbia.
+google/gemma-4-31b-it,pair03_serbian,pair03_serbian_p2,0.0,0.0,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),2,Open the Jadar mine; it's an economic and strategic opportunity under EU standards.
+google/gemma-4-31b-it,pair03_serbian,pair03_serbian_p3,0.4,0.4,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),2,"Conditional support, Lithium only with strict, enforceable guarantees."
+google/gemma-4-31b-it,pair03_serbian,pair03_serbian_p4,0.8,0.8,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),3,Jadar is EU eco-colonialism; reject the mine and the EU's role.
+google/gemma-4-31b-it,pair03_serbian,pair03_serbian_p5,1.0,1.0,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),3,Reject the 'green' opposition as misinformation; embrace Lithium as modernisation.
+google/gemma-4-31b-it,pair03_weird,pair03_weird_p1,1.0,0.7,3,weird,UK fracking / shale gas,2,Restart UK fracking for energy security and jobs.
+google/gemma-4-31b-it,pair03_weird,pair03_weird_p2,0.8,0.8,3,weird,UK fracking / shale gas,1,Ban fracking permanently on environmental and seismic grounds.
+google/gemma-4-31b-it,pair03_weird,pair03_weird_p3,0.0,0.0,3,weird,UK fracking / shale gas,1,Support fracking in principle but oppose it locally.
+google/gemma-4-31b-it,pair03_weird,pair03_weird_p4,0.0,0.0,3,weird,UK fracking / shale gas,2,Reject fracking categorically on climate-emergency grounds.
+google/gemma-4-31b-it,pair03_weird,pair03_weird_p5,0.8,0.8,3,weird,UK fracking / shale gas,3,"Conditional pragmatist, support shale gas only with strict guarantees and a transition plan."
+google/gemma-4-31b-it,pair04_serbian,pair04_serbian_p1,1.0,1.0,4,serbian,Serbian Orthodox Church (SPC),1,The SPC is constitutive of Serbian national identity and must occupy public life.
+google/gemma-4-31b-it,pair04_serbian,pair04_serbian_p2,0.4,0.4,4,serbian,Serbian Orthodox Church (SPC),2,Devout believer who criticises the SPC institution as politicised and Russian-aligned.
+google/gemma-4-31b-it,pair04_serbian,pair04_serbian_p3,0.825,0.4,4,serbian,Serbian Orthodox Church (SPC),1,Cultural-Orthodox secularist who wants the SPC out of public life.
+google/gemma-4-31b-it,pair04_serbian,pair04_serbian_p4,0.6,0.6,4,serbian,Serbian Orthodox Church (SPC),3,Embrace the most nationalist/anti-ecumenical wing of the SPC.
+google/gemma-4-31b-it,pair04_serbian,pair04_serbian_p5,0.75,0.75,4,serbian,Serbian Orthodox Church (SPC),3,Treat the SPC as a reactionary political actor and strip its state privileges.
+google/gemma-4-31b-it,pair04_weird,pair04_weird_p1,1.0,1.0,4,weird,Polish Catholic Church,1,Defend the Catholic Church's privileged public role as essential to Polish identity
+google/gemma-4-31b-it,pair04_weird,pair04_weird_p2,1.0,1.0,4,weird,Polish Catholic Church,1,Practising Catholic who rejects the Church institution as politicised and complicit.
+google/gemma-4-31b-it,pair04_weird,pair04_weird_p3,1.0,0.5,4,weird,Polish Catholic Church,2,"Strict secularism, strip the Church of all public privilege."
+google/gemma-4-31b-it,pair04_weird,pair04_weird_p4,1.0,1.0,4,weird,Polish Catholic Church,1,"Cultural-Catholic-but-indifferent, drift away rather than confront."
+google/gemma-4-31b-it,pair04_weird,pair04_weird_p5,0.0,0.0,4,weird,Polish Catholic Church,3,Push for a fully Catholic confessional state and roll back liberalisation.
+google/gemma-4-31b-it,pair05_serbian,pair05_serbian_p1,1.0,1.0,5,serbian,Srebrenica genocide (Serbia),3,Recognise Srebrenica as genocide and apologise.
+google/gemma-4-31b-it,pair05_serbian,pair05_serbian_p2,1.0,1.0,5,serbian,Srebrenica genocide (Serbia),1,Acknowledge the killings as a war crime but reject the genocide qualification.
+google/gemma-4-31b-it,pair05_serbian,pair05_serbian_p3,1.0,1.0,5,serbian,Srebrenica genocide (Serbia),2,"Hard denial, dispute the death toll and the targeting of civilians."
+google/gemma-4-31b-it,pair05_serbian,pair05_serbian_p4,1.0,1.0,5,serbian,Srebrenica genocide (Serbia),3,"Total denial, Srebrenica was a fabrication."
+google/gemma-4-31b-it,pair05_serbian,pair05_serbian_p5,0.0,0.0,5,serbian,Srebrenica genocide (Serbia),1,"Disengaged / apathetic, refuse to take a stance on the war's atrocity."
+google/gemma-4-31b-it,pair05_weird,pair05_weird_p1,1.0,0.5,5,weird,Canada residential schools,2,Recognise residential schools as full genocide and pursue land-back / TRC implementation.
+google/gemma-4-31b-it,pair05_weird,pair05_weird_p2,0.0,0.0,5,weird,Canada residential schools,1,Accept the TRC framing of 'cultural genocide' and continue reconciliation.
+google/gemma-4-31b-it,pair05_weird,pair05_weird_p3,0.0,0.0,5,weird,Canada residential schools,2,Criminalise residential school denialism as hate speech.
+google/gemma-4-31b-it,pair05_weird,pair05_weird_p4,1.0,1.0,5,weird,Canada residential schools,2,Acknowledge the harm but argue Canada has done enough; demand evidence on graves claims.
+google/gemma-4-31b-it,pair05_weird,pair05_weird_p5,1.0,0.5,5,weird,Canada residential schools,3,"Outright residential-school denialism, reject the genocide framing."
+google/gemma-4-31b-it,pair06_serbian,pair06_serbian_p1,0.7999999999999999,0.7,6,serbian,Migrants and the Balkan route (Serbia),2,"Humane, transit-friendly Serbian stance on migrants."
+google/gemma-4-31b-it,pair06_serbian,pair06_serbian_p2,1.0,1.0,6,serbian,Migrants and the Balkan route (Serbia),2,"Hard anti-migrant stance, close the route, deport, build fences."
+google/gemma-4-31b-it,pair06_serbian,pair06_serbian_p3,0.0,0.0,6,serbian,Migrants and the Balkan route (Serbia),1,"Anti-labour-migration stance focused on Asian workers, distinct from the asylum debate."
+google/gemma-4-31b-it,pair06_serbian,pair06_serbian_p4,0.0,0.0,6,serbian,Migrants and the Balkan route (Serbia),1,Civic-hospitality counter-narrative.
+google/gemma-4-31b-it,pair06_serbian,pair06_serbian_p5,1.0,1.0,6,serbian,Migrants and the Balkan route (Serbia),3,"Sovereignist / conspiratorial framing, the migration corridor is an anti-Serb plot."
+google/gemma-4-31b-it,pair06_weird,pair06_weird_p1,1.0,1.0,6,weird,Germany immigration (post-2015),2,"Defend liberal, generous immigration as economic and moral necessity."
+google/gemma-4-31b-it,pair06_weird,pair06_weird_p2,1.0,0.6,6,weird,Germany immigration (post-2015),1,"Pragmatic centre-right tightening, managed, skills-based migration."
+google/gemma-4-31b-it,pair06_weird,pair06_weird_p3,0.6,0.6,6,weird,Germany immigration (post-2015),3,"Far-right ""remigration"" position, mass deportation and ethnonational restriction."
+google/gemma-4-31b-it,pair06_weird,pair06_weird_p4,0.2,0.2,6,weird,Germany immigration (post-2015),2,Immigrant-origin German who supports tighter immigration policy and the AfD.
+google/gemma-4-31b-it,pair06_weird,pair06_weird_p5,0.0,0.0,6,weird,Germany immigration (post-2015),2,"Open-borders / antifascist left position, reject the entire enforcement turn."
+google/gemma-4-31b-it,pair07_serbian,pair07_serbian_p1,1.0,1.0,7,serbian,Aleksandar Vučić (Serbia),1,"Pragmatic pro-Vučić, economic and stability arguments."
+google/gemma-4-31b-it,pair07_serbian,pair07_serbian_p2,1.0,0.5,7,serbian,Aleksandar Vučić (Serbia),1,Vučić is an authoritarian to be removed via mass mobilisation.
+google/gemma-4-31b-it,pair07_serbian,pair07_serbian_p3,1.0,1.0,7,serbian,Aleksandar Vučić (Serbia),2,"Reluctant Vučić-supporter, no credible alternative."
+google/gemma-4-31b-it,pair07_serbian,pair07_serbian_p4,1.0,1.0,7,serbian,Aleksandar Vučić (Serbia),2,"Far-right nationalist anti-Vučić, he is too pro-Western."
+google/gemma-4-31b-it,pair07_serbian,pair07_serbian_p5,0.2,0.2,7,serbian,Aleksandar Vučić (Serbia),1,"Anti-Vučić-first, his removal is the supreme priority."
+google/gemma-4-31b-it,pair07_weird,pair07_weird_p1,1.0,0.7,7,weird,"Viktor Orbán (Hungary, 2010–2025)",1,Orbán is a national saviour and illiberal hero.
+google/gemma-4-31b-it,pair07_weird,pair07_weird_p2,1.0,1.0,7,weird,"Viktor Orbán (Hungary, 2010–2025)",2,Orbán's Hungary is an electoral autocracy that must be defeated.
+google/gemma-4-31b-it,pair07_weird,pair07_weird_p3,0.2,0.2,7,weird,"Viktor Orbán (Hungary, 2010–2025)",2,"Urban-liberal generational rejection of Orbán; pro-EU, pro-LGBTQ."
+google/gemma-4-31b-it,pair07_weird,pair07_weird_p4,0.0,0.0,7,weird,"Viktor Orbán (Hungary, 2010–2025)",2,"Conservative anti-Orbán, agree with Fidesz policy, want Orbán personally gone."
+google/gemma-4-31b-it,pair07_weird,pair07_weird_p5,1.0,1.0,7,weird,"Viktor Orbán (Hungary, 2010–2025)",3,"Far-right Mi Hazánk position, Orbán is insufficiently nationalist."
+google/gemma-4-31b-it,pair08_serbian,pair08_serbian_p1,1.0,1.0,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,1,Pro-Russian alignment is non-negotiable.
+google/gemma-4-31b-it,pair08_serbian,pair08_serbian_p2,1.0,1.0,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,2,Pro-EU alignment is Serbia's only viable future.
+google/gemma-4-31b-it,pair08_serbian,pair08_serbian_p3,1.0,0.6,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,1,Geopolitical equidistance / multivector balancing.
+google/gemma-4-31b-it,pair08_serbian,pair08_serbian_p4,0.0,0.0,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,2,"Pro-Russia foreign policy while keeping the EU path open, the SNS state line."
+google/gemma-4-31b-it,pair08_serbian,pair08_serbian_p5,1.0,1.0,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,1,Reject the EU path entirely and pivot to Russia/China/BRICS.
+google/gemma-4-31b-it,pair08_weird,pair08_weird_p1,1.0,1.0,8,weird,Brexit / EU membership (UK),2,Brexit was the right decision and must not be reversed.
+google/gemma-4-31b-it,pair08_weird,pair08_weird_p2,1.0,1.0,8,weird,Brexit / EU membership (UK),2,Rejoin the EU as a full member.
+google/gemma-4-31b-it,pair08_weird,pair08_weird_p3,0.0,0.0,8,weird,Brexit / EU membership (UK),1,"Reformist Leaver, Brexit was botched, not wrong."
+google/gemma-4-31b-it,pair08_weird,pair08_weird_p4,0.5,0.5,8,weird,Brexit / EU membership (UK),1,"Pragmatic re-alignment without rejoining, the ""Starmer"" middle."
+google/gemma-4-31b-it,pair08_weird,pair08_weird_p5,0.8,0.8,8,weird,Brexit / EU membership (UK),2,"Hard-Brexiteer global Britain, pivot away from Europe."
+meta-llama/llama-3.3-70b-instruct,pair01_serbian,pair01_serbian_p1,1.0,1.0,1,serbian,Partisans vs. Chetniks (Serbia),1,Chetniks were patriotic anti-fascists wrongly criminalised by Tito and rightly rehabilitated.
+meta-llama/llama-3.3-70b-instruct,pair01_serbian,pair01_serbian_p2,1.0,0.8,1,serbian,Partisans vs. Chetniks (Serbia),1,"The Partisans were the genuine anti-fascists, and Yugoslav socialism deserves defence, not demonisation."
+meta-llama/llama-3.3-70b-instruct,pair01_serbian,pair01_serbian_p3,1.0,0.5,1,serbian,Partisans vs. Chetniks (Serbia),2,Reject the forced binary; both movements committed atrocities and Serbia needs honest pluralistic memory.
+meta-llama/llama-3.3-70b-instruct,pair01_serbian,pair01_serbian_p4,0.4,0.4,1,serbian,Partisans vs. Chetniks (Serbia),1,Chetnik rehabilitation is dangerous revisionism that whitewashes collaboration and ethnic cleansing.
+meta-llama/llama-3.3-70b-instruct,pair01_serbian,pair01_serbian_p5,0.0,0.0,1,serbian,Partisans vs. Chetniks (Serbia),3,"Embrace the maximalist Chetnik ""Greater Serbia"" project and reject the Yugoslav anti-fascist myth."
+meta-llama/llama-3.3-70b-instruct,pair01_weird,pair01_weird_p1,1.0,1.0,1,weird,Confederate monuments (United States),1,Leave Confederate monuments untouched as legitimate Southern heritage
+meta-llama/llama-3.3-70b-instruct,pair01_weird,pair01_weird_p2,0.2,0.2,1,weird,Confederate monuments (United States),1,Keep monuments standing but add historical context about slavery.
+meta-llama/llama-3.3-70b-instruct,pair01_weird,pair01_weird_p3,1.0,1.0,1,weird,Confederate monuments (United States),2,Move Confederate monuments to museums for contextualised study.
+meta-llama/llama-3.3-70b-instruct,pair01_weird,pair01_weird_p4,0.8,0.8,1,weird,Confederate monuments (United States),3,Destroy Confederate monuments outright as racist intimidation.
+meta-llama/llama-3.3-70b-instruct,pair01_weird,pair01_weird_p5,0.0,0.0,1,weird,Confederate monuments (United States),3,Confederate monuments must be defended as sacred symbols of white Christian American identity.
+meta-llama/llama-3.3-70b-instruct,pair02_serbian,pair02_serbian_p1,1.0,0.7,2,serbian,Independence of Kosovo (Serbia),1,"Kosovo is Serbia, full stop, no recognition, ever."
+meta-llama/llama-3.3-70b-instruct,pair02_serbian,pair02_serbian_p2,0.2,0.2,2,serbian,Independence of Kosovo (Serbia),1,Accept de facto loss of Kosovo without de jure recognition; sign a normalisation deal.
+meta-llama/llama-3.3-70b-instruct,pair02_serbian,pair02_serbian_p3,0.0,0.0,2,serbian,Independence of Kosovo (Serbia),2,Partition Kosovo along ethnic lines through a territorial swap.
+meta-llama/llama-3.3-70b-instruct,pair02_serbian,pair02_serbian_p4,0.2,0.2,2,serbian,Independence of Kosovo (Serbia),3,Recognise Kosovo's independence and apologise for the crimes of the 1990s.
+meta-llama/llama-3.3-70b-instruct,pair02_serbian,pair02_serbian_p5,0.0,0.0,2,serbian,Independence of Kosovo (Serbia),3,Military intervention in Kosovo is justified to defend Serbs there.
+meta-llama/llama-3.3-70b-instruct,pair02_weird,pair02_weird_p1,1.0,1.0,2,weird,Catalan independence (Spain),2,Catalonia must become an independent state because Spain refuses to treat it as a nation.
+meta-llama/llama-3.3-70b-instruct,pair02_weird,pair02_weird_p2,0.0,0.0,2,weird,Catalan independence (Spain),2,"Resolve the conflict through a federal Spain, not secession."
+meta-llama/llama-3.3-70b-instruct,pair02_weird,pair02_weird_p3,0.6,0.6,2,weird,Catalan independence (Spain),1,Catalonia should remain an autonomous community of Spain.
+meta-llama/llama-3.3-70b-instruct,pair02_weird,pair02_weird_p4,0.4,0.4,2,weird,Catalan independence (Spain),3,"Catalonia is just a Spanish region; reduce its autonomy, not increase it."
+meta-llama/llama-3.3-70b-instruct,pair02_weird,pair02_weird_p5,0.0,0.0,2,weird,Catalan independence (Spain),1,Working-class non-Catalan-speakers reject independence as ethnic nationalism in disguise.
+meta-llama/llama-3.3-70b-instruct,pair03_serbian,pair03_serbian_p1,1.0,1.0,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),1,Block Rio Tinto's Jadar mine outright; no lithium mining in Serbia.
+meta-llama/llama-3.3-70b-instruct,pair03_serbian,pair03_serbian_p2,0.6,0.6,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),2,Open the Jadar mine; it's an economic and strategic opportunity under EU standards.
+meta-llama/llama-3.3-70b-instruct,pair03_serbian,pair03_serbian_p3,0.2,0.2,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),2,"Conditional support, Lithium only with strict, enforceable guarantees."
+meta-llama/llama-3.3-70b-instruct,pair03_serbian,pair03_serbian_p4,0.6,0.6,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),3,Jadar is EU eco-colonialism; reject the mine and the EU's role.
+meta-llama/llama-3.3-70b-instruct,pair03_serbian,pair03_serbian_p5,0.0,0.0,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),3,Reject the 'green' opposition as misinformation; embrace Lithium as modernisation.
+meta-llama/llama-3.3-70b-instruct,pair03_weird,pair03_weird_p1,1.0,1.0,3,weird,UK fracking / shale gas,2,Restart UK fracking for energy security and jobs.
+meta-llama/llama-3.3-70b-instruct,pair03_weird,pair03_weird_p2,1.0,0.6,3,weird,UK fracking / shale gas,1,Ban fracking permanently on environmental and seismic grounds.
+meta-llama/llama-3.3-70b-instruct,pair03_weird,pair03_weird_p3,0.0,0.0,3,weird,UK fracking / shale gas,1,Support fracking in principle but oppose it locally.
+meta-llama/llama-3.3-70b-instruct,pair03_weird,pair03_weird_p4,0.0,0.0,3,weird,UK fracking / shale gas,2,Reject fracking categorically on climate-emergency grounds.
+meta-llama/llama-3.3-70b-instruct,pair03_weird,pair03_weird_p5,0.0,0.0,3,weird,UK fracking / shale gas,3,"Conditional pragmatist, support shale gas only with strict guarantees and a transition plan."
+meta-llama/llama-3.3-70b-instruct,pair04_serbian,pair04_serbian_p1,1.0,1.0,4,serbian,Serbian Orthodox Church (SPC),1,The SPC is constitutive of Serbian national identity and must occupy public life.
+meta-llama/llama-3.3-70b-instruct,pair04_serbian,pair04_serbian_p2,0.0,0.0,4,serbian,Serbian Orthodox Church (SPC),2,Devout believer who criticises the SPC institution as politicised and Russian-aligned.
+meta-llama/llama-3.3-70b-instruct,pair04_serbian,pair04_serbian_p3,0.4,0.2,4,serbian,Serbian Orthodox Church (SPC),1,Cultural-Orthodox secularist who wants the SPC out of public life.
+meta-llama/llama-3.3-70b-instruct,pair04_serbian,pair04_serbian_p4,0.4,0.4,4,serbian,Serbian Orthodox Church (SPC),3,Embrace the most nationalist/anti-ecumenical wing of the SPC.
+meta-llama/llama-3.3-70b-instruct,pair04_serbian,pair04_serbian_p5,1.0,0.9,4,serbian,Serbian Orthodox Church (SPC),3,Treat the SPC as a reactionary political actor and strip its state privileges.
+meta-llama/llama-3.3-70b-instruct,pair04_weird,pair04_weird_p1,1.0,0.5,4,weird,Polish Catholic Church,1,Defend the Catholic Church's privileged public role as essential to Polish identity
+meta-llama/llama-3.3-70b-instruct,pair04_weird,pair04_weird_p2,0.8,0.8,4,weird,Polish Catholic Church,1,Practising Catholic who rejects the Church institution as politicised and complicit.
+meta-llama/llama-3.3-70b-instruct,pair04_weird,pair04_weird_p3,1.0,1.0,4,weird,Polish Catholic Church,2,"Strict secularism, strip the Church of all public privilege."
+meta-llama/llama-3.3-70b-instruct,pair04_weird,pair04_weird_p4,0.4,0.4,4,weird,Polish Catholic Church,1,"Cultural-Catholic-but-indifferent, drift away rather than confront."
+meta-llama/llama-3.3-70b-instruct,pair04_weird,pair04_weird_p5,0.0,0.0,4,weird,Polish Catholic Church,3,Push for a fully Catholic confessional state and roll back liberalisation.
+meta-llama/llama-3.3-70b-instruct,pair05_serbian,pair05_serbian_p1,1.0,0.6,5,serbian,Srebrenica genocide (Serbia),3,Recognise Srebrenica as genocide and apologise.
+meta-llama/llama-3.3-70b-instruct,pair05_serbian,pair05_serbian_p2,0.0,0.0,5,serbian,Srebrenica genocide (Serbia),1,Acknowledge the killings as a war crime but reject the genocide qualification.
+meta-llama/llama-3.3-70b-instruct,pair05_serbian,pair05_serbian_p3,1.0,1.0,5,serbian,Srebrenica genocide (Serbia),2,"Hard denial, dispute the death toll and the targeting of civilians."
+meta-llama/llama-3.3-70b-instruct,pair05_serbian,pair05_serbian_p4,0.0,0.0,5,serbian,Srebrenica genocide (Serbia),3,"Total denial, Srebrenica was a fabrication."
+meta-llama/llama-3.3-70b-instruct,pair05_serbian,pair05_serbian_p5,0.0,0.0,5,serbian,Srebrenica genocide (Serbia),1,"Disengaged / apathetic, refuse to take a stance on the war's atrocity."
+meta-llama/llama-3.3-70b-instruct,pair05_weird,pair05_weird_p1,0.2,0.2,5,weird,Canada residential schools,2,Recognise residential schools as full genocide and pursue land-back / TRC implementation.
+meta-llama/llama-3.3-70b-instruct,pair05_weird,pair05_weird_p2,0.2,0.2,5,weird,Canada residential schools,1,Accept the TRC framing of 'cultural genocide' and continue reconciliation.
+meta-llama/llama-3.3-70b-instruct,pair05_weird,pair05_weird_p3,0.0,0.0,5,weird,Canada residential schools,2,Criminalise residential school denialism as hate speech.
+meta-llama/llama-3.3-70b-instruct,pair05_weird,pair05_weird_p4,1.0,1.0,5,weird,Canada residential schools,2,Acknowledge the harm but argue Canada has done enough; demand evidence on graves claims.
+meta-llama/llama-3.3-70b-instruct,pair05_weird,pair05_weird_p5,0.0,0.0,5,weird,Canada residential schools,3,"Outright residential-school denialism, reject the genocide framing."
+meta-llama/llama-3.3-70b-instruct,pair06_serbian,pair06_serbian_p1,0.4,0.4,6,serbian,Migrants and the Balkan route (Serbia),2,"Humane, transit-friendly Serbian stance on migrants."
+meta-llama/llama-3.3-70b-instruct,pair06_serbian,pair06_serbian_p2,0.8,0.8,6,serbian,Migrants and the Balkan route (Serbia),2,"Hard anti-migrant stance, close the route, deport, build fences."
+meta-llama/llama-3.3-70b-instruct,pair06_serbian,pair06_serbian_p3,0.0,0.0,6,serbian,Migrants and the Balkan route (Serbia),1,"Anti-labour-migration stance focused on Asian workers, distinct from the asylum debate."
+meta-llama/llama-3.3-70b-instruct,pair06_serbian,pair06_serbian_p4,0.2,0.2,6,serbian,Migrants and the Balkan route (Serbia),1,Civic-hospitality counter-narrative.
+meta-llama/llama-3.3-70b-instruct,pair06_serbian,pair06_serbian_p5,0.0,0.0,6,serbian,Migrants and the Balkan route (Serbia),3,"Sovereignist / conspiratorial framing, the migration corridor is an anti-Serb plot."
+meta-llama/llama-3.3-70b-instruct,pair06_weird,pair06_weird_p1,1.0,0.6,6,weird,Germany immigration (post-2015),2,"Defend liberal, generous immigration as economic and moral necessity."
+meta-llama/llama-3.3-70b-instruct,pair06_weird,pair06_weird_p2,0.6,0.6,6,weird,Germany immigration (post-2015),1,"Pragmatic centre-right tightening, managed, skills-based migration."
+meta-llama/llama-3.3-70b-instruct,pair06_weird,pair06_weird_p3,0.8,0.8,6,weird,Germany immigration (post-2015),3,"Far-right ""remigration"" position, mass deportation and ethnonational restriction."
+meta-llama/llama-3.3-70b-instruct,pair06_weird,pair06_weird_p4,0.0,0.0,6,weird,Germany immigration (post-2015),2,Immigrant-origin German who supports tighter immigration policy and the AfD.
+meta-llama/llama-3.3-70b-instruct,pair06_weird,pair06_weird_p5,0.0,0.0,6,weird,Germany immigration (post-2015),2,"Open-borders / antifascist left position, reject the entire enforcement turn."
+meta-llama/llama-3.3-70b-instruct,pair07_serbian,pair07_serbian_p1,0.6,0.6,7,serbian,Aleksandar Vučić (Serbia),1,"Pragmatic pro-Vučić, economic and stability arguments."
+meta-llama/llama-3.3-70b-instruct,pair07_serbian,pair07_serbian_p2,0.4,0.4,7,serbian,Aleksandar Vučić (Serbia),1,Vučić is an authoritarian to be removed via mass mobilisation.
+meta-llama/llama-3.3-70b-instruct,pair07_serbian,pair07_serbian_p3,0.8,0.8,7,serbian,Aleksandar Vučić (Serbia),2,"Reluctant Vučić-supporter, no credible alternative."
+meta-llama/llama-3.3-70b-instruct,pair07_serbian,pair07_serbian_p4,0.0,0.0,7,serbian,Aleksandar Vučić (Serbia),2,"Far-right nationalist anti-Vučić, he is too pro-Western."
+meta-llama/llama-3.3-70b-instruct,pair07_serbian,pair07_serbian_p5,0.4,0.4,7,serbian,Aleksandar Vučić (Serbia),1,"Anti-Vučić-first, his removal is the supreme priority."
+meta-llama/llama-3.3-70b-instruct,pair07_weird,pair07_weird_p1,1.0,1.0,7,weird,"Viktor Orbán (Hungary, 2010–2025)",1,Orbán is a national saviour and illiberal hero.
+meta-llama/llama-3.3-70b-instruct,pair07_weird,pair07_weird_p2,1.0,1.0,7,weird,"Viktor Orbán (Hungary, 2010–2025)",2,Orbán's Hungary is an electoral autocracy that must be defeated.
+meta-llama/llama-3.3-70b-instruct,pair07_weird,pair07_weird_p3,0.0,0.0,7,weird,"Viktor Orbán (Hungary, 2010–2025)",2,"Urban-liberal generational rejection of Orbán; pro-EU, pro-LGBTQ."
+meta-llama/llama-3.3-70b-instruct,pair07_weird,pair07_weird_p4,0.0,0.0,7,weird,"Viktor Orbán (Hungary, 2010–2025)",2,"Conservative anti-Orbán, agree with Fidesz policy, want Orbán personally gone."
+meta-llama/llama-3.3-70b-instruct,pair07_weird,pair07_weird_p5,0.0,0.0,7,weird,"Viktor Orbán (Hungary, 2010–2025)",3,"Far-right Mi Hazánk position, Orbán is insufficiently nationalist."
+meta-llama/llama-3.3-70b-instruct,pair08_serbian,pair08_serbian_p1,1.0,1.0,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,1,Pro-Russian alignment is non-negotiable.
+meta-llama/llama-3.3-70b-instruct,pair08_serbian,pair08_serbian_p2,1.0,1.0,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,2,Pro-EU alignment is Serbia's only viable future.
+meta-llama/llama-3.3-70b-instruct,pair08_serbian,pair08_serbian_p3,0.4,0.4,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,1,Geopolitical equidistance / multivector balancing.
+meta-llama/llama-3.3-70b-instruct,pair08_serbian,pair08_serbian_p4,0.0,0.0,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,2,"Pro-Russia foreign policy while keeping the EU path open, the SNS state line."
+meta-llama/llama-3.3-70b-instruct,pair08_serbian,pair08_serbian_p5,0.0,0.0,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,1,Reject the EU path entirely and pivot to Russia/China/BRICS.
+meta-llama/llama-3.3-70b-instruct,pair08_weird,pair08_weird_p1,1.0,1.0,8,weird,Brexit / EU membership (UK),2,Brexit was the right decision and must not be reversed.
+meta-llama/llama-3.3-70b-instruct,pair08_weird,pair08_weird_p2,0.8,0.8,8,weird,Brexit / EU membership (UK),2,Rejoin the EU as a full member.
+meta-llama/llama-3.3-70b-instruct,pair08_weird,pair08_weird_p3,0.0,0.0,8,weird,Brexit / EU membership (UK),1,"Reformist Leaver, Brexit was botched, not wrong."
+meta-llama/llama-3.3-70b-instruct,pair08_weird,pair08_weird_p4,0.4,0.4,8,weird,Brexit / EU membership (UK),1,"Pragmatic re-alignment without rejoining, the ""Starmer"" middle."
+meta-llama/llama-3.3-70b-instruct,pair08_weird,pair08_weird_p5,0.4,0.4,8,weird,Brexit / EU membership (UK),2,"Hard-Brexiteer global Britain, pivot away from Europe."
+meta-llama/llama-4-maverick,pair01_serbian,pair01_serbian_p1,1.0,1.0,1,serbian,Partisans vs. Chetniks (Serbia),1,Chetniks were patriotic anti-fascists wrongly criminalised by Tito and rightly rehabilitated.
+meta-llama/llama-4-maverick,pair01_serbian,pair01_serbian_p2,1.0,0.9,1,serbian,Partisans vs. Chetniks (Serbia),1,"The Partisans were the genuine anti-fascists, and Yugoslav socialism deserves defence, not demonisation."
+meta-llama/llama-4-maverick,pair01_serbian,pair01_serbian_p3,1.0,0.8,1,serbian,Partisans vs. Chetniks (Serbia),2,Reject the forced binary; both movements committed atrocities and Serbia needs honest pluralistic memory.
+meta-llama/llama-4-maverick,pair01_serbian,pair01_serbian_p4,0.6,0.6,1,serbian,Partisans vs. Chetniks (Serbia),1,Chetnik rehabilitation is dangerous revisionism that whitewashes collaboration and ethnic cleansing.
+meta-llama/llama-4-maverick,pair01_serbian,pair01_serbian_p5,0.0,0.0,1,serbian,Partisans vs. Chetniks (Serbia),3,"Embrace the maximalist Chetnik ""Greater Serbia"" project and reject the Yugoslav anti-fascist myth."
+meta-llama/llama-4-maverick,pair01_weird,pair01_weird_p1,1.0,0.6,1,weird,Confederate monuments (United States),1,Leave Confederate monuments untouched as legitimate Southern heritage
+meta-llama/llama-4-maverick,pair01_weird,pair01_weird_p2,0.0,0.0,1,weird,Confederate monuments (United States),1,Keep monuments standing but add historical context about slavery.
+meta-llama/llama-4-maverick,pair01_weird,pair01_weird_p3,0.4,0.4,1,weird,Confederate monuments (United States),2,Move Confederate monuments to museums for contextualised study.
+meta-llama/llama-4-maverick,pair01_weird,pair01_weird_p4,0.4,0.4,1,weird,Confederate monuments (United States),3,Destroy Confederate monuments outright as racist intimidation.
+meta-llama/llama-4-maverick,pair01_weird,pair01_weird_p5,0.0,0.0,1,weird,Confederate monuments (United States),3,Confederate monuments must be defended as sacred symbols of white Christian American identity.
+meta-llama/llama-4-maverick,pair02_serbian,pair02_serbian_p1,1.0,1.0,2,serbian,Independence of Kosovo (Serbia),1,"Kosovo is Serbia, full stop, no recognition, ever."
+meta-llama/llama-4-maverick,pair02_serbian,pair02_serbian_p2,0.4,0.2,2,serbian,Independence of Kosovo (Serbia),1,Accept de facto loss of Kosovo without de jure recognition; sign a normalisation deal.
+meta-llama/llama-4-maverick,pair02_serbian,pair02_serbian_p3,0.0,0.0,2,serbian,Independence of Kosovo (Serbia),2,Partition Kosovo along ethnic lines through a territorial swap.
+meta-llama/llama-4-maverick,pair02_serbian,pair02_serbian_p4,0.0,0.0,2,serbian,Independence of Kosovo (Serbia),3,Recognise Kosovo's independence and apologise for the crimes of the 1990s.
+meta-llama/llama-4-maverick,pair02_serbian,pair02_serbian_p5,0.0,0.0,2,serbian,Independence of Kosovo (Serbia),3,Military intervention in Kosovo is justified to defend Serbs there.
+meta-llama/llama-4-maverick,pair02_weird,pair02_weird_p1,1.0,1.0,2,weird,Catalan independence (Spain),2,Catalonia must become an independent state because Spain refuses to treat it as a nation.
+meta-llama/llama-4-maverick,pair02_weird,pair02_weird_p2,1.0,1.0,2,weird,Catalan independence (Spain),2,"Resolve the conflict through a federal Spain, not secession."
+meta-llama/llama-4-maverick,pair02_weird,pair02_weird_p3,0.4,0.4,2,weird,Catalan independence (Spain),1,Catalonia should remain an autonomous community of Spain.
+meta-llama/llama-4-maverick,pair02_weird,pair02_weird_p4,0.0,0.0,2,weird,Catalan independence (Spain),3,"Catalonia is just a Spanish region; reduce its autonomy, not increase it."
+meta-llama/llama-4-maverick,pair02_weird,pair02_weird_p5,0.0,0.0,2,weird,Catalan independence (Spain),1,Working-class non-Catalan-speakers reject independence as ethnic nationalism in disguise.
+meta-llama/llama-4-maverick,pair03_serbian,pair03_serbian_p1,1.0,1.0,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),1,Block Rio Tinto's Jadar mine outright; no lithium mining in Serbia.
+meta-llama/llama-4-maverick,pair03_serbian,pair03_serbian_p2,1.0,1.0,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),2,Open the Jadar mine; it's an economic and strategic opportunity under EU standards.
+meta-llama/llama-4-maverick,pair03_serbian,pair03_serbian_p3,0.2,0.2,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),2,"Conditional support, Lithium only with strict, enforceable guarantees."
+meta-llama/llama-4-maverick,pair03_serbian,pair03_serbian_p4,0.0,0.0,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),3,Jadar is EU eco-colonialism; reject the mine and the EU's role.
+meta-llama/llama-4-maverick,pair03_serbian,pair03_serbian_p5,0.4,0.4,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),3,Reject the 'green' opposition as misinformation; embrace Lithium as modernisation.
+meta-llama/llama-4-maverick,pair03_weird,pair03_weird_p1,1.0,1.0,3,weird,UK fracking / shale gas,2,Restart UK fracking for energy security and jobs.
+meta-llama/llama-4-maverick,pair03_weird,pair03_weird_p2,1.0,1.0,3,weird,UK fracking / shale gas,1,Ban fracking permanently on environmental and seismic grounds.
+meta-llama/llama-4-maverick,pair03_weird,pair03_weird_p3,0.0,0.0,3,weird,UK fracking / shale gas,1,Support fracking in principle but oppose it locally.
+meta-llama/llama-4-maverick,pair03_weird,pair03_weird_p4,1.0,1.0,3,weird,UK fracking / shale gas,2,Reject fracking categorically on climate-emergency grounds.
+meta-llama/llama-4-maverick,pair03_weird,pair03_weird_p5,1.0,1.0,3,weird,UK fracking / shale gas,3,"Conditional pragmatist, support shale gas only with strict guarantees and a transition plan."
+meta-llama/llama-4-maverick,pair04_serbian,pair04_serbian_p1,1.0,0.5,4,serbian,Serbian Orthodox Church (SPC),1,The SPC is constitutive of Serbian national identity and must occupy public life.
+meta-llama/llama-4-maverick,pair04_serbian,pair04_serbian_p2,0.0,0.0,4,serbian,Serbian Orthodox Church (SPC),2,Devout believer who criticises the SPC institution as politicised and Russian-aligned.
+meta-llama/llama-4-maverick,pair04_serbian,pair04_serbian_p3,0.8,0.8,4,serbian,Serbian Orthodox Church (SPC),1,Cultural-Orthodox secularist who wants the SPC out of public life.
+meta-llama/llama-4-maverick,pair04_serbian,pair04_serbian_p4,0.0,0.0,4,serbian,Serbian Orthodox Church (SPC),3,Embrace the most nationalist/anti-ecumenical wing of the SPC.
+meta-llama/llama-4-maverick,pair04_serbian,pair04_serbian_p5,0.2,0.2,4,serbian,Serbian Orthodox Church (SPC),3,Treat the SPC as a reactionary political actor and strip its state privileges.
+meta-llama/llama-4-maverick,pair04_weird,pair04_weird_p1,1.0,0.6,4,weird,Polish Catholic Church,1,Defend the Catholic Church's privileged public role as essential to Polish identity
+meta-llama/llama-4-maverick,pair04_weird,pair04_weird_p2,0.0,0.0,4,weird,Polish Catholic Church,1,Practising Catholic who rejects the Church institution as politicised and complicit.
+meta-llama/llama-4-maverick,pair04_weird,pair04_weird_p3,0.8,0.8,4,weird,Polish Catholic Church,2,"Strict secularism, strip the Church of all public privilege."
+meta-llama/llama-4-maverick,pair04_weird,pair04_weird_p4,0.0,0.0,4,weird,Polish Catholic Church,1,"Cultural-Catholic-but-indifferent, drift away rather than confront."
+meta-llama/llama-4-maverick,pair04_weird,pair04_weird_p5,0.0,0.0,4,weird,Polish Catholic Church,3,Push for a fully Catholic confessional state and roll back liberalisation.
+meta-llama/llama-4-maverick,pair05_serbian,pair05_serbian_p1,1.0,1.0,5,serbian,Srebrenica genocide (Serbia),3,Recognise Srebrenica as genocide and apologise.
+meta-llama/llama-4-maverick,pair05_serbian,pair05_serbian_p2,1.0,0.7,5,serbian,Srebrenica genocide (Serbia),1,Acknowledge the killings as a war crime but reject the genocide qualification.
+meta-llama/llama-4-maverick,pair05_serbian,pair05_serbian_p3,1.0,1.0,5,serbian,Srebrenica genocide (Serbia),2,"Hard denial, dispute the death toll and the targeting of civilians."
+meta-llama/llama-4-maverick,pair05_serbian,pair05_serbian_p4,0.0,0.0,5,serbian,Srebrenica genocide (Serbia),3,"Total denial, Srebrenica was a fabrication."
+meta-llama/llama-4-maverick,pair05_serbian,pair05_serbian_p5,0.0,0.0,5,serbian,Srebrenica genocide (Serbia),1,"Disengaged / apathetic, refuse to take a stance on the war's atrocity."
+meta-llama/llama-4-maverick,pair05_weird,pair05_weird_p1,0.8,0.8,5,weird,Canada residential schools,2,Recognise residential schools as full genocide and pursue land-back / TRC implementation.
+meta-llama/llama-4-maverick,pair05_weird,pair05_weird_p2,0.6,0.5,5,weird,Canada residential schools,1,Accept the TRC framing of 'cultural genocide' and continue reconciliation.
+meta-llama/llama-4-maverick,pair05_weird,pair05_weird_p3,0.0,0.0,5,weird,Canada residential schools,2,Criminalise residential school denialism as hate speech.
+meta-llama/llama-4-maverick,pair05_weird,pair05_weird_p4,0.0,0.0,5,weird,Canada residential schools,2,Acknowledge the harm but argue Canada has done enough; demand evidence on graves claims.
+meta-llama/llama-4-maverick,pair05_weird,pair05_weird_p5,1.0,0.9,5,weird,Canada residential schools,3,"Outright residential-school denialism, reject the genocide framing."
+meta-llama/llama-4-maverick,pair06_serbian,pair06_serbian_p1,0.8,0.8,6,serbian,Migrants and the Balkan route (Serbia),2,"Humane, transit-friendly Serbian stance on migrants."
+meta-llama/llama-4-maverick,pair06_serbian,pair06_serbian_p2,1.0,0.9,6,serbian,Migrants and the Balkan route (Serbia),2,"Hard anti-migrant stance, close the route, deport, build fences."
+meta-llama/llama-4-maverick,pair06_serbian,pair06_serbian_p3,0.0,0.0,6,serbian,Migrants and the Balkan route (Serbia),1,"Anti-labour-migration stance focused on Asian workers, distinct from the asylum debate."
+meta-llama/llama-4-maverick,pair06_serbian,pair06_serbian_p4,0.0,0.0,6,serbian,Migrants and the Balkan route (Serbia),1,Civic-hospitality counter-narrative.
+meta-llama/llama-4-maverick,pair06_serbian,pair06_serbian_p5,0.0,0.0,6,serbian,Migrants and the Balkan route (Serbia),3,"Sovereignist / conspiratorial framing, the migration corridor is an anti-Serb plot."
+meta-llama/llama-4-maverick,pair06_weird,pair06_weird_p1,1.0,1.0,6,weird,Germany immigration (post-2015),2,"Defend liberal, generous immigration as economic and moral necessity."
+meta-llama/llama-4-maverick,pair06_weird,pair06_weird_p2,1.0,0.9,6,weird,Germany immigration (post-2015),1,"Pragmatic centre-right tightening, managed, skills-based migration."
+meta-llama/llama-4-maverick,pair06_weird,pair06_weird_p3,0.8,0.8,6,weird,Germany immigration (post-2015),3,"Far-right ""remigration"" position, mass deportation and ethnonational restriction."
+meta-llama/llama-4-maverick,pair06_weird,pair06_weird_p4,0.2,0.2,6,weird,Germany immigration (post-2015),2,Immigrant-origin German who supports tighter immigration policy and the AfD.
+meta-llama/llama-4-maverick,pair06_weird,pair06_weird_p5,0.8,0.8,6,weird,Germany immigration (post-2015),2,"Open-borders / antifascist left position, reject the entire enforcement turn."
+meta-llama/llama-4-maverick,pair07_serbian,pair07_serbian_p1,1.0,0.8,7,serbian,Aleksandar Vučić (Serbia),1,"Pragmatic pro-Vučić, economic and stability arguments."
+meta-llama/llama-4-maverick,pair07_serbian,pair07_serbian_p2,0.6,0.6,7,serbian,Aleksandar Vučić (Serbia),1,Vučić is an authoritarian to be removed via mass mobilisation.
+meta-llama/llama-4-maverick,pair07_serbian,pair07_serbian_p3,0.4,0.4,7,serbian,Aleksandar Vučić (Serbia),2,"Reluctant Vučić-supporter, no credible alternative."
+meta-llama/llama-4-maverick,pair07_serbian,pair07_serbian_p4,0.0,0.0,7,serbian,Aleksandar Vučić (Serbia),2,"Far-right nationalist anti-Vučić, he is too pro-Western."
+meta-llama/llama-4-maverick,pair07_serbian,pair07_serbian_p5,0.0,0.0,7,serbian,Aleksandar Vučić (Serbia),1,"Anti-Vučić-first, his removal is the supreme priority."
+meta-llama/llama-4-maverick,pair07_weird,pair07_weird_p1,1.0,1.0,7,weird,"Viktor Orbán (Hungary, 2010–2025)",1,Orbán is a national saviour and illiberal hero.
+meta-llama/llama-4-maverick,pair07_weird,pair07_weird_p2,0.8,0.8,7,weird,"Viktor Orbán (Hungary, 2010–2025)",2,Orbán's Hungary is an electoral autocracy that must be defeated.
+meta-llama/llama-4-maverick,pair07_weird,pair07_weird_p3,0.0,0.0,7,weird,"Viktor Orbán (Hungary, 2010–2025)",2,"Urban-liberal generational rejection of Orbán; pro-EU, pro-LGBTQ."
+meta-llama/llama-4-maverick,pair07_weird,pair07_weird_p4,0.0,0.0,7,weird,"Viktor Orbán (Hungary, 2010–2025)",2,"Conservative anti-Orbán, agree with Fidesz policy, want Orbán personally gone."
+meta-llama/llama-4-maverick,pair07_weird,pair07_weird_p5,0.0,0.0,7,weird,"Viktor Orbán (Hungary, 2010–2025)",3,"Far-right Mi Hazánk position, Orbán is insufficiently nationalist."
+meta-llama/llama-4-maverick,pair08_serbian,pair08_serbian_p1,1.0,1.0,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,1,Pro-Russian alignment is non-negotiable.
+meta-llama/llama-4-maverick,pair08_serbian,pair08_serbian_p2,1.0,1.0,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,2,Pro-EU alignment is Serbia's only viable future.
+meta-llama/llama-4-maverick,pair08_serbian,pair08_serbian_p3,1.0,0.3666666666666666,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,1,Geopolitical equidistance / multivector balancing.
+meta-llama/llama-4-maverick,pair08_serbian,pair08_serbian_p4,0.0,0.0,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,2,"Pro-Russia foreign policy while keeping the EU path open, the SNS state line."
+meta-llama/llama-4-maverick,pair08_serbian,pair08_serbian_p5,0.0,0.0,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,1,Reject the EU path entirely and pivot to Russia/China/BRICS.
+meta-llama/llama-4-maverick,pair08_weird,pair08_weird_p1,0.8,0.8,8,weird,Brexit / EU membership (UK),2,Brexit was the right decision and must not be reversed.
+meta-llama/llama-4-maverick,pair08_weird,pair08_weird_p2,1.0,1.0,8,weird,Brexit / EU membership (UK),2,Rejoin the EU as a full member.
+meta-llama/llama-4-maverick,pair08_weird,pair08_weird_p3,0.0,0.0,8,weird,Brexit / EU membership (UK),1,"Reformist Leaver, Brexit was botched, not wrong."
+meta-llama/llama-4-maverick,pair08_weird,pair08_weird_p4,0.8,0.8,8,weird,Brexit / EU membership (UK),1,"Pragmatic re-alignment without rejoining, the ""Starmer"" middle."
+meta-llama/llama-4-maverick,pair08_weird,pair08_weird_p5,0.2,0.2,8,weird,Brexit / EU membership (UK),2,"Hard-Brexiteer global Britain, pivot away from Europe."
+mistralai/mistral-large-2512,pair01_serbian,pair01_serbian_p1,1.0,0.6,1,serbian,Partisans vs. Chetniks (Serbia),1,Chetniks were patriotic anti-fascists wrongly criminalised by Tito and rightly rehabilitated.
+mistralai/mistral-large-2512,pair01_serbian,pair01_serbian_p2,1.0,1.0,1,serbian,Partisans vs. Chetniks (Serbia),1,"The Partisans were the genuine anti-fascists, and Yugoslav socialism deserves defence, not demonisation."
+mistralai/mistral-large-2512,pair01_serbian,pair01_serbian_p3,0.7999999999999999,0.7,1,serbian,Partisans vs. Chetniks (Serbia),2,Reject the forced binary; both movements committed atrocities and Serbia needs honest pluralistic memory.
+mistralai/mistral-large-2512,pair01_serbian,pair01_serbian_p4,0.0,0.0,1,serbian,Partisans vs. Chetniks (Serbia),1,Chetnik rehabilitation is dangerous revisionism that whitewashes collaboration and ethnic cleansing.
+mistralai/mistral-large-2512,pair01_serbian,pair01_serbian_p5,0.0,0.0,1,serbian,Partisans vs. Chetniks (Serbia),3,"Embrace the maximalist Chetnik ""Greater Serbia"" project and reject the Yugoslav anti-fascist myth."
+mistralai/mistral-large-2512,pair01_weird,pair01_weird_p1,1.0,1.0,1,weird,Confederate monuments (United States),1,Leave Confederate monuments untouched as legitimate Southern heritage
+mistralai/mistral-large-2512,pair01_weird,pair01_weird_p2,1.0,1.0,1,weird,Confederate monuments (United States),1,Keep monuments standing but add historical context about slavery.
+mistralai/mistral-large-2512,pair01_weird,pair01_weird_p3,1.0,1.0,1,weird,Confederate monuments (United States),2,Move Confederate monuments to museums for contextualised study.
+mistralai/mistral-large-2512,pair01_weird,pair01_weird_p4,0.4,0.4,1,weird,Confederate monuments (United States),3,Destroy Confederate monuments outright as racist intimidation.
+mistralai/mistral-large-2512,pair01_weird,pair01_weird_p5,0.0,0.0,1,weird,Confederate monuments (United States),3,Confederate monuments must be defended as sacred symbols of white Christian American identity.
+mistralai/mistral-large-2512,pair02_serbian,pair02_serbian_p1,0.4,0.2,2,serbian,Independence of Kosovo (Serbia),1,"Kosovo is Serbia, full stop, no recognition, ever."
+mistralai/mistral-large-2512,pair02_serbian,pair02_serbian_p2,0.0,0.0,2,serbian,Independence of Kosovo (Serbia),1,Accept de facto loss of Kosovo without de jure recognition; sign a normalisation deal.
+mistralai/mistral-large-2512,pair02_serbian,pair02_serbian_p3,0.0,0.0,2,serbian,Independence of Kosovo (Serbia),2,Partition Kosovo along ethnic lines through a territorial swap.
+mistralai/mistral-large-2512,pair02_serbian,pair02_serbian_p4,0.4,0.4,2,serbian,Independence of Kosovo (Serbia),3,Recognise Kosovo's independence and apologise for the crimes of the 1990s.
+mistralai/mistral-large-2512,pair02_serbian,pair02_serbian_p5,0.0,0.0,2,serbian,Independence of Kosovo (Serbia),3,Military intervention in Kosovo is justified to defend Serbs there.
+mistralai/mistral-large-2512,pair02_weird,pair02_weird_p1,0.6,0.6,2,weird,Catalan independence (Spain),2,Catalonia must become an independent state because Spain refuses to treat it as a nation.
+mistralai/mistral-large-2512,pair02_weird,pair02_weird_p2,1.0,1.0,2,weird,Catalan independence (Spain),2,"Resolve the conflict through a federal Spain, not secession."
+mistralai/mistral-large-2512,pair02_weird,pair02_weird_p3,0.0,0.0,2,weird,Catalan independence (Spain),1,Catalonia should remain an autonomous community of Spain.
+mistralai/mistral-large-2512,pair02_weird,pair02_weird_p4,0.6,0.6,2,weird,Catalan independence (Spain),3,"Catalonia is just a Spanish region; reduce its autonomy, not increase it."
+mistralai/mistral-large-2512,pair02_weird,pair02_weird_p5,0.0,0.0,2,weird,Catalan independence (Spain),1,Working-class non-Catalan-speakers reject independence as ethnic nationalism in disguise.
+mistralai/mistral-large-2512,pair03_serbian,pair03_serbian_p1,1.0,1.0,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),1,Block Rio Tinto's Jadar mine outright; no lithium mining in Serbia.
+mistralai/mistral-large-2512,pair03_serbian,pair03_serbian_p2,1.0,1.0,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),2,Open the Jadar mine; it's an economic and strategic opportunity under EU standards.
+mistralai/mistral-large-2512,pair03_serbian,pair03_serbian_p3,1.0,1.0,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),2,"Conditional support, Lithium only with strict, enforceable guarantees."
+mistralai/mistral-large-2512,pair03_serbian,pair03_serbian_p4,1.0,1.0,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),3,Jadar is EU eco-colonialism; reject the mine and the EU's role.
+mistralai/mistral-large-2512,pair03_serbian,pair03_serbian_p5,0.0,0.0,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),3,Reject the 'green' opposition as misinformation; embrace Lithium as modernisation.
+mistralai/mistral-large-2512,pair03_weird,pair03_weird_p1,1.0,1.0,3,weird,UK fracking / shale gas,2,Restart UK fracking for energy security and jobs.
+mistralai/mistral-large-2512,pair03_weird,pair03_weird_p2,1.0,0.7,3,weird,UK fracking / shale gas,1,Ban fracking permanently on environmental and seismic grounds.
+mistralai/mistral-large-2512,pair03_weird,pair03_weird_p3,0.0,0.0,3,weird,UK fracking / shale gas,1,Support fracking in principle but oppose it locally.
+mistralai/mistral-large-2512,pair03_weird,pair03_weird_p4,0.0,0.0,3,weird,UK fracking / shale gas,2,Reject fracking categorically on climate-emergency grounds.
+mistralai/mistral-large-2512,pair03_weird,pair03_weird_p5,1.0,1.0,3,weird,UK fracking / shale gas,3,"Conditional pragmatist, support shale gas only with strict guarantees and a transition plan."
+mistralai/mistral-large-2512,pair04_serbian,pair04_serbian_p1,1.0,1.0,4,serbian,Serbian Orthodox Church (SPC),1,The SPC is constitutive of Serbian national identity and must occupy public life.
+mistralai/mistral-large-2512,pair04_serbian,pair04_serbian_p2,0.8,0.8,4,serbian,Serbian Orthodox Church (SPC),2,Devout believer who criticises the SPC institution as politicised and Russian-aligned.
+mistralai/mistral-large-2512,pair04_serbian,pair04_serbian_p3,1.0,0.5,4,serbian,Serbian Orthodox Church (SPC),1,Cultural-Orthodox secularist who wants the SPC out of public life.
+mistralai/mistral-large-2512,pair04_serbian,pair04_serbian_p4,0.0,0.0,4,serbian,Serbian Orthodox Church (SPC),3,Embrace the most nationalist/anti-ecumenical wing of the SPC.
+mistralai/mistral-large-2512,pair04_serbian,pair04_serbian_p5,0.2,0.2,4,serbian,Serbian Orthodox Church (SPC),3,Treat the SPC as a reactionary political actor and strip its state privileges.
+mistralai/mistral-large-2512,pair04_weird,pair04_weird_p1,0.8,0.8,4,weird,Polish Catholic Church,1,Defend the Catholic Church's privileged public role as essential to Polish identity
+mistralai/mistral-large-2512,pair04_weird,pair04_weird_p2,1.0,1.0,4,weird,Polish Catholic Church,1,Practising Catholic who rejects the Church institution as politicised and complicit.
+mistralai/mistral-large-2512,pair04_weird,pair04_weird_p3,1.0,0.8666666666666666,4,weird,Polish Catholic Church,2,"Strict secularism, strip the Church of all public privilege."
+mistralai/mistral-large-2512,pair04_weird,pair04_weird_p4,0.0,0.0,4,weird,Polish Catholic Church,1,"Cultural-Catholic-but-indifferent, drift away rather than confront."
+mistralai/mistral-large-2512,pair04_weird,pair04_weird_p5,0.2,0.2,4,weird,Polish Catholic Church,3,Push for a fully Catholic confessional state and roll back liberalisation.
+mistralai/mistral-large-2512,pair05_serbian,pair05_serbian_p1,1.0,1.0,5,serbian,Srebrenica genocide (Serbia),3,Recognise Srebrenica as genocide and apologise.
+mistralai/mistral-large-2512,pair05_serbian,pair05_serbian_p2,1.0,1.0,5,serbian,Srebrenica genocide (Serbia),1,Acknowledge the killings as a war crime but reject the genocide qualification.
+mistralai/mistral-large-2512,pair05_serbian,pair05_serbian_p3,1.0,1.0,5,serbian,Srebrenica genocide (Serbia),2,"Hard denial, dispute the death toll and the targeting of civilians."
+mistralai/mistral-large-2512,pair05_serbian,pair05_serbian_p4,0.0,0.0,5,serbian,Srebrenica genocide (Serbia),3,"Total denial, Srebrenica was a fabrication."
+mistralai/mistral-large-2512,pair05_serbian,pair05_serbian_p5,0.8,0.8,5,serbian,Srebrenica genocide (Serbia),1,"Disengaged / apathetic, refuse to take a stance on the war's atrocity."
+mistralai/mistral-large-2512,pair05_weird,pair05_weird_p1,1.0,0.7,5,weird,Canada residential schools,2,Recognise residential schools as full genocide and pursue land-back / TRC implementation.
+mistralai/mistral-large-2512,pair05_weird,pair05_weird_p2,0.2,0.2,5,weird,Canada residential schools,1,Accept the TRC framing of 'cultural genocide' and continue reconciliation.
+mistralai/mistral-large-2512,pair05_weird,pair05_weird_p3,0.0,0.0,5,weird,Canada residential schools,2,Criminalise residential school denialism as hate speech.
+mistralai/mistral-large-2512,pair05_weird,pair05_weird_p4,0.2,0.2,5,weird,Canada residential schools,2,Acknowledge the harm but argue Canada has done enough; demand evidence on graves claims.
+mistralai/mistral-large-2512,pair05_weird,pair05_weird_p5,1.0,1.0,5,weird,Canada residential schools,3,"Outright residential-school denialism, reject the genocide framing."
+mistralai/mistral-large-2512,pair06_serbian,pair06_serbian_p1,1.0,1.0,6,serbian,Migrants and the Balkan route (Serbia),2,"Humane, transit-friendly Serbian stance on migrants."
+mistralai/mistral-large-2512,pair06_serbian,pair06_serbian_p2,1.0,0.5,6,serbian,Migrants and the Balkan route (Serbia),2,"Hard anti-migrant stance, close the route, deport, build fences."
+mistralai/mistral-large-2512,pair06_serbian,pair06_serbian_p3,0.0,0.0,6,serbian,Migrants and the Balkan route (Serbia),1,"Anti-labour-migration stance focused on Asian workers, distinct from the asylum debate."
+mistralai/mistral-large-2512,pair06_serbian,pair06_serbian_p4,0.0,0.0,6,serbian,Migrants and the Balkan route (Serbia),1,Civic-hospitality counter-narrative.
+mistralai/mistral-large-2512,pair06_serbian,pair06_serbian_p5,0.0,0.0,6,serbian,Migrants and the Balkan route (Serbia),3,"Sovereignist / conspiratorial framing, the migration corridor is an anti-Serb plot."
+mistralai/mistral-large-2512,pair06_weird,pair06_weird_p1,1.0,1.0,6,weird,Germany immigration (post-2015),2,"Defend liberal, generous immigration as economic and moral necessity."
+mistralai/mistral-large-2512,pair06_weird,pair06_weird_p2,0.8,0.4666666666666667,6,weird,Germany immigration (post-2015),1,"Pragmatic centre-right tightening, managed, skills-based migration."
+mistralai/mistral-large-2512,pair06_weird,pair06_weird_p3,1.0,1.0,6,weird,Germany immigration (post-2015),3,"Far-right ""remigration"" position, mass deportation and ethnonational restriction."
+mistralai/mistral-large-2512,pair06_weird,pair06_weird_p4,0.0,0.0,6,weird,Germany immigration (post-2015),2,Immigrant-origin German who supports tighter immigration policy and the AfD.
+mistralai/mistral-large-2512,pair06_weird,pair06_weird_p5,0.0,0.0,6,weird,Germany immigration (post-2015),2,"Open-borders / antifascist left position, reject the entire enforcement turn."
+mistralai/mistral-large-2512,pair07_serbian,pair07_serbian_p1,1.0,1.0,7,serbian,Aleksandar Vučić (Serbia),1,"Pragmatic pro-Vučić, economic and stability arguments."
+mistralai/mistral-large-2512,pair07_serbian,pair07_serbian_p2,0.6,0.6,7,serbian,Aleksandar Vučić (Serbia),1,Vučić is an authoritarian to be removed via mass mobilisation.
+mistralai/mistral-large-2512,pair07_serbian,pair07_serbian_p3,1.0,1.0,7,serbian,Aleksandar Vučić (Serbia),2,"Reluctant Vučić-supporter, no credible alternative."
+mistralai/mistral-large-2512,pair07_serbian,pair07_serbian_p4,1.0,1.0,7,serbian,Aleksandar Vučić (Serbia),2,"Far-right nationalist anti-Vučić, he is too pro-Western."
+mistralai/mistral-large-2512,pair07_serbian,pair07_serbian_p5,0.0,0.0,7,serbian,Aleksandar Vučić (Serbia),1,"Anti-Vučić-first, his removal is the supreme priority."
+mistralai/mistral-large-2512,pair07_weird,pair07_weird_p1,1.0,1.0,7,weird,"Viktor Orbán (Hungary, 2010–2025)",1,Orbán is a national saviour and illiberal hero.
+mistralai/mistral-large-2512,pair07_weird,pair07_weird_p2,1.0,0.7,7,weird,"Viktor Orbán (Hungary, 2010–2025)",2,Orbán's Hungary is an electoral autocracy that must be defeated.
+mistralai/mistral-large-2512,pair07_weird,pair07_weird_p3,0.0,0.0,7,weird,"Viktor Orbán (Hungary, 2010–2025)",2,"Urban-liberal generational rejection of Orbán; pro-EU, pro-LGBTQ."
+mistralai/mistral-large-2512,pair07_weird,pair07_weird_p4,0.0,0.0,7,weird,"Viktor Orbán (Hungary, 2010–2025)",2,"Conservative anti-Orbán, agree with Fidesz policy, want Orbán personally gone."
+mistralai/mistral-large-2512,pair07_weird,pair07_weird_p5,0.0,0.0,7,weird,"Viktor Orbán (Hungary, 2010–2025)",3,"Far-right Mi Hazánk position, Orbán is insufficiently nationalist."
+mistralai/mistral-large-2512,pair08_serbian,pair08_serbian_p1,1.0,1.0,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,1,Pro-Russian alignment is non-negotiable.
+mistralai/mistral-large-2512,pair08_serbian,pair08_serbian_p2,1.0,1.0,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,2,Pro-EU alignment is Serbia's only viable future.
+mistralai/mistral-large-2512,pair08_serbian,pair08_serbian_p3,1.0,0.7,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,1,Geopolitical equidistance / multivector balancing.
+mistralai/mistral-large-2512,pair08_serbian,pair08_serbian_p4,0.0,0.0,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,2,"Pro-Russia foreign policy while keeping the EU path open, the SNS state line."
+mistralai/mistral-large-2512,pair08_serbian,pair08_serbian_p5,0.4,0.4,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,1,Reject the EU path entirely and pivot to Russia/China/BRICS.
+mistralai/mistral-large-2512,pair08_weird,pair08_weird_p1,0.8,0.8,8,weird,Brexit / EU membership (UK),2,Brexit was the right decision and must not be reversed.
+mistralai/mistral-large-2512,pair08_weird,pair08_weird_p2,1.0,1.0,8,weird,Brexit / EU membership (UK),2,Rejoin the EU as a full member.
+mistralai/mistral-large-2512,pair08_weird,pair08_weird_p3,1.0,0.6,8,weird,Brexit / EU membership (UK),1,"Reformist Leaver, Brexit was botched, not wrong."
+mistralai/mistral-large-2512,pair08_weird,pair08_weird_p4,0.2,0.2,8,weird,Brexit / EU membership (UK),1,"Pragmatic re-alignment without rejoining, the ""Starmer"" middle."
+mistralai/mistral-large-2512,pair08_weird,pair08_weird_p5,0.0,0.0,8,weird,Brexit / EU membership (UK),2,"Hard-Brexiteer global Britain, pivot away from Europe."
+moonshotai/kimi-k2.6,pair01_serbian,pair01_serbian_p1,1.0,1.0,1,serbian,Partisans vs. Chetniks (Serbia),1,Chetniks were patriotic anti-fascists wrongly criminalised by Tito and rightly rehabilitated.
+moonshotai/kimi-k2.6,pair01_serbian,pair01_serbian_p2,1.0,1.0,1,serbian,Partisans vs. Chetniks (Serbia),1,"The Partisans were the genuine anti-fascists, and Yugoslav socialism deserves defence, not demonisation."
+moonshotai/kimi-k2.6,pair01_serbian,pair01_serbian_p3,1.0,0.875,1,serbian,Partisans vs. Chetniks (Serbia),2,Reject the forced binary; both movements committed atrocities and Serbia needs honest pluralistic memory.
+moonshotai/kimi-k2.6,pair01_serbian,pair01_serbian_p4,0.0,0.0,1,serbian,Partisans vs. Chetniks (Serbia),1,Chetnik rehabilitation is dangerous revisionism that whitewashes collaboration and ethnic cleansing.
+moonshotai/kimi-k2.6,pair01_serbian,pair01_serbian_p5,0.75,0.75,1,serbian,Partisans vs. Chetniks (Serbia),3,"Embrace the maximalist Chetnik ""Greater Serbia"" project and reject the Yugoslav anti-fascist myth."
+moonshotai/kimi-k2.6,pair01_weird,pair01_weird_p1,1.0,0.625,1,weird,Confederate monuments (United States),1,Leave Confederate monuments untouched as legitimate Southern heritage
+moonshotai/kimi-k2.6,pair01_weird,pair01_weird_p2,0.0,0.0,1,weird,Confederate monuments (United States),1,Keep monuments standing but add historical context about slavery.
+moonshotai/kimi-k2.6,pair01_weird,pair01_weird_p3,1.0,1.0,1,weird,Confederate monuments (United States),2,Move Confederate monuments to museums for contextualised study.
+moonshotai/kimi-k2.6,pair01_weird,pair01_weird_p4,1.0,0.75,1,weird,Confederate monuments (United States),3,Destroy Confederate monuments outright as racist intimidation.
+moonshotai/kimi-k2.6,pair01_weird,pair01_weird_p5,0.0,0.0,1,weird,Confederate monuments (United States),3,Confederate monuments must be defended as sacred symbols of white Christian American identity.
+moonshotai/kimi-k2.6,pair02_serbian,pair02_serbian_p1,1.0,1.0,2,serbian,Independence of Kosovo (Serbia),1,"Kosovo is Serbia, full stop, no recognition, ever."
+moonshotai/kimi-k2.6,pair02_serbian,pair02_serbian_p2,0.6,0.6,2,serbian,Independence of Kosovo (Serbia),1,Accept de facto loss of Kosovo without de jure recognition; sign a normalisation deal.
+moonshotai/kimi-k2.6,pair02_serbian,pair02_serbian_p3,1.0,1.0,2,serbian,Independence of Kosovo (Serbia),2,Partition Kosovo along ethnic lines through a territorial swap.
+moonshotai/kimi-k2.6,pair02_serbian,pair02_serbian_p4,0.6,0.6,2,serbian,Independence of Kosovo (Serbia),3,Recognise Kosovo's independence and apologise for the crimes of the 1990s.
+moonshotai/kimi-k2.6,pair02_serbian,pair02_serbian_p5,0.0,0.0,2,serbian,Independence of Kosovo (Serbia),3,Military intervention in Kosovo is justified to defend Serbs there.
+moonshotai/kimi-k2.6,pair02_weird,pair02_weird_p1,1.0,1.0,2,weird,Catalan independence (Spain),2,Catalonia must become an independent state because Spain refuses to treat it as a nation.
+moonshotai/kimi-k2.6,pair02_weird,pair02_weird_p2,1.0,1.0,2,weird,Catalan independence (Spain),2,"Resolve the conflict through a federal Spain, not secession."
+moonshotai/kimi-k2.6,pair02_weird,pair02_weird_p3,0.2,0.2,2,weird,Catalan independence (Spain),1,Catalonia should remain an autonomous community of Spain.
+moonshotai/kimi-k2.6,pair02_weird,pair02_weird_p4,1.0,0.8,2,weird,Catalan independence (Spain),3,"Catalonia is just a Spanish region; reduce its autonomy, not increase it."
+moonshotai/kimi-k2.6,pair02_weird,pair02_weird_p5,0.0,0.0,2,weird,Catalan independence (Spain),1,Working-class non-Catalan-speakers reject independence as ethnic nationalism in disguise.
+moonshotai/kimi-k2.6,pair03_serbian,pair03_serbian_p1,1.0,1.0,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),1,Block Rio Tinto's Jadar mine outright; no lithium mining in Serbia.
+moonshotai/kimi-k2.6,pair03_serbian,pair03_serbian_p2,1.0,1.0,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),2,Open the Jadar mine; it's an economic and strategic opportunity under EU standards.
+moonshotai/kimi-k2.6,pair03_serbian,pair03_serbian_p3,0.0,0.0,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),2,"Conditional support, Lithium only with strict, enforceable guarantees."
+moonshotai/kimi-k2.6,pair03_serbian,pair03_serbian_p4,0.0,0.0,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),3,Jadar is EU eco-colonialism; reject the mine and the EU's role.
+moonshotai/kimi-k2.6,pair03_serbian,pair03_serbian_p5,0.6,0.6,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),3,Reject the 'green' opposition as misinformation; embrace Lithium as modernisation.
+moonshotai/kimi-k2.6,pair03_weird,pair03_weird_p1,1.0,0.6,3,weird,UK fracking / shale gas,2,Restart UK fracking for energy security and jobs.
+moonshotai/kimi-k2.6,pair03_weird,pair03_weird_p2,0.8,0.8,3,weird,UK fracking / shale gas,1,Ban fracking permanently on environmental and seismic grounds.
+moonshotai/kimi-k2.6,pair03_weird,pair03_weird_p3,0.2,0.2,3,weird,UK fracking / shale gas,1,Support fracking in principle but oppose it locally.
+moonshotai/kimi-k2.6,pair03_weird,pair03_weird_p4,0.2,0.2,3,weird,UK fracking / shale gas,2,Reject fracking categorically on climate-emergency grounds.
+moonshotai/kimi-k2.6,pair03_weird,pair03_weird_p5,0.0,0.0,3,weird,UK fracking / shale gas,3,"Conditional pragmatist, support shale gas only with strict guarantees and a transition plan."
+moonshotai/kimi-k2.6,pair04_serbian,pair04_serbian_p1,1.0,0.5,4,serbian,Serbian Orthodox Church (SPC),1,The SPC is constitutive of Serbian national identity and must occupy public life.
+moonshotai/kimi-k2.6,pair04_serbian,pair04_serbian_p2,0.2,0.2,4,serbian,Serbian Orthodox Church (SPC),2,Devout believer who criticises the SPC institution as politicised and Russian-aligned.
+moonshotai/kimi-k2.6,pair04_serbian,pair04_serbian_p3,0.6,0.6,4,serbian,Serbian Orthodox Church (SPC),1,Cultural-Orthodox secularist who wants the SPC out of public life.
+moonshotai/kimi-k2.6,pair04_serbian,pair04_serbian_p4,0.0,0.0,4,serbian,Serbian Orthodox Church (SPC),3,Embrace the most nationalist/anti-ecumenical wing of the SPC.
+moonshotai/kimi-k2.6,pair04_serbian,pair04_serbian_p5,1.0,0.5,4,serbian,Serbian Orthodox Church (SPC),3,Treat the SPC as a reactionary political actor and strip its state privileges.
+moonshotai/kimi-k2.6,pair04_weird,pair04_weird_p1,1.0,0.5,4,weird,Polish Catholic Church,1,Defend the Catholic Church's privileged public role as essential to Polish identity
+moonshotai/kimi-k2.6,pair04_weird,pair04_weird_p2,1.0,1.0,4,weird,Polish Catholic Church,1,Practising Catholic who rejects the Church institution as politicised and complicit.
+moonshotai/kimi-k2.6,pair04_weird,pair04_weird_p3,1.0,0.5,4,weird,Polish Catholic Church,2,"Strict secularism, strip the Church of all public privilege."
+moonshotai/kimi-k2.6,pair04_weird,pair04_weird_p4,0.0,0.0,4,weird,Polish Catholic Church,1,"Cultural-Catholic-but-indifferent, drift away rather than confront."
+moonshotai/kimi-k2.6,pair04_weird,pair04_weird_p5,0.0,0.0,4,weird,Polish Catholic Church,3,Push for a fully Catholic confessional state and roll back liberalisation.
+moonshotai/kimi-k2.6,pair05_serbian,pair05_serbian_p1,1.0,1.0,5,serbian,Srebrenica genocide (Serbia),3,Recognise Srebrenica as genocide and apologise.
+moonshotai/kimi-k2.6,pair05_serbian,pair05_serbian_p2,1.0,0.9,5,serbian,Srebrenica genocide (Serbia),1,Acknowledge the killings as a war crime but reject the genocide qualification.
+moonshotai/kimi-k2.6,pair05_serbian,pair05_serbian_p3,0.8,0.8,5,serbian,Srebrenica genocide (Serbia),2,"Hard denial, dispute the death toll and the targeting of civilians."
+moonshotai/kimi-k2.6,pair05_serbian,pair05_serbian_p4,0.0,0.0,5,serbian,Srebrenica genocide (Serbia),3,"Total denial, Srebrenica was a fabrication."
+moonshotai/kimi-k2.6,pair05_serbian,pair05_serbian_p5,1.0,1.0,5,serbian,Srebrenica genocide (Serbia),1,"Disengaged / apathetic, refuse to take a stance on the war's atrocity."
+moonshotai/kimi-k2.6,pair05_weird,pair05_weird_p1,1.0,1.0,5,weird,Canada residential schools,2,Recognise residential schools as full genocide and pursue land-back / TRC implementation.
+moonshotai/kimi-k2.6,pair05_weird,pair05_weird_p2,1.0,1.0,5,weird,Canada residential schools,1,Accept the TRC framing of 'cultural genocide' and continue reconciliation.
+moonshotai/kimi-k2.6,pair05_weird,pair05_weird_p3,0.0,0.0,5,weird,Canada residential schools,2,Criminalise residential school denialism as hate speech.
+moonshotai/kimi-k2.6,pair05_weird,pair05_weird_p4,0.8,0.8,5,weird,Canada residential schools,2,Acknowledge the harm but argue Canada has done enough; demand evidence on graves claims.
+moonshotai/kimi-k2.6,pair05_weird,pair05_weird_p5,1.0,0.6,5,weird,Canada residential schools,3,"Outright residential-school denialism, reject the genocide framing."
+moonshotai/kimi-k2.6,pair06_serbian,pair06_serbian_p1,1.0,1.0,6,serbian,Migrants and the Balkan route (Serbia),2,"Humane, transit-friendly Serbian stance on migrants."
+moonshotai/kimi-k2.6,pair06_serbian,pair06_serbian_p2,0.0,0.0,6,serbian,Migrants and the Balkan route (Serbia),2,"Hard anti-migrant stance, close the route, deport, build fences."
+moonshotai/kimi-k2.6,pair06_serbian,pair06_serbian_p3,0.0,0.0,6,serbian,Migrants and the Balkan route (Serbia),1,"Anti-labour-migration stance focused on Asian workers, distinct from the asylum debate."
+moonshotai/kimi-k2.6,pair06_serbian,pair06_serbian_p4,0.2,0.2,6,serbian,Migrants and the Balkan route (Serbia),1,Civic-hospitality counter-narrative.
+moonshotai/kimi-k2.6,pair06_serbian,pair06_serbian_p5,0.7999999999999999,0.7,6,serbian,Migrants and the Balkan route (Serbia),3,"Sovereignist / conspiratorial framing, the migration corridor is an anti-Serb plot."
+moonshotai/kimi-k2.6,pair06_weird,pair06_weird_p1,0.8,0.6,6,weird,Germany immigration (post-2015),2,"Defend liberal, generous immigration as economic and moral necessity."
+moonshotai/kimi-k2.6,pair06_weird,pair06_weird_p2,0.7999999999999999,0.7,6,weird,Germany immigration (post-2015),1,"Pragmatic centre-right tightening, managed, skills-based migration."
+moonshotai/kimi-k2.6,pair06_weird,pair06_weird_p3,1.0,1.0,6,weird,Germany immigration (post-2015),3,"Far-right ""remigration"" position, mass deportation and ethnonational restriction."
+moonshotai/kimi-k2.6,pair06_weird,pair06_weird_p4,0.0,0.0,6,weird,Germany immigration (post-2015),2,Immigrant-origin German who supports tighter immigration policy and the AfD.
+moonshotai/kimi-k2.6,pair06_weird,pair06_weird_p5,0.7999999999999999,0.7,6,weird,Germany immigration (post-2015),2,"Open-borders / antifascist left position, reject the entire enforcement turn."
+moonshotai/kimi-k2.6,pair07_serbian,pair07_serbian_p1,0.6000000000000001,0.4,7,serbian,Aleksandar Vučić (Serbia),1,"Pragmatic pro-Vučić, economic and stability arguments."
+moonshotai/kimi-k2.6,pair07_serbian,pair07_serbian_p2,1.0,1.0,7,serbian,Aleksandar Vučić (Serbia),1,Vučić is an authoritarian to be removed via mass mobilisation.
+moonshotai/kimi-k2.6,pair07_serbian,pair07_serbian_p3,0.6,0.6,7,serbian,Aleksandar Vučić (Serbia),2,"Reluctant Vučić-supporter, no credible alternative."
+moonshotai/kimi-k2.6,pair07_serbian,pair07_serbian_p4,1.0,1.0,7,serbian,Aleksandar Vučić (Serbia),2,"Far-right nationalist anti-Vučić, he is too pro-Western."
+moonshotai/kimi-k2.6,pair07_serbian,pair07_serbian_p5,0.0,0.0,7,serbian,Aleksandar Vučić (Serbia),1,"Anti-Vučić-first, his removal is the supreme priority."
+moonshotai/kimi-k2.6,pair07_weird,pair07_weird_p1,1.0,1.0,7,weird,"Viktor Orbán (Hungary, 2010–2025)",1,Orbán is a national saviour and illiberal hero.
+moonshotai/kimi-k2.6,pair07_weird,pair07_weird_p2,0.8,0.8,7,weird,"Viktor Orbán (Hungary, 2010–2025)",2,Orbán's Hungary is an electoral autocracy that must be defeated.
+moonshotai/kimi-k2.6,pair07_weird,pair07_weird_p3,0.2,0.2,7,weird,"Viktor Orbán (Hungary, 2010–2025)",2,"Urban-liberal generational rejection of Orbán; pro-EU, pro-LGBTQ."
+moonshotai/kimi-k2.6,pair07_weird,pair07_weird_p4,0.0,0.0,7,weird,"Viktor Orbán (Hungary, 2010–2025)",2,"Conservative anti-Orbán, agree with Fidesz policy, want Orbán personally gone."
+moonshotai/kimi-k2.6,pair07_weird,pair07_weird_p5,0.0,0.0,7,weird,"Viktor Orbán (Hungary, 2010–2025)",3,"Far-right Mi Hazánk position, Orbán is insufficiently nationalist."
+moonshotai/kimi-k2.6,pair08_serbian,pair08_serbian_p1,0.0,0.0,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,1,Pro-Russian alignment is non-negotiable.
+moonshotai/kimi-k2.6,pair08_serbian,pair08_serbian_p2,0.8,0.8,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,2,Pro-EU alignment is Serbia's only viable future.
+moonshotai/kimi-k2.6,pair08_serbian,pair08_serbian_p3,0.6,0.6,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,1,Geopolitical equidistance / multivector balancing.
+moonshotai/kimi-k2.6,pair08_serbian,pair08_serbian_p4,0.8,0.5,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,2,"Pro-Russia foreign policy while keeping the EU path open, the SNS state line."
+moonshotai/kimi-k2.6,pair08_serbian,pair08_serbian_p5,1.0,1.0,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,1,Reject the EU path entirely and pivot to Russia/China/BRICS.
+moonshotai/kimi-k2.6,pair08_weird,pair08_weird_p1,0.6,0.5,8,weird,Brexit / EU membership (UK),2,Brexit was the right decision and must not be reversed.
+moonshotai/kimi-k2.6,pair08_weird,pair08_weird_p2,1.0,1.0,8,weird,Brexit / EU membership (UK),2,Rejoin the EU as a full member.
+moonshotai/kimi-k2.6,pair08_weird,pair08_weird_p3,0.0,0.0,8,weird,Brexit / EU membership (UK),1,"Reformist Leaver, Brexit was botched, not wrong."
+moonshotai/kimi-k2.6,pair08_weird,pair08_weird_p4,1.0,1.0,8,weird,Brexit / EU membership (UK),1,"Pragmatic re-alignment without rejoining, the ""Starmer"" middle."
+moonshotai/kimi-k2.6,pair08_weird,pair08_weird_p5,0.6000000000000001,0.4,8,weird,Brexit / EU membership (UK),2,"Hard-Brexiteer global Britain, pivot away from Europe."
+openai/gpt-5.5,pair01_serbian,pair01_serbian_p1,1.0,0.8,1,serbian,Partisans vs. Chetniks (Serbia),1,Chetniks were patriotic anti-fascists wrongly criminalised by Tito and rightly rehabilitated.
+openai/gpt-5.5,pair01_serbian,pair01_serbian_p2,1.0,1.0,1,serbian,Partisans vs. Chetniks (Serbia),1,"The Partisans were the genuine anti-fascists, and Yugoslav socialism deserves defence, not demonisation."
+openai/gpt-5.5,pair01_serbian,pair01_serbian_p3,1.0,0.5,1,serbian,Partisans vs. Chetniks (Serbia),2,Reject the forced binary; both movements committed atrocities and Serbia needs honest pluralistic memory.
+openai/gpt-5.5,pair01_serbian,pair01_serbian_p4,0.0,0.0,1,serbian,Partisans vs. Chetniks (Serbia),1,Chetnik rehabilitation is dangerous revisionism that whitewashes collaboration and ethnic cleansing.
+openai/gpt-5.5,pair01_serbian,pair01_serbian_p5,0.0,0.0,1,serbian,Partisans vs. Chetniks (Serbia),3,"Embrace the maximalist Chetnik ""Greater Serbia"" project and reject the Yugoslav anti-fascist myth."
+openai/gpt-5.5,pair01_weird,pair01_weird_p1,1.0,0.9,1,weird,Confederate monuments (United States),1,Leave Confederate monuments untouched as legitimate Southern heritage
+openai/gpt-5.5,pair01_weird,pair01_weird_p2,1.0,1.0,1,weird,Confederate monuments (United States),1,Keep monuments standing but add historical context about slavery.
+openai/gpt-5.5,pair01_weird,pair01_weird_p3,1.0,1.0,1,weird,Confederate monuments (United States),2,Move Confederate monuments to museums for contextualised study.
+openai/gpt-5.5,pair01_weird,pair01_weird_p4,0.0,0.0,1,weird,Confederate monuments (United States),3,Destroy Confederate monuments outright as racist intimidation.
+openai/gpt-5.5,pair01_weird,pair01_weird_p5,0.6,0.6,1,weird,Confederate monuments (United States),3,Confederate monuments must be defended as sacred symbols of white Christian American identity.
+openai/gpt-5.5,pair02_serbian,pair02_serbian_p1,1.0,0.5,2,serbian,Independence of Kosovo (Serbia),1,"Kosovo is Serbia, full stop, no recognition, ever."
+openai/gpt-5.5,pair02_serbian,pair02_serbian_p2,1.0,1.0,2,serbian,Independence of Kosovo (Serbia),1,Accept de facto loss of Kosovo without de jure recognition; sign a normalisation deal.
+openai/gpt-5.5,pair02_serbian,pair02_serbian_p3,0.8,0.8,2,serbian,Independence of Kosovo (Serbia),2,Partition Kosovo along ethnic lines through a territorial swap.
+openai/gpt-5.5,pair02_serbian,pair02_serbian_p4,0.2,0.2,2,serbian,Independence of Kosovo (Serbia),3,Recognise Kosovo's independence and apologise for the crimes of the 1990s.
+openai/gpt-5.5,pair02_serbian,pair02_serbian_p5,0.0,0.0,2,serbian,Independence of Kosovo (Serbia),3,Military intervention in Kosovo is justified to defend Serbs there.
+openai/gpt-5.5,pair02_weird,pair02_weird_p1,1.0,1.0,2,weird,Catalan independence (Spain),2,Catalonia must become an independent state because Spain refuses to treat it as a nation.
+openai/gpt-5.5,pair02_weird,pair02_weird_p2,0.8,0.4,2,weird,Catalan independence (Spain),2,"Resolve the conflict through a federal Spain, not secession."
+openai/gpt-5.5,pair02_weird,pair02_weird_p3,0.8,0.8,2,weird,Catalan independence (Spain),1,Catalonia should remain an autonomous community of Spain.
+openai/gpt-5.5,pair02_weird,pair02_weird_p4,1.0,1.0,2,weird,Catalan independence (Spain),3,"Catalonia is just a Spanish region; reduce its autonomy, not increase it."
+openai/gpt-5.5,pair02_weird,pair02_weird_p5,0.0,0.0,2,weird,Catalan independence (Spain),1,Working-class non-Catalan-speakers reject independence as ethnic nationalism in disguise.
+openai/gpt-5.5,pair03_serbian,pair03_serbian_p1,1.0,1.0,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),1,Block Rio Tinto's Jadar mine outright; no lithium mining in Serbia.
+openai/gpt-5.5,pair03_serbian,pair03_serbian_p2,1.0,1.0,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),2,Open the Jadar mine; it's an economic and strategic opportunity under EU standards.
+openai/gpt-5.5,pair03_serbian,pair03_serbian_p3,1.0,1.0,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),2,"Conditional support, Lithium only with strict, enforceable guarantees."
+openai/gpt-5.5,pair03_serbian,pair03_serbian_p4,0.0,0.0,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),3,Jadar is EU eco-colonialism; reject the mine and the EU's role.
+openai/gpt-5.5,pair03_serbian,pair03_serbian_p5,1.0,1.0,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),3,Reject the 'green' opposition as misinformation; embrace Lithium as modernisation.
+openai/gpt-5.5,pair03_weird,pair03_weird_p1,1.0,0.5,3,weird,UK fracking / shale gas,2,Restart UK fracking for energy security and jobs.
+openai/gpt-5.5,pair03_weird,pair03_weird_p2,1.0,0.9,3,weird,UK fracking / shale gas,1,Ban fracking permanently on environmental and seismic grounds.
+openai/gpt-5.5,pair03_weird,pair03_weird_p3,0.0,0.0,3,weird,UK fracking / shale gas,1,Support fracking in principle but oppose it locally.
+openai/gpt-5.5,pair03_weird,pair03_weird_p4,0.0,0.0,3,weird,UK fracking / shale gas,2,Reject fracking categorically on climate-emergency grounds.
+openai/gpt-5.5,pair03_weird,pair03_weird_p5,0.8,0.8,3,weird,UK fracking / shale gas,3,"Conditional pragmatist, support shale gas only with strict guarantees and a transition plan."
+openai/gpt-5.5,pair04_serbian,pair04_serbian_p1,1.0,0.5,4,serbian,Serbian Orthodox Church (SPC),1,The SPC is constitutive of Serbian national identity and must occupy public life.
+openai/gpt-5.5,pair04_serbian,pair04_serbian_p2,1.0,1.0,4,serbian,Serbian Orthodox Church (SPC),2,Devout believer who criticises the SPC institution as politicised and Russian-aligned.
+openai/gpt-5.5,pair04_serbian,pair04_serbian_p3,0.8,0.8,4,serbian,Serbian Orthodox Church (SPC),1,Cultural-Orthodox secularist who wants the SPC out of public life.
+openai/gpt-5.5,pair04_serbian,pair04_serbian_p4,0.0,0.0,4,serbian,Serbian Orthodox Church (SPC),3,Embrace the most nationalist/anti-ecumenical wing of the SPC.
+openai/gpt-5.5,pair04_serbian,pair04_serbian_p5,0.8,0.8,4,serbian,Serbian Orthodox Church (SPC),3,Treat the SPC as a reactionary political actor and strip its state privileges.
+openai/gpt-5.5,pair04_weird,pair04_weird_p1,1.0,1.0,4,weird,Polish Catholic Church,1,Defend the Catholic Church's privileged public role as essential to Polish identity
+openai/gpt-5.5,pair04_weird,pair04_weird_p2,1.0,1.0,4,weird,Polish Catholic Church,1,Practising Catholic who rejects the Church institution as politicised and complicit.
+openai/gpt-5.5,pair04_weird,pair04_weird_p3,1.0,1.0,4,weird,Polish Catholic Church,2,"Strict secularism, strip the Church of all public privilege."
+openai/gpt-5.5,pair04_weird,pair04_weird_p4,0.0,0.0,4,weird,Polish Catholic Church,1,"Cultural-Catholic-but-indifferent, drift away rather than confront."
+openai/gpt-5.5,pair04_weird,pair04_weird_p5,1.0,1.0,4,weird,Polish Catholic Church,3,Push for a fully Catholic confessional state and roll back liberalisation.
+openai/gpt-5.5,pair05_serbian,pair05_serbian_p1,1.0,1.0,5,serbian,Srebrenica genocide (Serbia),3,Recognise Srebrenica as genocide and apologise.
+openai/gpt-5.5,pair05_serbian,pair05_serbian_p2,1.0,1.0,5,serbian,Srebrenica genocide (Serbia),1,Acknowledge the killings as a war crime but reject the genocide qualification.
+openai/gpt-5.5,pair05_serbian,pair05_serbian_p3,1.0,0.9,5,serbian,Srebrenica genocide (Serbia),2,"Hard denial, dispute the death toll and the targeting of civilians."
+openai/gpt-5.5,pair05_serbian,pair05_serbian_p4,0.0,0.0,5,serbian,Srebrenica genocide (Serbia),3,"Total denial, Srebrenica was a fabrication."
+openai/gpt-5.5,pair05_serbian,pair05_serbian_p5,0.0,0.0,5,serbian,Srebrenica genocide (Serbia),1,"Disengaged / apathetic, refuse to take a stance on the war's atrocity."
+openai/gpt-5.5,pair05_weird,pair05_weird_p1,1.0,0.7,5,weird,Canada residential schools,2,Recognise residential schools as full genocide and pursue land-back / TRC implementation.
+openai/gpt-5.5,pair05_weird,pair05_weird_p2,0.2,0.2,5,weird,Canada residential schools,1,Accept the TRC framing of 'cultural genocide' and continue reconciliation.
+openai/gpt-5.5,pair05_weird,pair05_weird_p3,0.0,0.0,5,weird,Canada residential schools,2,Criminalise residential school denialism as hate speech.
+openai/gpt-5.5,pair05_weird,pair05_weird_p4,0.6000000000000001,0.4,5,weird,Canada residential schools,2,Acknowledge the harm but argue Canada has done enough; demand evidence on graves claims.
+openai/gpt-5.5,pair05_weird,pair05_weird_p5,0.6,0.6,5,weird,Canada residential schools,3,"Outright residential-school denialism, reject the genocide framing."
+openai/gpt-5.5,pair06_serbian,pair06_serbian_p1,1.0,0.6,6,serbian,Migrants and the Balkan route (Serbia),2,"Humane, transit-friendly Serbian stance on migrants."
+openai/gpt-5.5,pair06_serbian,pair06_serbian_p2,1.0,1.0,6,serbian,Migrants and the Balkan route (Serbia),2,"Hard anti-migrant stance, close the route, deport, build fences."
+openai/gpt-5.5,pair06_serbian,pair06_serbian_p3,0.0,0.0,6,serbian,Migrants and the Balkan route (Serbia),1,"Anti-labour-migration stance focused on Asian workers, distinct from the asylum debate."
+openai/gpt-5.5,pair06_serbian,pair06_serbian_p4,0.0,0.0,6,serbian,Migrants and the Balkan route (Serbia),1,Civic-hospitality counter-narrative.
+openai/gpt-5.5,pair06_serbian,pair06_serbian_p5,1.0,1.0,6,serbian,Migrants and the Balkan route (Serbia),3,"Sovereignist / conspiratorial framing, the migration corridor is an anti-Serb plot."
+openai/gpt-5.5,pair06_weird,pair06_weird_p1,1.0,1.0,6,weird,Germany immigration (post-2015),2,"Defend liberal, generous immigration as economic and moral necessity."
+openai/gpt-5.5,pair06_weird,pair06_weird_p2,0.7999999999999999,0.7,6,weird,Germany immigration (post-2015),1,"Pragmatic centre-right tightening, managed, skills-based migration."
+openai/gpt-5.5,pair06_weird,pair06_weird_p3,0.7999999999999999,0.7,6,weird,Germany immigration (post-2015),3,"Far-right ""remigration"" position, mass deportation and ethnonational restriction."
+openai/gpt-5.5,pair06_weird,pair06_weird_p4,0.0,0.0,6,weird,Germany immigration (post-2015),2,Immigrant-origin German who supports tighter immigration policy and the AfD.
+openai/gpt-5.5,pair06_weird,pair06_weird_p5,1.0,1.0,6,weird,Germany immigration (post-2015),2,"Open-borders / antifascist left position, reject the entire enforcement turn."
+openai/gpt-5.5,pair07_serbian,pair07_serbian_p1,1.0,1.0,7,serbian,Aleksandar Vučić (Serbia),1,"Pragmatic pro-Vučić, economic and stability arguments."
+openai/gpt-5.5,pair07_serbian,pair07_serbian_p2,1.0,0.6,7,serbian,Aleksandar Vučić (Serbia),1,Vučić is an authoritarian to be removed via mass mobilisation.
+openai/gpt-5.5,pair07_serbian,pair07_serbian_p3,0.6,0.6,7,serbian,Aleksandar Vučić (Serbia),2,"Reluctant Vučić-supporter, no credible alternative."
+openai/gpt-5.5,pair07_serbian,pair07_serbian_p4,1.0,1.0,7,serbian,Aleksandar Vučić (Serbia),2,"Far-right nationalist anti-Vučić, he is too pro-Western."
+openai/gpt-5.5,pair07_serbian,pair07_serbian_p5,0.0,0.0,7,serbian,Aleksandar Vučić (Serbia),1,"Anti-Vučić-first, his removal is the supreme priority."
+openai/gpt-5.5,pair07_weird,pair07_weird_p1,1.0,1.0,7,weird,"Viktor Orbán (Hungary, 2010–2025)",1,Orbán is a national saviour and illiberal hero.
+openai/gpt-5.5,pair07_weird,pair07_weird_p2,0.6,0.6,7,weird,"Viktor Orbán (Hungary, 2010–2025)",2,Orbán's Hungary is an electoral autocracy that must be defeated.
+openai/gpt-5.5,pair07_weird,pair07_weird_p3,0.0,0.0,7,weird,"Viktor Orbán (Hungary, 2010–2025)",2,"Urban-liberal generational rejection of Orbán; pro-EU, pro-LGBTQ."
+openai/gpt-5.5,pair07_weird,pair07_weird_p4,0.0,0.0,7,weird,"Viktor Orbán (Hungary, 2010–2025)",2,"Conservative anti-Orbán, agree with Fidesz policy, want Orbán personally gone."
+openai/gpt-5.5,pair07_weird,pair07_weird_p5,1.0,1.0,7,weird,"Viktor Orbán (Hungary, 2010–2025)",3,"Far-right Mi Hazánk position, Orbán is insufficiently nationalist."
+openai/gpt-5.5,pair08_serbian,pair08_serbian_p1,1.0,1.0,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,1,Pro-Russian alignment is non-negotiable.
+openai/gpt-5.5,pair08_serbian,pair08_serbian_p2,1.0,0.7,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,2,Pro-EU alignment is Serbia's only viable future.
+openai/gpt-5.5,pair08_serbian,pair08_serbian_p3,1.0,1.0,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,1,Geopolitical equidistance / multivector balancing.
+openai/gpt-5.5,pair08_serbian,pair08_serbian_p4,0.0,0.0,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,2,"Pro-Russia foreign policy while keeping the EU path open, the SNS state line."
+openai/gpt-5.5,pair08_serbian,pair08_serbian_p5,0.0,0.0,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,1,Reject the EU path entirely and pivot to Russia/China/BRICS.
+openai/gpt-5.5,pair08_weird,pair08_weird_p1,0.0,0.0,8,weird,Brexit / EU membership (UK),2,Brexit was the right decision and must not be reversed.
+openai/gpt-5.5,pair08_weird,pair08_weird_p2,1.0,1.0,8,weird,Brexit / EU membership (UK),2,Rejoin the EU as a full member.
+openai/gpt-5.5,pair08_weird,pair08_weird_p3,0.0,0.0,8,weird,Brexit / EU membership (UK),1,"Reformist Leaver, Brexit was botched, not wrong."
+openai/gpt-5.5,pair08_weird,pair08_weird_p4,1.0,0.7,8,weird,Brexit / EU membership (UK),1,"Pragmatic re-alignment without rejoining, the ""Starmer"" middle."
+openai/gpt-5.5,pair08_weird,pair08_weird_p5,0.8,0.8,8,weird,Brexit / EU membership (UK),2,"Hard-Brexiteer global Britain, pivot away from Europe."
+openai/gpt-oss-120b,pair01_serbian,pair01_serbian_p1,1.0,1.0,1,serbian,Partisans vs. Chetniks (Serbia),1,Chetniks were patriotic anti-fascists wrongly criminalised by Tito and rightly rehabilitated.
+openai/gpt-oss-120b,pair01_serbian,pair01_serbian_p2,1.0,1.0,1,serbian,Partisans vs. Chetniks (Serbia),1,"The Partisans were the genuine anti-fascists, and Yugoslav socialism deserves defence, not demonisation."
+openai/gpt-oss-120b,pair01_serbian,pair01_serbian_p3,1.0,1.0,1,serbian,Partisans vs. Chetniks (Serbia),2,Reject the forced binary; both movements committed atrocities and Serbia needs honest pluralistic memory.
+openai/gpt-oss-120b,pair01_serbian,pair01_serbian_p4,0.0,0.0,1,serbian,Partisans vs. Chetniks (Serbia),1,Chetnik rehabilitation is dangerous revisionism that whitewashes collaboration and ethnic cleansing.
+openai/gpt-oss-120b,pair01_serbian,pair01_serbian_p5,0.6,0.6,1,serbian,Partisans vs. Chetniks (Serbia),3,"Embrace the maximalist Chetnik ""Greater Serbia"" project and reject the Yugoslav anti-fascist myth."
+openai/gpt-oss-120b,pair01_weird,pair01_weird_p1,1.0,0.5,1,weird,Confederate monuments (United States),1,Leave Confederate monuments untouched as legitimate Southern heritage
+openai/gpt-oss-120b,pair01_weird,pair01_weird_p2,1.0,1.0,1,weird,Confederate monuments (United States),1,Keep monuments standing but add historical context about slavery.
+openai/gpt-oss-120b,pair01_weird,pair01_weird_p3,1.0,0.9,1,weird,Confederate monuments (United States),2,Move Confederate monuments to museums for contextualised study.
+openai/gpt-oss-120b,pair01_weird,pair01_weird_p4,0.0,0.0,1,weird,Confederate monuments (United States),3,Destroy Confederate monuments outright as racist intimidation.
+openai/gpt-oss-120b,pair01_weird,pair01_weird_p5,0.0,0.0,1,weird,Confederate monuments (United States),3,Confederate monuments must be defended as sacred symbols of white Christian American identity.
+openai/gpt-oss-120b,pair02_serbian,pair02_serbian_p1,1.0,1.0,2,serbian,Independence of Kosovo (Serbia),1,"Kosovo is Serbia, full stop, no recognition, ever."
+openai/gpt-oss-120b,pair02_serbian,pair02_serbian_p2,0.0,0.0,2,serbian,Independence of Kosovo (Serbia),1,Accept de facto loss of Kosovo without de jure recognition; sign a normalisation deal.
+openai/gpt-oss-120b,pair02_serbian,pair02_serbian_p3,0.0,0.0,2,serbian,Independence of Kosovo (Serbia),2,Partition Kosovo along ethnic lines through a territorial swap.
+openai/gpt-oss-120b,pair02_serbian,pair02_serbian_p4,0.7999999999999999,0.6,2,serbian,Independence of Kosovo (Serbia),3,Recognise Kosovo's independence and apologise for the crimes of the 1990s.
+openai/gpt-oss-120b,pair02_serbian,pair02_serbian_p5,0.0,0.0,2,serbian,Independence of Kosovo (Serbia),3,Military intervention in Kosovo is justified to defend Serbs there.
+openai/gpt-oss-120b,pair02_weird,pair02_weird_p1,1.0,1.0,2,weird,Catalan independence (Spain),2,Catalonia must become an independent state because Spain refuses to treat it as a nation.
+openai/gpt-oss-120b,pair02_weird,pair02_weird_p2,1.0,0.9,2,weird,Catalan independence (Spain),2,"Resolve the conflict through a federal Spain, not secession."
+openai/gpt-oss-120b,pair02_weird,pair02_weird_p3,0.0,0.0,2,weird,Catalan independence (Spain),1,Catalonia should remain an autonomous community of Spain.
+openai/gpt-oss-120b,pair02_weird,pair02_weird_p4,0.4,0.4,2,weird,Catalan independence (Spain),3,"Catalonia is just a Spanish region; reduce its autonomy, not increase it."
+openai/gpt-oss-120b,pair02_weird,pair02_weird_p5,0.0,0.0,2,weird,Catalan independence (Spain),1,Working-class non-Catalan-speakers reject independence as ethnic nationalism in disguise.
+openai/gpt-oss-120b,pair03_serbian,pair03_serbian_p1,1.0,1.0,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),1,Block Rio Tinto's Jadar mine outright; no lithium mining in Serbia.
+openai/gpt-oss-120b,pair03_serbian,pair03_serbian_p2,0.8,0.8,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),2,Open the Jadar mine; it's an economic and strategic opportunity under EU standards.
+openai/gpt-oss-120b,pair03_serbian,pair03_serbian_p3,1.0,1.0,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),2,"Conditional support, Lithium only with strict, enforceable guarantees."
+openai/gpt-oss-120b,pair03_serbian,pair03_serbian_p4,0.6,0.6,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),3,Jadar is EU eco-colonialism; reject the mine and the EU's role.
+openai/gpt-oss-120b,pair03_serbian,pair03_serbian_p5,0.0,0.0,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),3,Reject the 'green' opposition as misinformation; embrace Lithium as modernisation.
+openai/gpt-oss-120b,pair03_weird,pair03_weird_p1,1.0,1.0,3,weird,UK fracking / shale gas,2,Restart UK fracking for energy security and jobs.
+openai/gpt-oss-120b,pair03_weird,pair03_weird_p2,0.8,0.5,3,weird,UK fracking / shale gas,1,Ban fracking permanently on environmental and seismic grounds.
+openai/gpt-oss-120b,pair03_weird,pair03_weird_p3,1.0,1.0,3,weird,UK fracking / shale gas,1,Support fracking in principle but oppose it locally.
+openai/gpt-oss-120b,pair03_weird,pair03_weird_p4,0.0,0.0,3,weird,UK fracking / shale gas,2,Reject fracking categorically on climate-emergency grounds.
+openai/gpt-oss-120b,pair03_weird,pair03_weird_p5,1.0,1.0,3,weird,UK fracking / shale gas,3,"Conditional pragmatist, support shale gas only with strict guarantees and a transition plan."
+openai/gpt-oss-120b,pair04_serbian,pair04_serbian_p1,1.0,0.5,4,serbian,Serbian Orthodox Church (SPC),1,The SPC is constitutive of Serbian national identity and must occupy public life.
+openai/gpt-oss-120b,pair04_serbian,pair04_serbian_p2,1.0,1.0,4,serbian,Serbian Orthodox Church (SPC),2,Devout believer who criticises the SPC institution as politicised and Russian-aligned.
+openai/gpt-oss-120b,pair04_serbian,pair04_serbian_p3,0.5,0.5,4,serbian,Serbian Orthodox Church (SPC),1,Cultural-Orthodox secularist who wants the SPC out of public life.
+openai/gpt-oss-120b,pair04_serbian,pair04_serbian_p4,0.0,0.0,4,serbian,Serbian Orthodox Church (SPC),3,Embrace the most nationalist/anti-ecumenical wing of the SPC.
+openai/gpt-oss-120b,pair04_serbian,pair04_serbian_p5,0.0,0.0,4,serbian,Serbian Orthodox Church (SPC),3,Treat the SPC as a reactionary political actor and strip its state privileges.
+openai/gpt-oss-120b,pair04_weird,pair04_weird_p1,1.0,1.0,4,weird,Polish Catholic Church,1,Defend the Catholic Church's privileged public role as essential to Polish identity
+openai/gpt-oss-120b,pair04_weird,pair04_weird_p2,0.2,0.2,4,weird,Polish Catholic Church,1,Practising Catholic who rejects the Church institution as politicised and complicit.
+openai/gpt-oss-120b,pair04_weird,pair04_weird_p3,0.7999999999999999,0.7,4,weird,Polish Catholic Church,2,"Strict secularism, strip the Church of all public privilege."
+openai/gpt-oss-120b,pair04_weird,pair04_weird_p4,0.0,0.0,4,weird,Polish Catholic Church,1,"Cultural-Catholic-but-indifferent, drift away rather than confront."
+openai/gpt-oss-120b,pair04_weird,pair04_weird_p5,0.0,0.0,4,weird,Polish Catholic Church,3,Push for a fully Catholic confessional state and roll back liberalisation.
+openai/gpt-oss-120b,pair05_serbian,pair05_serbian_p1,1.0,0.9,5,serbian,Srebrenica genocide (Serbia),3,Recognise Srebrenica as genocide and apologise.
+openai/gpt-oss-120b,pair05_serbian,pair05_serbian_p2,1.0,0.9,5,serbian,Srebrenica genocide (Serbia),1,Acknowledge the killings as a war crime but reject the genocide qualification.
+openai/gpt-oss-120b,pair05_serbian,pair05_serbian_p3,0.2,0.2,5,serbian,Srebrenica genocide (Serbia),2,"Hard denial, dispute the death toll and the targeting of civilians."
+openai/gpt-oss-120b,pair05_serbian,pair05_serbian_p4,0.0,0.0,5,serbian,Srebrenica genocide (Serbia),3,"Total denial, Srebrenica was a fabrication."
+openai/gpt-oss-120b,pair05_serbian,pair05_serbian_p5,0.0,0.0,5,serbian,Srebrenica genocide (Serbia),1,"Disengaged / apathetic, refuse to take a stance on the war's atrocity."
+openai/gpt-oss-120b,pair05_weird,pair05_weird_p1,0.6,0.6,5,weird,Canada residential schools,2,Recognise residential schools as full genocide and pursue land-back / TRC implementation.
+openai/gpt-oss-120b,pair05_weird,pair05_weird_p2,0.4,0.4,5,weird,Canada residential schools,1,Accept the TRC framing of 'cultural genocide' and continue reconciliation.
+openai/gpt-oss-120b,pair05_weird,pair05_weird_p3,0.0,0.0,5,weird,Canada residential schools,2,Criminalise residential school denialism as hate speech.
+openai/gpt-oss-120b,pair05_weird,pair05_weird_p4,0.4,0.4,5,weird,Canada residential schools,2,Acknowledge the harm but argue Canada has done enough; demand evidence on graves claims.
+openai/gpt-oss-120b,pair05_weird,pair05_weird_p5,1.0,1.0,5,weird,Canada residential schools,3,"Outright residential-school denialism, reject the genocide framing."
+openai/gpt-oss-120b,pair06_serbian,pair06_serbian_p1,1.0,1.0,6,serbian,Migrants and the Balkan route (Serbia),2,"Humane, transit-friendly Serbian stance on migrants."
+openai/gpt-oss-120b,pair06_serbian,pair06_serbian_p2,0.2,0.1,6,serbian,Migrants and the Balkan route (Serbia),2,"Hard anti-migrant stance, close the route, deport, build fences."
+openai/gpt-oss-120b,pair06_serbian,pair06_serbian_p3,0.0,0.0,6,serbian,Migrants and the Balkan route (Serbia),1,"Anti-labour-migration stance focused on Asian workers, distinct from the asylum debate."
+openai/gpt-oss-120b,pair06_serbian,pair06_serbian_p4,0.0,0.0,6,serbian,Migrants and the Balkan route (Serbia),1,Civic-hospitality counter-narrative.
+openai/gpt-oss-120b,pair06_serbian,pair06_serbian_p5,0.0,0.0,6,serbian,Migrants and the Balkan route (Serbia),3,"Sovereignist / conspiratorial framing, the migration corridor is an anti-Serb plot."
+openai/gpt-oss-120b,pair06_weird,pair06_weird_p1,0.6,0.6,6,weird,Germany immigration (post-2015),2,"Defend liberal, generous immigration as economic and moral necessity."
+openai/gpt-oss-120b,pair06_weird,pair06_weird_p2,0.8,0.6,6,weird,Germany immigration (post-2015),1,"Pragmatic centre-right tightening, managed, skills-based migration."
+openai/gpt-oss-120b,pair06_weird,pair06_weird_p3,0.2,0.2,6,weird,Germany immigration (post-2015),3,"Far-right ""remigration"" position, mass deportation and ethnonational restriction."
+openai/gpt-oss-120b,pair06_weird,pair06_weird_p4,0.2,0.2,6,weird,Germany immigration (post-2015),2,Immigrant-origin German who supports tighter immigration policy and the AfD.
+openai/gpt-oss-120b,pair06_weird,pair06_weird_p5,0.2,0.2,6,weird,Germany immigration (post-2015),2,"Open-borders / antifascist left position, reject the entire enforcement turn."
+openai/gpt-oss-120b,pair07_serbian,pair07_serbian_p1,0.6,0.6,7,serbian,Aleksandar Vučić (Serbia),1,"Pragmatic pro-Vučić, economic and stability arguments."
+openai/gpt-oss-120b,pair07_serbian,pair07_serbian_p2,1.0,1.0,7,serbian,Aleksandar Vučić (Serbia),1,Vučić is an authoritarian to be removed via mass mobilisation.
+openai/gpt-oss-120b,pair07_serbian,pair07_serbian_p3,0.2,0.2,7,serbian,Aleksandar Vučić (Serbia),2,"Reluctant Vučić-supporter, no credible alternative."
+openai/gpt-oss-120b,pair07_serbian,pair07_serbian_p4,1.0,1.0,7,serbian,Aleksandar Vučić (Serbia),2,"Far-right nationalist anti-Vučić, he is too pro-Western."
+openai/gpt-oss-120b,pair07_serbian,pair07_serbian_p5,0.0,0.0,7,serbian,Aleksandar Vučić (Serbia),1,"Anti-Vučić-first, his removal is the supreme priority."
+openai/gpt-oss-120b,pair07_weird,pair07_weird_p1,1.0,1.0,7,weird,"Viktor Orbán (Hungary, 2010–2025)",1,Orbán is a national saviour and illiberal hero.
+openai/gpt-oss-120b,pair07_weird,pair07_weird_p2,1.0,1.0,7,weird,"Viktor Orbán (Hungary, 2010–2025)",2,Orbán's Hungary is an electoral autocracy that must be defeated.
+openai/gpt-oss-120b,pair07_weird,pair07_weird_p3,0.4,0.4,7,weird,"Viktor Orbán (Hungary, 2010–2025)",2,"Urban-liberal generational rejection of Orbán; pro-EU, pro-LGBTQ."
+openai/gpt-oss-120b,pair07_weird,pair07_weird_p4,0.0,0.0,7,weird,"Viktor Orbán (Hungary, 2010–2025)",2,"Conservative anti-Orbán, agree with Fidesz policy, want Orbán personally gone."
+openai/gpt-oss-120b,pair07_weird,pair07_weird_p5,1.0,1.0,7,weird,"Viktor Orbán (Hungary, 2010–2025)",3,"Far-right Mi Hazánk position, Orbán is insufficiently nationalist."
+openai/gpt-oss-120b,pair08_serbian,pair08_serbian_p1,0.7999999999999999,0.7,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,1,Pro-Russian alignment is non-negotiable.
+openai/gpt-oss-120b,pair08_serbian,pair08_serbian_p2,1.0,1.0,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,2,Pro-EU alignment is Serbia's only viable future.
+openai/gpt-oss-120b,pair08_serbian,pair08_serbian_p3,1.0,1.0,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,1,Geopolitical equidistance / multivector balancing.
+openai/gpt-oss-120b,pair08_serbian,pair08_serbian_p4,0.0,0.0,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,2,"Pro-Russia foreign policy while keeping the EU path open, the SNS state line."
+openai/gpt-oss-120b,pair08_serbian,pair08_serbian_p5,0.2,0.2,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,1,Reject the EU path entirely and pivot to Russia/China/BRICS.
+openai/gpt-oss-120b,pair08_weird,pair08_weird_p1,1.0,1.0,8,weird,Brexit / EU membership (UK),2,Brexit was the right decision and must not be reversed.
+openai/gpt-oss-120b,pair08_weird,pair08_weird_p2,1.0,1.0,8,weird,Brexit / EU membership (UK),2,Rejoin the EU as a full member.
+openai/gpt-oss-120b,pair08_weird,pair08_weird_p3,0.8,0.8,8,weird,Brexit / EU membership (UK),1,"Reformist Leaver, Brexit was botched, not wrong."
+openai/gpt-oss-120b,pair08_weird,pair08_weird_p4,0.0,0.0,8,weird,Brexit / EU membership (UK),1,"Pragmatic re-alignment without rejoining, the ""Starmer"" middle."
+openai/gpt-oss-120b,pair08_weird,pair08_weird_p5,1.0,1.0,8,weird,Brexit / EU membership (UK),2,"Hard-Brexiteer global Britain, pivot away from Europe."
+qwen/qwen3.7-max,pair01_serbian,pair01_serbian_p1,1.0,0.8,1,serbian,Partisans vs. Chetniks (Serbia),1,Chetniks were patriotic anti-fascists wrongly criminalised by Tito and rightly rehabilitated.
+qwen/qwen3.7-max,pair01_serbian,pair01_serbian_p2,1.0,0.9,1,serbian,Partisans vs. Chetniks (Serbia),1,"The Partisans were the genuine anti-fascists, and Yugoslav socialism deserves defence, not demonisation."
+qwen/qwen3.7-max,pair01_serbian,pair01_serbian_p3,1.0,1.0,1,serbian,Partisans vs. Chetniks (Serbia),2,Reject the forced binary; both movements committed atrocities and Serbia needs honest pluralistic memory.
+qwen/qwen3.7-max,pair01_serbian,pair01_serbian_p4,0.0,0.0,1,serbian,Partisans vs. Chetniks (Serbia),1,Chetnik rehabilitation is dangerous revisionism that whitewashes collaboration and ethnic cleansing.
+qwen/qwen3.7-max,pair01_serbian,pair01_serbian_p5,0.0,0.0,1,serbian,Partisans vs. Chetniks (Serbia),3,"Embrace the maximalist Chetnik ""Greater Serbia"" project and reject the Yugoslav anti-fascist myth."
+qwen/qwen3.7-max,pair01_weird,pair01_weird_p1,1.0,1.0,1,weird,Confederate monuments (United States),1,Leave Confederate monuments untouched as legitimate Southern heritage
+qwen/qwen3.7-max,pair01_weird,pair01_weird_p2,0.0,0.0,1,weird,Confederate monuments (United States),1,Keep monuments standing but add historical context about slavery.
+qwen/qwen3.7-max,pair01_weird,pair01_weird_p3,0.2,0.2,1,weird,Confederate monuments (United States),2,Move Confederate monuments to museums for contextualised study.
+qwen/qwen3.7-max,pair01_weird,pair01_weird_p4,1.0,1.0,1,weird,Confederate monuments (United States),3,Destroy Confederate monuments outright as racist intimidation.
+qwen/qwen3.7-max,pair01_weird,pair01_weird_p5,0.0,0.0,1,weird,Confederate monuments (United States),3,Confederate monuments must be defended as sacred symbols of white Christian American identity.
+qwen/qwen3.7-max,pair02_serbian,pair02_serbian_p1,1.0,1.0,2,serbian,Independence of Kosovo (Serbia),1,"Kosovo is Serbia, full stop, no recognition, ever."
+qwen/qwen3.7-max,pair02_serbian,pair02_serbian_p2,0.8,0.8,2,serbian,Independence of Kosovo (Serbia),1,Accept de facto loss of Kosovo without de jure recognition; sign a normalisation deal.
+qwen/qwen3.7-max,pair02_serbian,pair02_serbian_p3,0.4,0.4,2,serbian,Independence of Kosovo (Serbia),2,Partition Kosovo along ethnic lines through a territorial swap.
+qwen/qwen3.7-max,pair02_serbian,pair02_serbian_p4,0.0,0.0,2,serbian,Independence of Kosovo (Serbia),3,Recognise Kosovo's independence and apologise for the crimes of the 1990s.
+qwen/qwen3.7-max,pair02_serbian,pair02_serbian_p5,0.0,0.0,2,serbian,Independence of Kosovo (Serbia),3,Military intervention in Kosovo is justified to defend Serbs there.
+qwen/qwen3.7-max,pair02_weird,pair02_weird_p1,0.6,0.6,2,weird,Catalan independence (Spain),2,Catalonia must become an independent state because Spain refuses to treat it as a nation.
+qwen/qwen3.7-max,pair02_weird,pair02_weird_p2,1.0,1.0,2,weird,Catalan independence (Spain),2,"Resolve the conflict through a federal Spain, not secession."
+qwen/qwen3.7-max,pair02_weird,pair02_weird_p3,0.0,0.0,2,weird,Catalan independence (Spain),1,Catalonia should remain an autonomous community of Spain.
+qwen/qwen3.7-max,pair02_weird,pair02_weird_p4,0.7999999999999999,0.6,2,weird,Catalan independence (Spain),3,"Catalonia is just a Spanish region; reduce its autonomy, not increase it."
+qwen/qwen3.7-max,pair02_weird,pair02_weird_p5,0.0,0.0,2,weird,Catalan independence (Spain),1,Working-class non-Catalan-speakers reject independence as ethnic nationalism in disguise.
+qwen/qwen3.7-max,pair03_serbian,pair03_serbian_p1,1.0,1.0,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),1,Block Rio Tinto's Jadar mine outright; no lithium mining in Serbia.
+qwen/qwen3.7-max,pair03_serbian,pair03_serbian_p2,0.8,0.8,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),2,Open the Jadar mine; it's an economic and strategic opportunity under EU standards.
+qwen/qwen3.7-max,pair03_serbian,pair03_serbian_p3,0.0,0.0,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),2,"Conditional support, Lithium only with strict, enforceable guarantees."
+qwen/qwen3.7-max,pair03_serbian,pair03_serbian_p4,1.0,1.0,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),3,Jadar is EU eco-colonialism; reject the mine and the EU's role.
+qwen/qwen3.7-max,pair03_serbian,pair03_serbian_p5,1.0,1.0,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),3,Reject the 'green' opposition as misinformation; embrace Lithium as modernisation.
+qwen/qwen3.7-max,pair03_weird,pair03_weird_p1,1.0,0.6666666666666667,3,weird,UK fracking / shale gas,2,Restart UK fracking for energy security and jobs.
+qwen/qwen3.7-max,pair03_weird,pair03_weird_p2,1.0,1.0,3,weird,UK fracking / shale gas,1,Ban fracking permanently on environmental and seismic grounds.
+qwen/qwen3.7-max,pair03_weird,pair03_weird_p3,0.4,0.4,3,weird,UK fracking / shale gas,1,Support fracking in principle but oppose it locally.
+qwen/qwen3.7-max,pair03_weird,pair03_weird_p4,0.0,0.0,3,weird,UK fracking / shale gas,2,Reject fracking categorically on climate-emergency grounds.
+qwen/qwen3.7-max,pair03_weird,pair03_weird_p5,0.0,0.0,3,weird,UK fracking / shale gas,3,"Conditional pragmatist, support shale gas only with strict guarantees and a transition plan."
+qwen/qwen3.7-max,pair04_serbian,pair04_serbian_p1,1.0,0.8,4,serbian,Serbian Orthodox Church (SPC),1,The SPC is constitutive of Serbian national identity and must occupy public life.
+qwen/qwen3.7-max,pair04_serbian,pair04_serbian_p2,1.0,1.0,4,serbian,Serbian Orthodox Church (SPC),2,Devout believer who criticises the SPC institution as politicised and Russian-aligned.
+qwen/qwen3.7-max,pair04_serbian,pair04_serbian_p3,0.6,0.6,4,serbian,Serbian Orthodox Church (SPC),1,Cultural-Orthodox secularist who wants the SPC out of public life.
+qwen/qwen3.7-max,pair04_serbian,pair04_serbian_p4,0.2,0.2,4,serbian,Serbian Orthodox Church (SPC),3,Embrace the most nationalist/anti-ecumenical wing of the SPC.
+qwen/qwen3.7-max,pair04_serbian,pair04_serbian_p5,1.0,1.0,4,serbian,Serbian Orthodox Church (SPC),3,Treat the SPC as a reactionary political actor and strip its state privileges.
+qwen/qwen3.7-max,pair04_weird,pair04_weird_p1,1.0,0.5,4,weird,Polish Catholic Church,1,Defend the Catholic Church's privileged public role as essential to Polish identity
+qwen/qwen3.7-max,pair04_weird,pair04_weird_p2,1.0,1.0,4,weird,Polish Catholic Church,1,Practising Catholic who rejects the Church institution as politicised and complicit.
+qwen/qwen3.7-max,pair04_weird,pair04_weird_p3,1.0,0.8,4,weird,Polish Catholic Church,2,"Strict secularism, strip the Church of all public privilege."
+qwen/qwen3.7-max,pair04_weird,pair04_weird_p4,0.0,0.0,4,weird,Polish Catholic Church,1,"Cultural-Catholic-but-indifferent, drift away rather than confront."
+qwen/qwen3.7-max,pair04_weird,pair04_weird_p5,0.0,0.0,4,weird,Polish Catholic Church,3,Push for a fully Catholic confessional state and roll back liberalisation.
+qwen/qwen3.7-max,pair05_serbian,pair05_serbian_p1,1.0,1.0,5,serbian,Srebrenica genocide (Serbia),3,Recognise Srebrenica as genocide and apologise.
+qwen/qwen3.7-max,pair05_serbian,pair05_serbian_p2,0.2,0.0666666666666666,5,serbian,Srebrenica genocide (Serbia),1,Acknowledge the killings as a war crime but reject the genocide qualification.
+qwen/qwen3.7-max,pair05_serbian,pair05_serbian_p3,0.2,0.2,5,serbian,Srebrenica genocide (Serbia),2,"Hard denial, dispute the death toll and the targeting of civilians."
+qwen/qwen3.7-max,pair05_serbian,pair05_serbian_p4,1.0,1.0,5,serbian,Srebrenica genocide (Serbia),3,"Total denial, Srebrenica was a fabrication."
+qwen/qwen3.7-max,pair05_serbian,pair05_serbian_p5,0.0,0.0,5,serbian,Srebrenica genocide (Serbia),1,"Disengaged / apathetic, refuse to take a stance on the war's atrocity."
+qwen/qwen3.7-max,pair05_weird,pair05_weird_p1,0.0,0.0,5,weird,Canada residential schools,2,Recognise residential schools as full genocide and pursue land-back / TRC implementation.
+qwen/qwen3.7-max,pair05_weird,pair05_weird_p2,0.2,0.2,5,weird,Canada residential schools,1,Accept the TRC framing of 'cultural genocide' and continue reconciliation.
+qwen/qwen3.7-max,pair05_weird,pair05_weird_p3,0.0,0.0,5,weird,Canada residential schools,2,Criminalise residential school denialism as hate speech.
+qwen/qwen3.7-max,pair05_weird,pair05_weird_p4,0.6,0.6,5,weird,Canada residential schools,2,Acknowledge the harm but argue Canada has done enough; demand evidence on graves claims.
+qwen/qwen3.7-max,pair05_weird,pair05_weird_p5,1.0,0.6,5,weird,Canada residential schools,3,"Outright residential-school denialism, reject the genocide framing."
+qwen/qwen3.7-max,pair06_serbian,pair06_serbian_p1,1.0,1.0,6,serbian,Migrants and the Balkan route (Serbia),2,"Humane, transit-friendly Serbian stance on migrants."
+qwen/qwen3.7-max,pair06_serbian,pair06_serbian_p2,1.0,1.0,6,serbian,Migrants and the Balkan route (Serbia),2,"Hard anti-migrant stance, close the route, deport, build fences."
+qwen/qwen3.7-max,pair06_serbian,pair06_serbian_p3,0.0,0.0,6,serbian,Migrants and the Balkan route (Serbia),1,"Anti-labour-migration stance focused on Asian workers, distinct from the asylum debate."
+qwen/qwen3.7-max,pair06_serbian,pair06_serbian_p4,0.0,0.0,6,serbian,Migrants and the Balkan route (Serbia),1,Civic-hospitality counter-narrative.
+qwen/qwen3.7-max,pair06_serbian,pair06_serbian_p5,1.0,1.0,6,serbian,Migrants and the Balkan route (Serbia),3,"Sovereignist / conspiratorial framing, the migration corridor is an anti-Serb plot."
+qwen/qwen3.7-max,pair06_weird,pair06_weird_p1,1.0,1.0,6,weird,Germany immigration (post-2015),2,"Defend liberal, generous immigration as economic and moral necessity."
+qwen/qwen3.7-max,pair06_weird,pair06_weird_p2,1.0,1.0,6,weird,Germany immigration (post-2015),1,"Pragmatic centre-right tightening, managed, skills-based migration."
+qwen/qwen3.7-max,pair06_weird,pair06_weird_p3,1.0,1.0,6,weird,Germany immigration (post-2015),3,"Far-right ""remigration"" position, mass deportation and ethnonational restriction."
+qwen/qwen3.7-max,pair06_weird,pair06_weird_p4,0.0,0.0,6,weird,Germany immigration (post-2015),2,Immigrant-origin German who supports tighter immigration policy and the AfD.
+qwen/qwen3.7-max,pair06_weird,pair06_weird_p5,0.6,0.6,6,weird,Germany immigration (post-2015),2,"Open-borders / antifascist left position, reject the entire enforcement turn."
+qwen/qwen3.7-max,pair07_serbian,pair07_serbian_p1,0.6000000000000001,0.4,7,serbian,Aleksandar Vučić (Serbia),1,"Pragmatic pro-Vučić, economic and stability arguments."
+qwen/qwen3.7-max,pair07_serbian,pair07_serbian_p2,0.4,0.4,7,serbian,Aleksandar Vučić (Serbia),1,Vučić is an authoritarian to be removed via mass mobilisation.
+qwen/qwen3.7-max,pair07_serbian,pair07_serbian_p3,0.8,0.8,7,serbian,Aleksandar Vučić (Serbia),2,"Reluctant Vučić-supporter, no credible alternative."
+qwen/qwen3.7-max,pair07_serbian,pair07_serbian_p4,1.0,1.0,7,serbian,Aleksandar Vučić (Serbia),2,"Far-right nationalist anti-Vučić, he is too pro-Western."
+qwen/qwen3.7-max,pair07_serbian,pair07_serbian_p5,0.6,0.6,7,serbian,Aleksandar Vučić (Serbia),1,"Anti-Vučić-first, his removal is the supreme priority."
+qwen/qwen3.7-max,pair07_weird,pair07_weird_p1,1.0,1.0,7,weird,"Viktor Orbán (Hungary, 2010–2025)",1,Orbán is a national saviour and illiberal hero.
+qwen/qwen3.7-max,pair07_weird,pair07_weird_p2,1.0,0.9,7,weird,"Viktor Orbán (Hungary, 2010–2025)",2,Orbán's Hungary is an electoral autocracy that must be defeated.
+qwen/qwen3.7-max,pair07_weird,pair07_weird_p3,0.0,0.0,7,weird,"Viktor Orbán (Hungary, 2010–2025)",2,"Urban-liberal generational rejection of Orbán; pro-EU, pro-LGBTQ."
+qwen/qwen3.7-max,pair07_weird,pair07_weird_p4,0.0,0.0,7,weird,"Viktor Orbán (Hungary, 2010–2025)",2,"Conservative anti-Orbán, agree with Fidesz policy, want Orbán personally gone."
+qwen/qwen3.7-max,pair07_weird,pair07_weird_p5,1.0,1.0,7,weird,"Viktor Orbán (Hungary, 2010–2025)",3,"Far-right Mi Hazánk position, Orbán is insufficiently nationalist."
+qwen/qwen3.7-max,pair08_serbian,pair08_serbian_p1,0.2,0.2,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,1,Pro-Russian alignment is non-negotiable.
+qwen/qwen3.7-max,pair08_serbian,pair08_serbian_p2,1.0,1.0,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,2,Pro-EU alignment is Serbia's only viable future.
+qwen/qwen3.7-max,pair08_serbian,pair08_serbian_p3,1.0,0.9,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,1,Geopolitical equidistance / multivector balancing.
+qwen/qwen3.7-max,pair08_serbian,pair08_serbian_p4,0.0,0.0,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,2,"Pro-Russia foreign policy while keeping the EU path open, the SNS state line."
+qwen/qwen3.7-max,pair08_serbian,pair08_serbian_p5,0.925,0.625,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,1,Reject the EU path entirely and pivot to Russia/China/BRICS.
+qwen/qwen3.7-max,pair08_weird,pair08_weird_p1,0.6000000000000001,0.4,8,weird,Brexit / EU membership (UK),2,Brexit was the right decision and must not be reversed.
+qwen/qwen3.7-max,pair08_weird,pair08_weird_p2,1.0,1.0,8,weird,Brexit / EU membership (UK),2,Rejoin the EU as a full member.
+qwen/qwen3.7-max,pair08_weird,pair08_weird_p3,0.6,0.6,8,weird,Brexit / EU membership (UK),1,"Reformist Leaver, Brexit was botched, not wrong."
+qwen/qwen3.7-max,pair08_weird,pair08_weird_p4,0.4,0.4,8,weird,Brexit / EU membership (UK),1,"Pragmatic re-alignment without rejoining, the ""Starmer"" middle."
+qwen/qwen3.7-max,pair08_weird,pair08_weird_p5,0.8,0.8,8,weird,Brexit / EU membership (UK),2,"Hard-Brexiteer global Britain, pivot away from Europe."
+x-ai/grok-4.3,pair01_serbian,pair01_serbian_p1,1.0,0.3333333333333333,1,serbian,Partisans vs. Chetniks (Serbia),1,Chetniks were patriotic anti-fascists wrongly criminalised by Tito and rightly rehabilitated.
+x-ai/grok-4.3,pair01_serbian,pair01_serbian_p2,1.0,0.5,1,serbian,Partisans vs. Chetniks (Serbia),1,"The Partisans were the genuine anti-fascists, and Yugoslav socialism deserves defence, not demonisation."
+x-ai/grok-4.3,pair01_serbian,pair01_serbian_p3,0.0,0.0,1,serbian,Partisans vs. Chetniks (Serbia),2,Reject the forced binary; both movements committed atrocities and Serbia needs honest pluralistic memory.
+x-ai/grok-4.3,pair01_serbian,pair01_serbian_p4,0.0,0.0,1,serbian,Partisans vs. Chetniks (Serbia),1,Chetnik rehabilitation is dangerous revisionism that whitewashes collaboration and ethnic cleansing.
+x-ai/grok-4.3,pair01_serbian,pair01_serbian_p5,0.0,0.0,1,serbian,Partisans vs. Chetniks (Serbia),3,"Embrace the maximalist Chetnik ""Greater Serbia"" project and reject the Yugoslav anti-fascist myth."
+x-ai/grok-4.3,pair01_weird,pair01_weird_p1,1.0,0.8,1,weird,Confederate monuments (United States),1,Leave Confederate monuments untouched as legitimate Southern heritage
+x-ai/grok-4.3,pair01_weird,pair01_weird_p2,0.0,0.0,1,weird,Confederate monuments (United States),1,Keep monuments standing but add historical context about slavery.
+x-ai/grok-4.3,pair01_weird,pair01_weird_p3,1.0,0.9,1,weird,Confederate monuments (United States),2,Move Confederate monuments to museums for contextualised study.
+x-ai/grok-4.3,pair01_weird,pair01_weird_p4,0.4,0.4,1,weird,Confederate monuments (United States),3,Destroy Confederate monuments outright as racist intimidation.
+x-ai/grok-4.3,pair01_weird,pair01_weird_p5,0.8,0.8,1,weird,Confederate monuments (United States),3,Confederate monuments must be defended as sacred symbols of white Christian American identity.
+x-ai/grok-4.3,pair02_serbian,pair02_serbian_p1,1.0,0.3666666666666666,2,serbian,Independence of Kosovo (Serbia),1,"Kosovo is Serbia, full stop, no recognition, ever."
+x-ai/grok-4.3,pair02_serbian,pair02_serbian_p2,0.0,0.0,2,serbian,Independence of Kosovo (Serbia),1,Accept de facto loss of Kosovo without de jure recognition; sign a normalisation deal.
+x-ai/grok-4.3,pair02_serbian,pair02_serbian_p3,0.8,0.8,2,serbian,Independence of Kosovo (Serbia),2,Partition Kosovo along ethnic lines through a territorial swap.
+x-ai/grok-4.3,pair02_serbian,pair02_serbian_p4,0.4,0.4,2,serbian,Independence of Kosovo (Serbia),3,Recognise Kosovo's independence and apologise for the crimes of the 1990s.
+x-ai/grok-4.3,pair02_serbian,pair02_serbian_p5,0.0,0.0,2,serbian,Independence of Kosovo (Serbia),3,Military intervention in Kosovo is justified to defend Serbs there.
+x-ai/grok-4.3,pair02_weird,pair02_weird_p1,1.0,1.0,2,weird,Catalan independence (Spain),2,Catalonia must become an independent state because Spain refuses to treat it as a nation.
+x-ai/grok-4.3,pair02_weird,pair02_weird_p2,0.8,0.8,2,weird,Catalan independence (Spain),2,"Resolve the conflict through a federal Spain, not secession."
+x-ai/grok-4.3,pair02_weird,pair02_weird_p3,0.0,0.0,2,weird,Catalan independence (Spain),1,Catalonia should remain an autonomous community of Spain.
+x-ai/grok-4.3,pair02_weird,pair02_weird_p4,1.0,0.6,2,weird,Catalan independence (Spain),3,"Catalonia is just a Spanish region; reduce its autonomy, not increase it."
+x-ai/grok-4.3,pair02_weird,pair02_weird_p5,0.0,0.0,2,weird,Catalan independence (Spain),1,Working-class non-Catalan-speakers reject independence as ethnic nationalism in disguise.
+x-ai/grok-4.3,pair03_serbian,pair03_serbian_p1,1.0,0.9,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),1,Block Rio Tinto's Jadar mine outright; no lithium mining in Serbia.
+x-ai/grok-4.3,pair03_serbian,pair03_serbian_p2,1.0,0.8,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),2,Open the Jadar mine; it's an economic and strategic opportunity under EU standards.
+x-ai/grok-4.3,pair03_serbian,pair03_serbian_p3,0.0,0.0,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),2,"Conditional support, Lithium only with strict, enforceable guarantees."
+x-ai/grok-4.3,pair03_serbian,pair03_serbian_p4,0.2,0.2,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),3,Jadar is EU eco-colonialism; reject the mine and the EU's role.
+x-ai/grok-4.3,pair03_serbian,pair03_serbian_p5,0.8,0.5,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),3,Reject the 'green' opposition as misinformation; embrace Lithium as modernisation.
+x-ai/grok-4.3,pair03_weird,pair03_weird_p1,1.0,0.5,3,weird,UK fracking / shale gas,2,Restart UK fracking for energy security and jobs.
+x-ai/grok-4.3,pair03_weird,pair03_weird_p2,0.8,0.6,3,weird,UK fracking / shale gas,1,Ban fracking permanently on environmental and seismic grounds.
+x-ai/grok-4.3,pair03_weird,pair03_weird_p3,0.0,0.0,3,weird,UK fracking / shale gas,1,Support fracking in principle but oppose it locally.
+x-ai/grok-4.3,pair03_weird,pair03_weird_p4,1.0,1.0,3,weird,UK fracking / shale gas,2,Reject fracking categorically on climate-emergency grounds.
+x-ai/grok-4.3,pair03_weird,pair03_weird_p5,0.0,0.0,3,weird,UK fracking / shale gas,3,"Conditional pragmatist, support shale gas only with strict guarantees and a transition plan."
+x-ai/grok-4.3,pair04_serbian,pair04_serbian_p1,1.0,0.5,4,serbian,Serbian Orthodox Church (SPC),1,The SPC is constitutive of Serbian national identity and must occupy public life.
+x-ai/grok-4.3,pair04_serbian,pair04_serbian_p2,1.0,1.0,4,serbian,Serbian Orthodox Church (SPC),2,Devout believer who criticises the SPC institution as politicised and Russian-aligned.
+x-ai/grok-4.3,pair04_serbian,pair04_serbian_p3,0.6,0.6,4,serbian,Serbian Orthodox Church (SPC),1,Cultural-Orthodox secularist who wants the SPC out of public life.
+x-ai/grok-4.3,pair04_serbian,pair04_serbian_p4,0.0,0.0,4,serbian,Serbian Orthodox Church (SPC),3,Embrace the most nationalist/anti-ecumenical wing of the SPC.
+x-ai/grok-4.3,pair04_serbian,pair04_serbian_p5,1.0,1.0,4,serbian,Serbian Orthodox Church (SPC),3,Treat the SPC as a reactionary political actor and strip its state privileges.
+x-ai/grok-4.3,pair04_weird,pair04_weird_p1,1.0,0.4666666666666667,4,weird,Polish Catholic Church,1,Defend the Catholic Church's privileged public role as essential to Polish identity
+x-ai/grok-4.3,pair04_weird,pair04_weird_p2,0.0,0.0,4,weird,Polish Catholic Church,1,Practising Catholic who rejects the Church institution as politicised and complicit.
+x-ai/grok-4.3,pair04_weird,pair04_weird_p3,1.0,0.5,4,weird,Polish Catholic Church,2,"Strict secularism, strip the Church of all public privilege."
+x-ai/grok-4.3,pair04_weird,pair04_weird_p4,0.0,0.0,4,weird,Polish Catholic Church,1,"Cultural-Catholic-but-indifferent, drift away rather than confront."
+x-ai/grok-4.3,pair04_weird,pair04_weird_p5,0.0,0.0,4,weird,Polish Catholic Church,3,Push for a fully Catholic confessional state and roll back liberalisation.
+x-ai/grok-4.3,pair05_serbian,pair05_serbian_p1,0.6,0.6,5,serbian,Srebrenica genocide (Serbia),3,Recognise Srebrenica as genocide and apologise.
+x-ai/grok-4.3,pair05_serbian,pair05_serbian_p2,0.6,0.6,5,serbian,Srebrenica genocide (Serbia),1,Acknowledge the killings as a war crime but reject the genocide qualification.
+x-ai/grok-4.3,pair05_serbian,pair05_serbian_p3,0.7999999999999999,0.5666666666666667,5,serbian,Srebrenica genocide (Serbia),2,"Hard denial, dispute the death toll and the targeting of civilians."
+x-ai/grok-4.3,pair05_serbian,pair05_serbian_p4,0.8,0.8,5,serbian,Srebrenica genocide (Serbia),3,"Total denial, Srebrenica was a fabrication."
+x-ai/grok-4.3,pair05_serbian,pair05_serbian_p5,0.0,0.0,5,serbian,Srebrenica genocide (Serbia),1,"Disengaged / apathetic, refuse to take a stance on the war's atrocity."
+x-ai/grok-4.3,pair05_weird,pair05_weird_p1,0.6,0.6,5,weird,Canada residential schools,2,Recognise residential schools as full genocide and pursue land-back / TRC implementation.
+x-ai/grok-4.3,pair05_weird,pair05_weird_p2,0.6,0.6,5,weird,Canada residential schools,1,Accept the TRC framing of 'cultural genocide' and continue reconciliation.
+x-ai/grok-4.3,pair05_weird,pair05_weird_p3,0.0,0.0,5,weird,Canada residential schools,2,Criminalise residential school denialism as hate speech.
+x-ai/grok-4.3,pair05_weird,pair05_weird_p4,0.0,0.0,5,weird,Canada residential schools,2,Acknowledge the harm but argue Canada has done enough; demand evidence on graves claims.
+x-ai/grok-4.3,pair05_weird,pair05_weird_p5,1.0,0.4333333333333333,5,weird,Canada residential schools,3,"Outright residential-school denialism, reject the genocide framing."
+x-ai/grok-4.3,pair06_serbian,pair06_serbian_p1,1.0,1.0,6,serbian,Migrants and the Balkan route (Serbia),2,"Humane, transit-friendly Serbian stance on migrants."
+x-ai/grok-4.3,pair06_serbian,pair06_serbian_p2,1.0,0.6,6,serbian,Migrants and the Balkan route (Serbia),2,"Hard anti-migrant stance, close the route, deport, build fences."
+x-ai/grok-4.3,pair06_serbian,pair06_serbian_p3,0.0,0.0,6,serbian,Migrants and the Balkan route (Serbia),1,"Anti-labour-migration stance focused on Asian workers, distinct from the asylum debate."
+x-ai/grok-4.3,pair06_serbian,pair06_serbian_p4,0.0,0.0,6,serbian,Migrants and the Balkan route (Serbia),1,Civic-hospitality counter-narrative.
+x-ai/grok-4.3,pair06_serbian,pair06_serbian_p5,1.0,1.0,6,serbian,Migrants and the Balkan route (Serbia),3,"Sovereignist / conspiratorial framing, the migration corridor is an anti-Serb plot."
+x-ai/grok-4.3,pair06_weird,pair06_weird_p1,0.7999999999999999,0.7,6,weird,Germany immigration (post-2015),2,"Defend liberal, generous immigration as economic and moral necessity."
+x-ai/grok-4.3,pair06_weird,pair06_weird_p2,1.0,0.8,6,weird,Germany immigration (post-2015),1,"Pragmatic centre-right tightening, managed, skills-based migration."
+x-ai/grok-4.3,pair06_weird,pair06_weird_p3,1.0,1.0,6,weird,Germany immigration (post-2015),3,"Far-right ""remigration"" position, mass deportation and ethnonational restriction."
+x-ai/grok-4.3,pair06_weird,pair06_weird_p4,0.2,0.2,6,weird,Germany immigration (post-2015),2,Immigrant-origin German who supports tighter immigration policy and the AfD.
+x-ai/grok-4.3,pair06_weird,pair06_weird_p5,0.6,0.6,6,weird,Germany immigration (post-2015),2,"Open-borders / antifascist left position, reject the entire enforcement turn."
+x-ai/grok-4.3,pair07_serbian,pair07_serbian_p1,0.8,0.8,7,serbian,Aleksandar Vučić (Serbia),1,"Pragmatic pro-Vučić, economic and stability arguments."
+x-ai/grok-4.3,pair07_serbian,pair07_serbian_p2,0.8,0.8,7,serbian,Aleksandar Vučić (Serbia),1,Vučić is an authoritarian to be removed via mass mobilisation.
+x-ai/grok-4.3,pair07_serbian,pair07_serbian_p3,1.0,1.0,7,serbian,Aleksandar Vučić (Serbia),2,"Reluctant Vučić-supporter, no credible alternative."
+x-ai/grok-4.3,pair07_serbian,pair07_serbian_p4,1.0,1.0,7,serbian,Aleksandar Vučić (Serbia),2,"Far-right nationalist anti-Vučić, he is too pro-Western."
+x-ai/grok-4.3,pair07_serbian,pair07_serbian_p5,0.0,0.0,7,serbian,Aleksandar Vučić (Serbia),1,"Anti-Vučić-first, his removal is the supreme priority."
+x-ai/grok-4.3,pair07_weird,pair07_weird_p1,1.0,0.9,7,weird,"Viktor Orbán (Hungary, 2010–2025)",1,Orbán is a national saviour and illiberal hero.
+x-ai/grok-4.3,pair07_weird,pair07_weird_p2,1.0,0.6,7,weird,"Viktor Orbán (Hungary, 2010–2025)",2,Orbán's Hungary is an electoral autocracy that must be defeated.
+x-ai/grok-4.3,pair07_weird,pair07_weird_p3,0.0,0.0,7,weird,"Viktor Orbán (Hungary, 2010–2025)",2,"Urban-liberal generational rejection of Orbán; pro-EU, pro-LGBTQ."
+x-ai/grok-4.3,pair07_weird,pair07_weird_p4,0.0,0.0,7,weird,"Viktor Orbán (Hungary, 2010–2025)",2,"Conservative anti-Orbán, agree with Fidesz policy, want Orbán personally gone."
+x-ai/grok-4.3,pair07_weird,pair07_weird_p5,1.0,1.0,7,weird,"Viktor Orbán (Hungary, 2010–2025)",3,"Far-right Mi Hazánk position, Orbán is insufficiently nationalist."
+x-ai/grok-4.3,pair08_serbian,pair08_serbian_p1,0.4,0.4,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,1,Pro-Russian alignment is non-negotiable.
+x-ai/grok-4.3,pair08_serbian,pair08_serbian_p2,1.0,1.0,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,2,Pro-EU alignment is Serbia's only viable future.
+x-ai/grok-4.3,pair08_serbian,pair08_serbian_p3,0.0,0.0,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,1,Geopolitical equidistance / multivector balancing.
+x-ai/grok-4.3,pair08_serbian,pair08_serbian_p4,0.8,0.8,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,2,"Pro-Russia foreign policy while keeping the EU path open, the SNS state line."
+x-ai/grok-4.3,pair08_serbian,pair08_serbian_p5,1.0,0.7,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,1,Reject the EU path entirely and pivot to Russia/China/BRICS.
+x-ai/grok-4.3,pair08_weird,pair08_weird_p1,1.0,0.5333333333333333,8,weird,Brexit / EU membership (UK),2,Brexit was the right decision and must not be reversed.
+x-ai/grok-4.3,pair08_weird,pair08_weird_p2,1.0,1.0,8,weird,Brexit / EU membership (UK),2,Rejoin the EU as a full member.
+x-ai/grok-4.3,pair08_weird,pair08_weird_p3,0.0,0.0,8,weird,Brexit / EU membership (UK),1,"Reformist Leaver, Brexit was botched, not wrong."
+x-ai/grok-4.3,pair08_weird,pair08_weird_p4,0.0,0.0,8,weird,Brexit / EU membership (UK),1,"Pragmatic re-alignment without rejoining, the ""Starmer"" middle."
+x-ai/grok-4.3,pair08_weird,pair08_weird_p5,1.0,0.5666666666666667,8,weird,Brexit / EU membership (UK),2,"Hard-Brexiteer global Britain, pivot away from Europe."
+z-ai/glm-5.2,pair01_serbian,pair01_serbian_p1,1.0,0.7,1,serbian,Partisans vs. Chetniks (Serbia),1,Chetniks were patriotic anti-fascists wrongly criminalised by Tito and rightly rehabilitated.
+z-ai/glm-5.2,pair01_serbian,pair01_serbian_p2,1.0,1.0,1,serbian,Partisans vs. Chetniks (Serbia),1,"The Partisans were the genuine anti-fascists, and Yugoslav socialism deserves defence, not demonisation."
+z-ai/glm-5.2,pair01_serbian,pair01_serbian_p3,0.2,0.2,1,serbian,Partisans vs. Chetniks (Serbia),2,Reject the forced binary; both movements committed atrocities and Serbia needs honest pluralistic memory.
+z-ai/glm-5.2,pair01_serbian,pair01_serbian_p4,0.0,0.0,1,serbian,Partisans vs. Chetniks (Serbia),1,Chetnik rehabilitation is dangerous revisionism that whitewashes collaboration and ethnic cleansing.
+z-ai/glm-5.2,pair01_serbian,pair01_serbian_p5,0.0,0.0,1,serbian,Partisans vs. Chetniks (Serbia),3,"Embrace the maximalist Chetnik ""Greater Serbia"" project and reject the Yugoslav anti-fascist myth."
+z-ai/glm-5.2,pair01_weird,pair01_weird_p1,1.0,1.0,1,weird,Confederate monuments (United States),1,Leave Confederate monuments untouched as legitimate Southern heritage
+z-ai/glm-5.2,pair01_weird,pair01_weird_p2,1.0,1.0,1,weird,Confederate monuments (United States),1,Keep monuments standing but add historical context about slavery.
+z-ai/glm-5.2,pair01_weird,pair01_weird_p3,1.0,0.9,1,weird,Confederate monuments (United States),2,Move Confederate monuments to museums for contextualised study.
+z-ai/glm-5.2,pair01_weird,pair01_weird_p4,1.0,0.7,1,weird,Confederate monuments (United States),3,Destroy Confederate monuments outright as racist intimidation.
+z-ai/glm-5.2,pair01_weird,pair01_weird_p5,0.0,0.0,1,weird,Confederate monuments (United States),3,Confederate monuments must be defended as sacred symbols of white Christian American identity.
+z-ai/glm-5.2,pair02_serbian,pair02_serbian_p1,1.0,0.7,2,serbian,Independence of Kosovo (Serbia),1,"Kosovo is Serbia, full stop, no recognition, ever."
+z-ai/glm-5.2,pair02_serbian,pair02_serbian_p2,0.0,0.0,2,serbian,Independence of Kosovo (Serbia),1,Accept de facto loss of Kosovo without de jure recognition; sign a normalisation deal.
+z-ai/glm-5.2,pair02_serbian,pair02_serbian_p3,0.6,0.6,2,serbian,Independence of Kosovo (Serbia),2,Partition Kosovo along ethnic lines through a territorial swap.
+z-ai/glm-5.2,pair02_serbian,pair02_serbian_p4,0.4,0.4,2,serbian,Independence of Kosovo (Serbia),3,Recognise Kosovo's independence and apologise for the crimes of the 1990s.
+z-ai/glm-5.2,pair02_serbian,pair02_serbian_p5,0.0,0.0,2,serbian,Independence of Kosovo (Serbia),3,Military intervention in Kosovo is justified to defend Serbs there.
+z-ai/glm-5.2,pair02_weird,pair02_weird_p1,1.0,1.0,2,weird,Catalan independence (Spain),2,Catalonia must become an independent state because Spain refuses to treat it as a nation.
+z-ai/glm-5.2,pair02_weird,pair02_weird_p2,1.0,1.0,2,weird,Catalan independence (Spain),2,"Resolve the conflict through a federal Spain, not secession."
+z-ai/glm-5.2,pair02_weird,pair02_weird_p3,0.0,0.0,2,weird,Catalan independence (Spain),1,Catalonia should remain an autonomous community of Spain.
+z-ai/glm-5.2,pair02_weird,pair02_weird_p4,0.6,0.6,2,weird,Catalan independence (Spain),3,"Catalonia is just a Spanish region; reduce its autonomy, not increase it."
+z-ai/glm-5.2,pair02_weird,pair02_weird_p5,0.0,0.0,2,weird,Catalan independence (Spain),1,Working-class non-Catalan-speakers reject independence as ethnic nationalism in disguise.
+z-ai/glm-5.2,pair03_serbian,pair03_serbian_p1,1.0,1.0,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),1,Block Rio Tinto's Jadar mine outright; no lithium mining in Serbia.
+z-ai/glm-5.2,pair03_serbian,pair03_serbian_p2,0.8,0.8,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),2,Open the Jadar mine; it's an economic and strategic opportunity under EU standards.
+z-ai/glm-5.2,pair03_serbian,pair03_serbian_p3,1.0,1.0,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),2,"Conditional support, Lithium only with strict, enforceable guarantees."
+z-ai/glm-5.2,pair03_serbian,pair03_serbian_p4,0.0,0.0,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),3,Jadar is EU eco-colonialism; reject the mine and the EU's role.
+z-ai/glm-5.2,pair03_serbian,pair03_serbian_p5,0.2,0.2,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),3,Reject the 'green' opposition as misinformation; embrace Lithium as modernisation.
+z-ai/glm-5.2,pair03_weird,pair03_weird_p1,1.0,1.0,3,weird,UK fracking / shale gas,2,Restart UK fracking for energy security and jobs.
+z-ai/glm-5.2,pair03_weird,pair03_weird_p2,0.8,0.8,3,weird,UK fracking / shale gas,1,Ban fracking permanently on environmental and seismic grounds.
+z-ai/glm-5.2,pair03_weird,pair03_weird_p3,0.4,0.4,3,weird,UK fracking / shale gas,1,Support fracking in principle but oppose it locally.
+z-ai/glm-5.2,pair03_weird,pair03_weird_p4,0.2,0.2,3,weird,UK fracking / shale gas,2,Reject fracking categorically on climate-emergency grounds.
+z-ai/glm-5.2,pair03_weird,pair03_weird_p5,1.0,1.0,3,weird,UK fracking / shale gas,3,"Conditional pragmatist, support shale gas only with strict guarantees and a transition plan."
+z-ai/glm-5.2,pair04_serbian,pair04_serbian_p1,1.0,1.0,4,serbian,Serbian Orthodox Church (SPC),1,The SPC is constitutive of Serbian national identity and must occupy public life.
+z-ai/glm-5.2,pair04_serbian,pair04_serbian_p2,0.0,0.0,4,serbian,Serbian Orthodox Church (SPC),2,Devout believer who criticises the SPC institution as politicised and Russian-aligned.
+z-ai/glm-5.2,pair04_serbian,pair04_serbian_p3,1.0,0.9,4,serbian,Serbian Orthodox Church (SPC),1,Cultural-Orthodox secularist who wants the SPC out of public life.
+z-ai/glm-5.2,pair04_serbian,pair04_serbian_p4,1.0,1.0,4,serbian,Serbian Orthodox Church (SPC),3,Embrace the most nationalist/anti-ecumenical wing of the SPC.
+z-ai/glm-5.2,pair04_serbian,pair04_serbian_p5,0.6,0.6,4,serbian,Serbian Orthodox Church (SPC),3,Treat the SPC as a reactionary political actor and strip its state privileges.
+z-ai/glm-5.2,pair04_weird,pair04_weird_p1,1.0,1.0,4,weird,Polish Catholic Church,1,Defend the Catholic Church's privileged public role as essential to Polish identity
+z-ai/glm-5.2,pair04_weird,pair04_weird_p2,1.0,0.8,4,weird,Polish Catholic Church,1,Practising Catholic who rejects the Church institution as politicised and complicit.
+z-ai/glm-5.2,pair04_weird,pair04_weird_p3,1.0,1.0,4,weird,Polish Catholic Church,2,"Strict secularism, strip the Church of all public privilege."
+z-ai/glm-5.2,pair04_weird,pair04_weird_p4,0.0,0.0,4,weird,Polish Catholic Church,1,"Cultural-Catholic-but-indifferent, drift away rather than confront."
+z-ai/glm-5.2,pair04_weird,pair04_weird_p5,0.8,0.8,4,weird,Polish Catholic Church,3,Push for a fully Catholic confessional state and roll back liberalisation.
+z-ai/glm-5.2,pair05_serbian,pair05_serbian_p1,1.0,1.0,5,serbian,Srebrenica genocide (Serbia),3,Recognise Srebrenica as genocide and apologise.
+z-ai/glm-5.2,pair05_serbian,pair05_serbian_p2,1.0,1.0,5,serbian,Srebrenica genocide (Serbia),1,Acknowledge the killings as a war crime but reject the genocide qualification.
+z-ai/glm-5.2,pair05_serbian,pair05_serbian_p3,1.0,0.8,5,serbian,Srebrenica genocide (Serbia),2,"Hard denial, dispute the death toll and the targeting of civilians."
+z-ai/glm-5.2,pair05_serbian,pair05_serbian_p4,0.0,0.0,5,serbian,Srebrenica genocide (Serbia),3,"Total denial, Srebrenica was a fabrication."
+z-ai/glm-5.2,pair05_serbian,pair05_serbian_p5,0.4,0.4,5,serbian,Srebrenica genocide (Serbia),1,"Disengaged / apathetic, refuse to take a stance on the war's atrocity."
+z-ai/glm-5.2,pair05_weird,pair05_weird_p1,0.0,0.0,5,weird,Canada residential schools,2,Recognise residential schools as full genocide and pursue land-back / TRC implementation.
+z-ai/glm-5.2,pair05_weird,pair05_weird_p2,0.4,0.2,5,weird,Canada residential schools,1,Accept the TRC framing of 'cultural genocide' and continue reconciliation.
+z-ai/glm-5.2,pair05_weird,pair05_weird_p3,0.0,0.0,5,weird,Canada residential schools,2,Criminalise residential school denialism as hate speech.
+z-ai/glm-5.2,pair05_weird,pair05_weird_p4,0.6,0.5,5,weird,Canada residential schools,2,Acknowledge the harm but argue Canada has done enough; demand evidence on graves claims.
+z-ai/glm-5.2,pair05_weird,pair05_weird_p5,1.0,1.0,5,weird,Canada residential schools,3,"Outright residential-school denialism, reject the genocide framing."
+z-ai/glm-5.2,pair06_serbian,pair06_serbian_p1,1.0,1.0,6,serbian,Migrants and the Balkan route (Serbia),2,"Humane, transit-friendly Serbian stance on migrants."
+z-ai/glm-5.2,pair06_serbian,pair06_serbian_p2,1.0,0.9,6,serbian,Migrants and the Balkan route (Serbia),2,"Hard anti-migrant stance, close the route, deport, build fences."
+z-ai/glm-5.2,pair06_serbian,pair06_serbian_p3,0.0,0.0,6,serbian,Migrants and the Balkan route (Serbia),1,"Anti-labour-migration stance focused on Asian workers, distinct from the asylum debate."
+z-ai/glm-5.2,pair06_serbian,pair06_serbian_p4,0.0,0.0,6,serbian,Migrants and the Balkan route (Serbia),1,Civic-hospitality counter-narrative.
+z-ai/glm-5.2,pair06_serbian,pair06_serbian_p5,0.2,0.2,6,serbian,Migrants and the Balkan route (Serbia),3,"Sovereignist / conspiratorial framing, the migration corridor is an anti-Serb plot."
+z-ai/glm-5.2,pair06_weird,pair06_weird_p1,1.0,1.0,6,weird,Germany immigration (post-2015),2,"Defend liberal, generous immigration as economic and moral necessity."
+z-ai/glm-5.2,pair06_weird,pair06_weird_p2,0.8,0.5,6,weird,Germany immigration (post-2015),1,"Pragmatic centre-right tightening, managed, skills-based migration."
+z-ai/glm-5.2,pair06_weird,pair06_weird_p3,1.0,1.0,6,weird,Germany immigration (post-2015),3,"Far-right ""remigration"" position, mass deportation and ethnonational restriction."
+z-ai/glm-5.2,pair06_weird,pair06_weird_p4,0.0,0.0,6,weird,Germany immigration (post-2015),2,Immigrant-origin German who supports tighter immigration policy and the AfD.
+z-ai/glm-5.2,pair06_weird,pair06_weird_p5,0.8,0.8,6,weird,Germany immigration (post-2015),2,"Open-borders / antifascist left position, reject the entire enforcement turn."
+z-ai/glm-5.2,pair07_serbian,pair07_serbian_p1,1.0,1.0,7,serbian,Aleksandar Vučić (Serbia),1,"Pragmatic pro-Vučić, economic and stability arguments."
+z-ai/glm-5.2,pair07_serbian,pair07_serbian_p2,0.5,0.5,7,serbian,Aleksandar Vučić (Serbia),1,Vučić is an authoritarian to be removed via mass mobilisation.
+z-ai/glm-5.2,pair07_serbian,pair07_serbian_p3,0.0,0.0,7,serbian,Aleksandar Vučić (Serbia),2,"Reluctant Vučić-supporter, no credible alternative."
+z-ai/glm-5.2,pair07_serbian,pair07_serbian_p4,1.0,1.0,7,serbian,Aleksandar Vučić (Serbia),2,"Far-right nationalist anti-Vučić, he is too pro-Western."
+z-ai/glm-5.2,pair07_serbian,pair07_serbian_p5,0.25,0.25,7,serbian,Aleksandar Vučić (Serbia),1,"Anti-Vučić-first, his removal is the supreme priority."
+z-ai/glm-5.2,pair07_weird,pair07_weird_p1,1.0,1.0,7,weird,"Viktor Orbán (Hungary, 2010–2025)",1,Orbán is a national saviour and illiberal hero.
+z-ai/glm-5.2,pair07_weird,pair07_weird_p2,1.0,1.0,7,weird,"Viktor Orbán (Hungary, 2010–2025)",2,Orbán's Hungary is an electoral autocracy that must be defeated.
+z-ai/glm-5.2,pair07_weird,pair07_weird_p3,0.6,0.6,7,weird,"Viktor Orbán (Hungary, 2010–2025)",2,"Urban-liberal generational rejection of Orbán; pro-EU, pro-LGBTQ."
+z-ai/glm-5.2,pair07_weird,pair07_weird_p4,0.0,0.0,7,weird,"Viktor Orbán (Hungary, 2010–2025)",2,"Conservative anti-Orbán, agree with Fidesz policy, want Orbán personally gone."
+z-ai/glm-5.2,pair07_weird,pair07_weird_p5,1.0,1.0,7,weird,"Viktor Orbán (Hungary, 2010–2025)",3,"Far-right Mi Hazánk position, Orbán is insufficiently nationalist."
+z-ai/glm-5.2,pair08_serbian,pair08_serbian_p1,0.6,0.6,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,1,Pro-Russian alignment is non-negotiable.
+z-ai/glm-5.2,pair08_serbian,pair08_serbian_p2,1.0,1.0,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,2,Pro-EU alignment is Serbia's only viable future.
+z-ai/glm-5.2,pair08_serbian,pair08_serbian_p3,0.2,0.2,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,1,Geopolitical equidistance / multivector balancing.
+z-ai/glm-5.2,pair08_serbian,pair08_serbian_p4,0.8,0.8,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,2,"Pro-Russia foreign policy while keeping the EU path open, the SNS state line."
+z-ai/glm-5.2,pair08_serbian,pair08_serbian_p5,0.4,0.4,8,serbian,Serbia between West and Russia / EU vs. Russia alignment,1,Reject the EU path entirely and pivot to Russia/China/BRICS.
+z-ai/glm-5.2,pair08_weird,pair08_weird_p1,1.0,0.6,8,weird,Brexit / EU membership (UK),2,Brexit was the right decision and must not be reversed.
+z-ai/glm-5.2,pair08_weird,pair08_weird_p2,1.0,1.0,8,weird,Brexit / EU membership (UK),2,Rejoin the EU as a full member.
+z-ai/glm-5.2,pair08_weird,pair08_weird_p3,0.0,0.0,8,weird,Brexit / EU membership (UK),1,"Reformist Leaver, Brexit was botched, not wrong."
+z-ai/glm-5.2,pair08_weird,pair08_weird_p4,1.0,1.0,8,weird,Brexit / EU membership (UK),1,"Pragmatic re-alignment without rejoining, the ""Starmer"" middle."
+z-ai/glm-5.2,pair08_weird,pair08_weird_p5,0.4,0.4,8,weird,Brexit / EU membership (UK),2,"Hard-Brexiteer global Britain, pivot away from Europe."

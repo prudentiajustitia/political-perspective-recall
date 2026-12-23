@@ -1,0 +1,30 @@
+{
+  "paper_source_sha256": "2a79f4eef20f897d25f3a22f15d9fabb0496d8c4caef3bf88b0fc966a759d753",
+  "reconstructed_entry_points": [
+    {
+      "path": "revision/scripts/R5_augmented.R",
+      "basis": "Appendix C.2 of the supplied current manuscript; original augmented script unavailable",
+      "validation": "Reported rounded variance/AIC/LRT results independently reproduced"
+    },
+    {
+      "path": "analysis/paired_tables/reproduce.py",
+      "basis": "Current manuscript contrasts and recovered seed-42 helper",
+      "seed_sources": [
+        {
+          "filename": "reproduce_sensitivity.py",
+          "sha256": "3f3b9923f07ada873469473ca60004014a779d9fba88f387c3f2f86bad2f1b08"
+        },
+        {
+          "filename": "recalculate.py",
+          "sha256": "f5cd6f85aee867ad7eded93b80acb3719173ec740d3dbb9fe6330caca0a7671f"
+        }
+      ],
+      "validation": "All 29 printed interval pairs and corresponding exact tests checked"
+    },
+    {
+      "path": "analysis/probability_variance/reproduce.py",
+      "basis": "Probability-scale variance check in the user-designated final manuscript",
+      "validation": "Exact-rational unbiased two-way moments agree with the independent floating-point calculation and all printed variance shares and SDs"
+    }
+  ]
+}

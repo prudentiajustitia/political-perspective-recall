@@ -1,0 +1,5 @@
+marginal 1000 reps; mean q (share of human 'other' matches on covered refs) = 0.395
+panel     recall 0.596 W 0.590 S 0.602 gap -1.2  unmatched 31.4 dup 8.9
+human-like recall 0.638 [0.615,0.660] W 0.634 S 0.642 gap -0.8  unmatched 16.2 dup 20.0
+gap shift +0.4 [-3.7, +4.6]
+Saved replication artifacts; avoid fallback draws: 0

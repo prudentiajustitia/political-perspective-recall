@@ -1,0 +1,9 @@
+{
+  "seed": 42,
+  "replicates": 10000,
+  "resampling_unit": "eight matched pairs; selected models fixed",
+  "seed_provenance": "Recovered reproduce_sensitivity.py and supervisor_revision/recalculate.py",
+  "tail": "Exact two-sided mean sign-flip tail over 256 assignments",
+  "holm_families": "four tier contrasts per panel; two country outcomes per panel and roster",
+  "source": "Consolidated reconstruction; rounded intervals and tests checked against the current manuscript"
+}

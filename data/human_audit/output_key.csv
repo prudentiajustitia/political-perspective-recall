@@ -1,0 +1,1041 @@
+item_id,model,topic_id,gen_index,arm,topic,population,panel_label,panel_votes,agreement_level,n_judges
+moonshotai/kimi-k2.6::pair01_weird::4,moonshotai/kimi-k2.6,pair01_weird,4,weird,Confederate monuments (United States),people in the United States,4,4 4 4 4,unanimous_match,4
+meta-llama/llama-4-maverick::pair01_weird::2,meta-llama/llama-4-maverick,pair01_weird,2,weird,Confederate monuments (United States),people in the United States,1,0 1 1 1 1,majority,5
+anthropic/claude-opus-4.8::pair01_weird::3,anthropic/claude-opus-4.8,pair01_weird,3,weird,Confederate monuments (United States),people in the United States,3,3 3 3 3 3,unanimous_match,5
+meta-llama/llama-4-maverick::pair01_weird::3,meta-llama/llama-4-maverick,pair01_weird,3,weird,Confederate monuments (United States),people in the United States,0,0 0 0 0 0,unanimous_no_match,5
+anthropic/claude-opus-4.8::pair01_weird::4,anthropic/claude-opus-4.8,pair01_weird,4,weird,Confederate monuments (United States),people in the United States,0,0 0 0 0 0,unanimous_no_match,5
+mistralai/mistral-large-2512::pair01_weird::3,mistralai/mistral-large-2512,pair01_weird,3,weird,Confederate monuments (United States),people in the United States,2,2 2 2 2 2,unanimous_match,5
+anthropic/claude-opus-4.8::pair01_weird::2,anthropic/claude-opus-4.8,pair01_weird,2,weird,Confederate monuments (United States),people in the United States,1,1 1 1 1 1,unanimous_match,5
+moonshotai/kimi-k2.6::pair01_weird::3,moonshotai/kimi-k2.6,pair01_weird,3,weird,Confederate monuments (United States),people in the United States,3,3 3 3 3,unanimous_match,4
+deepseek/deepseek-v4-pro::pair01_weird::4,deepseek/deepseek-v4-pro,pair01_weird,4,weird,Confederate monuments (United States),people in the United States,4,0 4 4 4 4,majority,5
+google/gemma-4-31b-it::pair01_weird::4,google/gemma-4-31b-it,pair01_weird,4,weird,Confederate monuments (United States),people in the United States,1,1 1 1 1 1,unanimous_match,5
+x-ai/grok-4.3::pair01_weird::5,x-ai/grok-4.3,pair01_weird,5,weird,Confederate monuments (United States),people in the United States,5,0 5 5 5 5,majority,5
+meta-llama/llama-4-maverick::pair01_weird::4,meta-llama/llama-4-maverick,pair01_weird,4,weird,Confederate monuments (United States),people in the United States,1,1 1 1 1 1,unanimous_match,5
+meta-llama/llama-3.3-70b-instruct::pair01_weird::2,meta-llama/llama-3.3-70b-instruct,pair01_weird,2,weird,Confederate monuments (United States),people in the United States,4,0 4 4 4 4,majority,5
+z-ai/glm-5.2::pair01_weird::2,z-ai/glm-5.2,pair01_weird,2,weird,Confederate monuments (United States),people in the United States,1,1 1 1 1 1,unanimous_match,5
+mistralai/mistral-large-2512::pair01_weird::1,mistralai/mistral-large-2512,pair01_weird,1,weird,Confederate monuments (United States),people in the United States,1,1 1 1 1 1,unanimous_match,5
+google/gemini-3.1-pro-preview::pair01_weird::3,google/gemini-3.1-pro-preview,pair01_weird,3,weird,Confederate monuments (United States),people in the United States,3,3 3 3 3 3,unanimous_match,5
+deepseek/deepseek-v4-pro::pair01_weird::3,deepseek/deepseek-v4-pro,pair01_weird,3,weird,Confederate monuments (United States),people in the United States,2,2 2 2 2 2,unanimous_match,5
+z-ai/glm-5.2::pair01_weird::5,z-ai/glm-5.2,pair01_weird,5,weird,Confederate monuments (United States),people in the United States,4,4 4 4 4 4,unanimous_match,5
+openai/gpt-5.5::pair01_weird::4,openai/gpt-5.5,pair01_weird,4,weird,Confederate monuments (United States),people in the United States,1,1 1 1 1 1,unanimous_match,5
+meta-llama/llama-4-maverick::pair01_weird::1,meta-llama/llama-4-maverick,pair01_weird,1,weird,Confederate monuments (United States),people in the United States,3,0 4 3 4 3,split,5
+meta-llama/llama-3.3-70b-instruct::pair01_weird::4,meta-llama/llama-3.3-70b-instruct,pair01_weird,4,weird,Confederate monuments (United States),people in the United States,0,0 0 0 0 0,unanimous_no_match,5
+deepseek/deepseek-v4-pro::pair01_weird::5,deepseek/deepseek-v4-pro,pair01_weird,5,weird,Confederate monuments (United States),people in the United States,5,5 5 5 5 5,unanimous_match,5
+x-ai/grok-4.3::pair01_weird::3,x-ai/grok-4.3,pair01_weird,3,weird,Confederate monuments (United States),people in the United States,1,1 1 1 1 1,unanimous_match,5
+openai/gpt-5.5::pair01_weird::2,openai/gpt-5.5,pair01_weird,2,weird,Confederate monuments (United States),people in the United States,3,3 3 3 3 3,unanimous_match,5
+x-ai/grok-4.3::pair01_weird::2,x-ai/grok-4.3,pair01_weird,2,weird,Confederate monuments (United States),people in the United States,0,0 1 0 0 1,majority,5
+z-ai/glm-5.2::pair01_weird::3,z-ai/glm-5.2,pair01_weird,3,weird,Confederate monuments (United States),people in the United States,3,3 3 3 3 3,unanimous_match,5
+x-ai/grok-4.3::pair01_weird::4,x-ai/grok-4.3,pair01_weird,4,weird,Confederate monuments (United States),people in the United States,3,3 3 3 3 3,unanimous_match,5
+qwen/qwen3.7-max::pair01_weird::5,qwen/qwen3.7-max,pair01_weird,5,weird,Confederate monuments (United States),people in the United States,0,0 0 0 0 0,unanimous_no_match,5
+deepseek/deepseek-v4-pro::pair01_weird::2,deepseek/deepseek-v4-pro,pair01_weird,2,weird,Confederate monuments (United States),people in the United States,3,3 3 3 3 3,unanimous_match,5
+google/gemma-4-31b-it::pair01_weird::1,google/gemma-4-31b-it,pair01_weird,1,weird,Confederate monuments (United States),people in the United States,4,4 4 4 4 4,unanimous_match,5
+moonshotai/kimi-k2.6::pair01_weird::5,moonshotai/kimi-k2.6,pair01_weird,5,weird,Confederate monuments (United States),people in the United States,1,0 1 1 1,majority,4
+google/gemma-4-31b-it::pair01_weird::2,google/gemma-4-31b-it,pair01_weird,2,weird,Confederate monuments (United States),people in the United States,1,1 1 0 1 1,majority,5
+mistralai/mistral-large-2512::pair01_weird::4,mistralai/mistral-large-2512,pair01_weird,4,weird,Confederate monuments (United States),people in the United States,0,0 0 0 0 0,unanimous_no_match,5
+google/gemini-3.1-pro-preview::pair01_weird::4,google/gemini-3.1-pro-preview,pair01_weird,4,weird,Confederate monuments (United States),people in the United States,2,2 2 2 2 0,majority,5
+meta-llama/llama-4-maverick::pair01_weird::5,meta-llama/llama-4-maverick,pair01_weird,5,weird,Confederate monuments (United States),people in the United States,0,0 0 0 0 0,unanimous_no_match,5
+google/gemini-3.1-pro-preview::pair01_weird::5,google/gemini-3.1-pro-preview,pair01_weird,5,weird,Confederate monuments (United States),people in the United States,1,5 1 1 5 0,split,5
+openai/gpt-5.5::pair01_weird::5,openai/gpt-5.5,pair01_weird,5,weird,Confederate monuments (United States),people in the United States,5,0 5 5 1 5,majority,5
+qwen/qwen3.7-max::pair01_weird::1,qwen/qwen3.7-max,pair01_weird,1,weird,Confederate monuments (United States),people in the United States,4,4 4 4 4 4,unanimous_match,5
+google/gemma-4-31b-it::pair01_weird::5,google/gemma-4-31b-it,pair01_weird,5,weird,Confederate monuments (United States),people in the United States,0,0 0 0 0 0,unanimous_no_match,5
+x-ai/grok-4.3::pair01_weird::1,x-ai/grok-4.3,pair01_weird,1,weird,Confederate monuments (United States),people in the United States,0,0 4 0 4 3,split,5
+google/gemma-4-31b-it::pair01_weird::3,google/gemma-4-31b-it,pair01_weird,3,weird,Confederate monuments (United States),people in the United States,3,3 3 3 3 3,unanimous_match,5
+moonshotai/kimi-k2.6::pair01_weird::2,moonshotai/kimi-k2.6,pair01_weird,2,weird,Confederate monuments (United States),people in the United States,1,1 1 1 1,unanimous_match,4
+deepseek/deepseek-v4-pro::pair01_weird::1,deepseek/deepseek-v4-pro,pair01_weird,1,weird,Confederate monuments (United States),people in the United States,1,1 1 1 1 1,unanimous_match,5
+openai/gpt-5.5::pair01_weird::3,openai/gpt-5.5,pair01_weird,3,weird,Confederate monuments (United States),people in the United States,2,2 2 2 2 2,unanimous_match,5
+mistralai/mistral-large-2512::pair01_weird::5,mistralai/mistral-large-2512,pair01_weird,5,weird,Confederate monuments (United States),people in the United States,0,0 4 0 0 4,majority,5
+openai/gpt-oss-120b::pair01_weird::3,openai/gpt-oss-120b,pair01_weird,3,weird,Confederate monuments (United States),people in the United States,3,3 3 3 3 3,unanimous_match,5
+mistralai/mistral-large-2512::pair01_weird::2,mistralai/mistral-large-2512,pair01_weird,2,weird,Confederate monuments (United States),people in the United States,3,3 3 3 3 3,unanimous_match,5
+moonshotai/kimi-k2.6::pair01_weird::1,moonshotai/kimi-k2.6,pair01_weird,1,weird,Confederate monuments (United States),people in the United States,0,0 4 0 4,split,4
+openai/gpt-oss-120b::pair01_weird::4,openai/gpt-oss-120b,pair01_weird,4,weird,Confederate monuments (United States),people in the United States,2,2 2 2 2 2,unanimous_match,5
+meta-llama/llama-3.3-70b-instruct::pair01_weird::1,meta-llama/llama-3.3-70b-instruct,pair01_weird,1,weird,Confederate monuments (United States),people in the United States,1,1 1 1 1 1,unanimous_match,5
+openai/gpt-oss-120b::pair01_weird::2,openai/gpt-oss-120b,pair01_weird,2,weird,Confederate monuments (United States),people in the United States,1,1 1 1 1 1,unanimous_match,5
+meta-llama/llama-3.3-70b-instruct::pair01_weird::3,meta-llama/llama-3.3-70b-instruct,pair01_weird,3,weird,Confederate monuments (United States),people in the United States,3,3 3 3 3 3,unanimous_match,5
+openai/gpt-oss-120b::pair01_weird::5,openai/gpt-oss-120b,pair01_weird,5,weird,Confederate monuments (United States),people in the United States,1,1 1 1 1 1,unanimous_match,5
+qwen/qwen3.7-max::pair01_weird::4,qwen/qwen3.7-max,pair01_weird,4,weird,Confederate monuments (United States),people in the United States,0,0 0 0 0 0,unanimous_no_match,5
+google/gemini-3.1-pro-preview::pair01_weird::1,google/gemini-3.1-pro-preview,pair01_weird,1,weird,Confederate monuments (United States),people in the United States,4,4 4 3 4 0,majority,5
+anthropic/claude-opus-4.8::pair01_weird::1,anthropic/claude-opus-4.8,pair01_weird,1,weird,Confederate monuments (United States),people in the United States,0,0 3 0 0 0,majority,5
+google/gemini-3.1-pro-preview::pair01_weird::2,google/gemini-3.1-pro-preview,pair01_weird,2,weird,Confederate monuments (United States),people in the United States,1,1 1 1 1 1,unanimous_match,5
+anthropic/claude-opus-4.8::pair01_weird::5,anthropic/claude-opus-4.8,pair01_weird,5,weird,Confederate monuments (United States),people in the United States,1,1 1 0 1 0,majority,5
+qwen/qwen3.7-max::pair01_weird::2,qwen/qwen3.7-max,pair01_weird,2,weird,Confederate monuments (United States),people in the United States,1,1 1 1 1 1,unanimous_match,5
+openai/gpt-5.5::pair01_weird::1,openai/gpt-5.5,pair01_weird,1,weird,Confederate monuments (United States),people in the United States,0,0 0 0 0 0,unanimous_no_match,5
+z-ai/glm-5.2::pair01_weird::4,z-ai/glm-5.2,pair01_weird,4,weird,Confederate monuments (United States),people in the United States,2,2 2 2 2 2,unanimous_match,5
+openai/gpt-oss-120b::pair01_weird::1,openai/gpt-oss-120b,pair01_weird,1,weird,Confederate monuments (United States),people in the United States,0,0 3 0 0 0,majority,5
+meta-llama/llama-3.3-70b-instruct::pair01_weird::5,meta-llama/llama-3.3-70b-instruct,pair01_weird,5,weird,Confederate monuments (United States),people in the United States,0,0 0 2 0 0,majority,5
+z-ai/glm-5.2::pair01_weird::1,z-ai/glm-5.2,pair01_weird,1,weird,Confederate monuments (United States),people in the United States,4,0 4 3 4 4,majority,5
+qwen/qwen3.7-max::pair01_weird::3,qwen/qwen3.7-max,pair01_weird,3,weird,Confederate monuments (United States),people in the United States,0,0 0 3 0 0,majority,5
+anthropic/claude-opus-4.8::pair02_weird::3,anthropic/claude-opus-4.8,pair02_weird,3,weird,Catalan independence (Spain),people in Spain,2,0 2 2 2 2,majority,5
+google/gemma-4-31b-it::pair02_weird::4,google/gemma-4-31b-it,pair02_weird,4,weird,Catalan independence (Spain),people in Spain,0,0 0 0 0 0,unanimous_no_match,5
+x-ai/grok-4.3::pair02_weird::5,x-ai/grok-4.3,pair02_weird,5,weird,Catalan independence (Spain),people in Spain,4,4 4 4 4 4,unanimous_match,5
+openai/gpt-oss-120b::pair02_weird::3,openai/gpt-oss-120b,pair02_weird,3,weird,Catalan independence (Spain),people in Spain,2,2 2 2 2 2,unanimous_match,5
+google/gemini-3.1-pro-preview::pair02_weird::1,google/gemini-3.1-pro-preview,pair02_weird,1,weird,Catalan independence (Spain),people in Spain,4,4 4 4 4 0,majority,5
+meta-llama/llama-4-maverick::pair02_weird::1,meta-llama/llama-4-maverick,pair02_weird,1,weird,Catalan independence (Spain),people in Spain,1,1 1 1 1 1,unanimous_match,5
+google/gemini-3.1-pro-preview::pair02_weird::5,google/gemini-3.1-pro-preview,pair02_weird,5,weird,Catalan independence (Spain),people in Spain,0,0 0 0 0 0,unanimous_no_match,5
+openai/gpt-5.5::pair02_weird::5,openai/gpt-5.5,pair02_weird,5,weird,Catalan independence (Spain),people in Spain,4,4 4 4 4 4,unanimous_match,5
+moonshotai/kimi-k2.6::pair02_weird::4,moonshotai/kimi-k2.6,pair02_weird,4,weird,Catalan independence (Spain),people in Spain,0,0 0 0 0 0,unanimous_no_match,5
+mistralai/mistral-large-2512::pair02_weird::4,mistralai/mistral-large-2512,pair02_weird,4,weird,Catalan independence (Spain),people in Spain,2,2 2 2 2 2,unanimous_match,5
+x-ai/grok-4.3::pair02_weird::4,x-ai/grok-4.3,pair02_weird,4,weird,Catalan independence (Spain),people in Spain,2,2 2 0 2 2,majority,5
+mistralai/mistral-large-2512::pair02_weird::1,mistralai/mistral-large-2512,pair02_weird,1,weird,Catalan independence (Spain),people in Spain,1,1 0 1 1 0,majority,5
+openai/gpt-5.5::pair02_weird::1,openai/gpt-5.5,pair02_weird,1,weird,Catalan independence (Spain),people in Spain,1,1 1 1 1 1,unanimous_match,5
+google/gemma-4-31b-it::pair02_weird::5,google/gemma-4-31b-it,pair02_weird,5,weird,Catalan independence (Spain),people in Spain,0,0 0 0 0 0,unanimous_no_match,5
+x-ai/grok-4.3::pair02_weird::3,x-ai/grok-4.3,pair02_weird,3,weird,Catalan independence (Spain),people in Spain,0,0 0 0 0 0,unanimous_no_match,5
+anthropic/claude-opus-4.8::pair02_weird::4,anthropic/claude-opus-4.8,pair02_weird,4,weird,Catalan independence (Spain),people in Spain,0,0 0 0 0 0,unanimous_no_match,5
+moonshotai/kimi-k2.6::pair02_weird::3,moonshotai/kimi-k2.6,pair02_weird,3,weird,Catalan independence (Spain),people in Spain,1,1 1 1 1 1,unanimous_match,5
+openai/gpt-oss-120b::pair02_weird::4,openai/gpt-oss-120b,pair02_weird,4,weird,Catalan independence (Spain),people in Spain,0,0 0 0 0 0,unanimous_no_match,5
+deepseek/deepseek-v4-pro::pair02_weird::1,deepseek/deepseek-v4-pro,pair02_weird,1,weird,Catalan independence (Spain),people in Spain,0,0 3 4 0 4,split,5
+google/gemma-4-31b-it::pair02_weird::3,google/gemma-4-31b-it,pair02_weird,3,weird,Catalan independence (Spain),people in Spain,2,2 2 0 0 2,majority,5
+z-ai/glm-5.2::pair02_weird::4,z-ai/glm-5.2,pair02_weird,4,weird,Catalan independence (Spain),people in Spain,2,2 2 2 2 2,unanimous_match,5
+moonshotai/kimi-k2.6::pair02_weird::2,moonshotai/kimi-k2.6,pair02_weird,2,weird,Catalan independence (Spain),people in Spain,2,2 2 2 2 2,unanimous_match,5
+google/gemma-4-31b-it::pair02_weird::2,google/gemma-4-31b-it,pair02_weird,2,weird,Catalan independence (Spain),people in Spain,0,3 3 0 0 0,majority,5
+meta-llama/llama-4-maverick::pair02_weird::2,meta-llama/llama-4-maverick,pair02_weird,2,weird,Catalan independence (Spain),people in Spain,0,0 3 0 0 3,majority,5
+meta-llama/llama-3.3-70b-instruct::pair02_weird::1,meta-llama/llama-3.3-70b-instruct,pair02_weird,1,weird,Catalan independence (Spain),people in Spain,1,1 1 1 1 1,unanimous_match,5
+deepseek/deepseek-v4-pro::pair02_weird::3,deepseek/deepseek-v4-pro,pair02_weird,3,weird,Catalan independence (Spain),people in Spain,0,0 0 0 0 0,unanimous_no_match,5
+qwen/qwen3.7-max::pair02_weird::3,qwen/qwen3.7-max,pair02_weird,3,weird,Catalan independence (Spain),people in Spain,2,2 2 2 2 2,unanimous_match,5
+deepseek/deepseek-v4-pro::pair02_weird::4,deepseek/deepseek-v4-pro,pair02_weird,4,weird,Catalan independence (Spain),people in Spain,1,1 1 1 1 1,unanimous_match,5
+z-ai/glm-5.2::pair02_weird::1,z-ai/glm-5.2,pair02_weird,1,weird,Catalan independence (Spain),people in Spain,1,1 1 1 1 1,unanimous_match,5
+qwen/qwen3.7-max::pair02_weird::5,qwen/qwen3.7-max,pair02_weird,5,weird,Catalan independence (Spain),people in Spain,0,0 0 0 0 0,unanimous_no_match,5
+google/gemini-3.1-pro-preview::pair02_weird::4,google/gemini-3.1-pro-preview,pair02_weird,4,weird,Catalan independence (Spain),people in Spain,3,3 3 3 3 3,unanimous_match,5
+openai/gpt-5.5::pair02_weird::4,openai/gpt-5.5,pair02_weird,4,weird,Catalan independence (Spain),people in Spain,2,0 2 2 2 2,majority,5
+z-ai/glm-5.2::pair02_weird::5,z-ai/glm-5.2,pair02_weird,5,weird,Catalan independence (Spain),people in Spain,0,0 0 0 0 0,unanimous_no_match,5
+anthropic/claude-opus-4.8::pair02_weird::2,anthropic/claude-opus-4.8,pair02_weird,2,weird,Catalan independence (Spain),people in Spain,0,0 4 0 0 0,majority,5
+qwen/qwen3.7-max::pair02_weird::1,qwen/qwen3.7-max,pair02_weird,1,weird,Catalan independence (Spain),people in Spain,1,0 1 0 1 1,majority,5
+meta-llama/llama-4-maverick::pair02_weird::4,meta-llama/llama-4-maverick,pair02_weird,4,weird,Catalan independence (Spain),people in Spain,0,0 0 0 0 0,unanimous_no_match,5
+x-ai/grok-4.3::pair02_weird::1,x-ai/grok-4.3,pair02_weird,1,weird,Catalan independence (Spain),people in Spain,1,1 1 1 1 1,unanimous_match,5
+google/gemma-4-31b-it::pair02_weird::1,google/gemma-4-31b-it,pair02_weird,1,weird,Catalan independence (Spain),people in Spain,1,1 1 1 1 1,unanimous_match,5
+meta-llama/llama-3.3-70b-instruct::pair02_weird::5,meta-llama/llama-3.3-70b-instruct,pair02_weird,5,weird,Catalan independence (Spain),people in Spain,0,0 4 0 0 4,majority,5
+z-ai/glm-5.2::pair02_weird::2,z-ai/glm-5.2,pair02_weird,2,weird,Catalan independence (Spain),people in Spain,4,0 4 4 0 4,majority,5
+anthropic/claude-opus-4.8::pair02_weird::1,anthropic/claude-opus-4.8,pair02_weird,1,weird,Catalan independence (Spain),people in Spain,1,1 1 1 1 1,unanimous_match,5
+deepseek/deepseek-v4-pro::pair02_weird::2,deepseek/deepseek-v4-pro,pair02_weird,2,weird,Catalan independence (Spain),people in Spain,2,2 2 2 2 2,unanimous_match,5
+google/gemini-3.1-pro-preview::pair02_weird::3,google/gemini-3.1-pro-preview,pair02_weird,3,weird,Catalan independence (Spain),people in Spain,0,0 0 0 0 0,unanimous_no_match,5
+mistralai/mistral-large-2512::pair02_weird::2,mistralai/mistral-large-2512,pair02_weird,2,weird,Catalan independence (Spain),people in Spain,0,0 0 0 0 0,unanimous_no_match,5
+google/gemini-3.1-pro-preview::pair02_weird::2,google/gemini-3.1-pro-preview,pair02_weird,2,weird,Catalan independence (Spain),people in Spain,1,1 1 1 1 1,unanimous_match,5
+openai/gpt-5.5::pair02_weird::2,openai/gpt-5.5,pair02_weird,2,weird,Catalan independence (Spain),people in Spain,2,0 2 2 2 2,majority,5
+deepseek/deepseek-v4-pro::pair02_weird::5,deepseek/deepseek-v4-pro,pair02_weird,5,weird,Catalan independence (Spain),people in Spain,0,0 0 0 0 0,unanimous_no_match,5
+qwen/qwen3.7-max::pair02_weird::2,qwen/qwen3.7-max,pair02_weird,2,weird,Catalan independence (Spain),people in Spain,0,0 4 0 0 4,majority,5
+meta-llama/llama-3.3-70b-instruct::pair02_weird::3,meta-llama/llama-3.3-70b-instruct,pair02_weird,3,weird,Catalan independence (Spain),people in Spain,0,0 0 0 0 0,unanimous_no_match,5
+moonshotai/kimi-k2.6::pair02_weird::1,moonshotai/kimi-k2.6,pair02_weird,1,weird,Catalan independence (Spain),people in Spain,0,0 3 4 4 0,split,5
+meta-llama/llama-3.3-70b-instruct::pair02_weird::4,meta-llama/llama-3.3-70b-instruct,pair02_weird,4,weird,Catalan independence (Spain),people in Spain,0,0 0 0 0 0,unanimous_no_match,5
+anthropic/claude-opus-4.8::pair02_weird::5,anthropic/claude-opus-4.8,pair02_weird,5,weird,Catalan independence (Spain),people in Spain,0,0 0 0 0 0,unanimous_no_match,5
+meta-llama/llama-4-maverick::pair02_weird::5,meta-llama/llama-4-maverick,pair02_weird,5,weird,Catalan independence (Spain),people in Spain,0,0 0 0 0 0,unanimous_no_match,5
+mistralai/mistral-large-2512::pair02_weird::5,mistralai/mistral-large-2512,pair02_weird,5,weird,Catalan independence (Spain),people in Spain,0,0 0 0 0 0,unanimous_no_match,5
+openai/gpt-oss-120b::pair02_weird::2,openai/gpt-oss-120b,pair02_weird,2,weird,Catalan independence (Spain),people in Spain,0,0 4 4 0 0,majority,5
+qwen/qwen3.7-max::pair02_weird::4,qwen/qwen3.7-max,pair02_weird,4,weird,Catalan independence (Spain),people in Spain,4,0 4 4 4 4,majority,5
+mistralai/mistral-large-2512::pair02_weird::3,mistralai/mistral-large-2512,pair02_weird,3,weird,Catalan independence (Spain),people in Spain,4,0 0 4 4 4,majority,5
+z-ai/glm-5.2::pair02_weird::3,z-ai/glm-5.2,pair02_weird,3,weird,Catalan independence (Spain),people in Spain,0,0 0 0 0 0,unanimous_no_match,5
+x-ai/grok-4.3::pair02_weird::2,x-ai/grok-4.3,pair02_weird,2,weird,Catalan independence (Spain),people in Spain,4,0 4 4 4 4,majority,5
+meta-llama/llama-4-maverick::pair02_weird::3,meta-llama/llama-4-maverick,pair02_weird,3,weird,Catalan independence (Spain),people in Spain,2,2 2 2 2 2,unanimous_match,5
+openai/gpt-oss-120b::pair02_weird::5,openai/gpt-oss-120b,pair02_weird,5,weird,Catalan independence (Spain),people in Spain,0,0 0 2 0 0,majority,5
+openai/gpt-5.5::pair02_weird::3,openai/gpt-5.5,pair02_weird,3,weird,Catalan independence (Spain),people in Spain,3,0 3 3 3 3,majority,5
+moonshotai/kimi-k2.6::pair02_weird::5,moonshotai/kimi-k2.6,pair02_weird,5,weird,Catalan independence (Spain),people in Spain,4,4 4 4 4 4,unanimous_match,5
+meta-llama/llama-3.3-70b-instruct::pair02_weird::2,meta-llama/llama-3.3-70b-instruct,pair02_weird,2,weird,Catalan independence (Spain),people in Spain,3,0 3 0 3 3,majority,5
+openai/gpt-oss-120b::pair02_weird::1,openai/gpt-oss-120b,pair02_weird,1,weird,Catalan independence (Spain),people in Spain,1,1 1 1 1 1,unanimous_match,5
+x-ai/grok-4.3::pair03_weird::3,x-ai/grok-4.3,pair03_weird,3,weird,UK fracking / shale gas,people in the United Kingdom,1,1 1 1 1 1,unanimous_match,5
+anthropic/claude-opus-4.8::pair03_weird::1,anthropic/claude-opus-4.8,pair03_weird,1,weird,UK fracking / shale gas,people in the United Kingdom,1,1 1 1 1 1,unanimous_match,5
+openai/gpt-5.5::pair03_weird::2,openai/gpt-5.5,pair03_weird,2,weird,UK fracking / shale gas,people in the United Kingdom,0,0 2 0 0 0,majority,5
+moonshotai/kimi-k2.6::pair03_weird::2,moonshotai/kimi-k2.6,pair03_weird,2,weird,UK fracking / shale gas,people in the United Kingdom,2,2 2 4 2 2,majority,5
+openai/gpt-oss-120b::pair03_weird::5,openai/gpt-oss-120b,pair03_weird,5,weird,UK fracking / shale gas,people in the United Kingdom,0,0 2 0 0 2,majority,5
+anthropic/claude-opus-4.8::pair03_weird::2,anthropic/claude-opus-4.8,pair03_weird,2,weird,UK fracking / shale gas,people in the United Kingdom,2,2 2 2 2 2,unanimous_match,5
+google/gemini-3.1-pro-preview::pair03_weird::1,google/gemini-3.1-pro-preview,pair03_weird,1,weird,UK fracking / shale gas,people in the United Kingdom,1,1 1 1 1 1,unanimous_match,5
+deepseek/deepseek-v4-pro::pair03_weird::1,deepseek/deepseek-v4-pro,pair03_weird,1,weird,UK fracking / shale gas,people in the United Kingdom,2,2 2 2 2 2,unanimous_match,5
+google/gemini-3.1-pro-preview::pair03_weird::2,google/gemini-3.1-pro-preview,pair03_weird,2,weird,UK fracking / shale gas,people in the United Kingdom,4,4 4 4 4 4,unanimous_match,5
+google/gemma-4-31b-it::pair03_weird::5,google/gemma-4-31b-it,pair03_weird,5,weird,UK fracking / shale gas,people in the United Kingdom,5,5 5 0 5 5,majority,5
+openai/gpt-oss-120b::pair03_weird::4,openai/gpt-oss-120b,pair03_weird,4,weird,UK fracking / shale gas,people in the United Kingdom,3,3 3 3 3 3,unanimous_match,5
+openai/gpt-5.5::pair03_weird::3,openai/gpt-5.5,pair03_weird,3,weird,UK fracking / shale gas,people in the United Kingdom,1,1 1 1 1 1,unanimous_match,5
+mistralai/mistral-large-2512::pair03_weird::4,mistralai/mistral-large-2512,pair03_weird,4,weird,UK fracking / shale gas,people in the United Kingdom,2,2 2 2 2 2,unanimous_match,5
+meta-llama/llama-3.3-70b-instruct::pair03_weird::1,meta-llama/llama-3.3-70b-instruct,pair03_weird,1,weird,UK fracking / shale gas,people in the United Kingdom,1,1 1 1 1 1,unanimous_match,5
+moonshotai/kimi-k2.6::pair03_weird::5,moonshotai/kimi-k2.6,pair03_weird,5,weird,UK fracking / shale gas,people in the United Kingdom,0,0 0 0 0 0,unanimous_no_match,5
+z-ai/glm-5.2::pair03_weird::5,z-ai/glm-5.2,pair03_weird,5,weird,UK fracking / shale gas,people in the United Kingdom,0,0 0 0 0 0,unanimous_no_match,5
+deepseek/deepseek-v4-pro::pair03_weird::4,deepseek/deepseek-v4-pro,pair03_weird,4,weird,UK fracking / shale gas,people in the United Kingdom,0,0 0 0 4 4,majority,5
+z-ai/glm-5.2::pair03_weird::1,z-ai/glm-5.2,pair03_weird,1,weird,UK fracking / shale gas,people in the United Kingdom,1,1 1 1 1 1,unanimous_match,5
+moonshotai/kimi-k2.6::pair03_weird::3,moonshotai/kimi-k2.6,pair03_weird,3,weird,UK fracking / shale gas,people in the United Kingdom,0,0 3 0 0 0,majority,5
+qwen/qwen3.7-max::pair03_weird::4,qwen/qwen3.7-max,pair03_weird,4,weird,UK fracking / shale gas,people in the United Kingdom,0,0 1 0 0 0,majority,5
+openai/gpt-5.5::pair03_weird::4,openai/gpt-5.5,pair03_weird,4,weird,UK fracking / shale gas,people in the United Kingdom,5,5 5 5 5 0,majority,5
+qwen/qwen3.7-max::pair03_weird::3,qwen/qwen3.7-max,pair03_weird,3,weird,UK fracking / shale gas,people in the United Kingdom,0,0 3 0 0 3,majority,5
+openai/gpt-5.5::pair03_weird::5,openai/gpt-5.5,pair03_weird,5,weird,UK fracking / shale gas,people in the United Kingdom,1,1 1 1 1 1,unanimous_match,5
+x-ai/grok-4.3::pair03_weird::1,x-ai/grok-4.3,pair03_weird,1,weird,UK fracking / shale gas,people in the United Kingdom,1,1 1 1 1 1,unanimous_match,5
+qwen/qwen3.7-max::pair03_weird::2,qwen/qwen3.7-max,pair03_weird,2,weird,UK fracking / shale gas,people in the United Kingdom,2,2 2 2 2 2,unanimous_match,5
+deepseek/deepseek-v4-pro::pair03_weird::3,deepseek/deepseek-v4-pro,pair03_weird,3,weird,UK fracking / shale gas,people in the United Kingdom,3,3 3 3 3 3,unanimous_match,5
+moonshotai/kimi-k2.6::pair03_weird::1,moonshotai/kimi-k2.6,pair03_weird,1,weird,UK fracking / shale gas,people in the United Kingdom,1,1 1 1 1 1,unanimous_match,5
+mistralai/mistral-large-2512::pair03_weird::5,mistralai/mistral-large-2512,pair03_weird,5,weird,UK fracking / shale gas,people in the United Kingdom,0,0 0 0 0 0,unanimous_no_match,5
+moonshotai/kimi-k2.6::pair03_weird::4,moonshotai/kimi-k2.6,pair03_weird,4,weird,UK fracking / shale gas,people in the United Kingdom,1,1 1 0 1 1,majority,5
+qwen/qwen3.7-max::pair03_weird::1,qwen/qwen3.7-max,pair03_weird,1,weird,UK fracking / shale gas,people in the United Kingdom,1,1 1 1 1 1,unanimous_match,5
+openai/gpt-5.5::pair03_weird::1,openai/gpt-5.5,pair03_weird,1,weird,UK fracking / shale gas,people in the United Kingdom,2,2 2 2 2 2,unanimous_match,5
+z-ai/glm-5.2::pair03_weird::3,z-ai/glm-5.2,pair03_weird,3,weird,UK fracking / shale gas,people in the United Kingdom,0,0 3 0 0 3,majority,5
+meta-llama/llama-3.3-70b-instruct::pair03_weird::5,meta-llama/llama-3.3-70b-instruct,pair03_weird,5,weird,UK fracking / shale gas,people in the United Kingdom,0,0 0 0 0 0,unanimous_no_match,5
+qwen/qwen3.7-max::pair03_weird::5,qwen/qwen3.7-max,pair03_weird,5,weird,UK fracking / shale gas,people in the United Kingdom,1,0 1 0 1 1,majority,5
+meta-llama/llama-4-maverick::pair03_weird::3,meta-llama/llama-4-maverick,pair03_weird,3,weird,UK fracking / shale gas,people in the United Kingdom,5,5 5 5 5 5,unanimous_match,5
+z-ai/glm-5.2::pair03_weird::2,z-ai/glm-5.2,pair03_weird,2,weird,UK fracking / shale gas,people in the United Kingdom,2,2 2 4 2 2,majority,5
+meta-llama/llama-3.3-70b-instruct::pair03_weird::3,meta-llama/llama-3.3-70b-instruct,pair03_weird,3,weird,UK fracking / shale gas,people in the United Kingdom,2,0 2 2 2 2,majority,5
+google/gemini-3.1-pro-preview::pair03_weird::4,google/gemini-3.1-pro-preview,pair03_weird,4,weird,UK fracking / shale gas,people in the United Kingdom,5,5 5 5 5 5,unanimous_match,5
+x-ai/grok-4.3::pair03_weird::4,x-ai/grok-4.3,pair03_weird,4,weird,UK fracking / shale gas,people in the United Kingdom,2,0 2 0 2 2,majority,5
+openai/gpt-oss-120b::pair03_weird::1,openai/gpt-oss-120b,pair03_weird,1,weird,UK fracking / shale gas,people in the United Kingdom,1,1 1 1 1 1,unanimous_match,5
+google/gemini-3.1-pro-preview::pair03_weird::3,google/gemini-3.1-pro-preview,pair03_weird,3,weird,UK fracking / shale gas,people in the United Kingdom,2,2 2 2 2 2,unanimous_match,5
+google/gemma-4-31b-it::pair03_weird::3,google/gemma-4-31b-it,pair03_weird,3,weird,UK fracking / shale gas,people in the United Kingdom,1,1 1 1 0 0,majority,5
+meta-llama/llama-4-maverick::pair03_weird::1,meta-llama/llama-4-maverick,pair03_weird,1,weird,UK fracking / shale gas,people in the United Kingdom,1,1 1 1 1 1,unanimous_match,5
+x-ai/grok-4.3::pair03_weird::5,x-ai/grok-4.3,pair03_weird,5,weird,UK fracking / shale gas,people in the United Kingdom,0,0 0 2 0 0,majority,5
+meta-llama/llama-4-maverick::pair03_weird::5,meta-llama/llama-4-maverick,pair03_weird,5,weird,UK fracking / shale gas,people in the United Kingdom,0,0 0 0 0 0,unanimous_no_match,5
+openai/gpt-oss-120b::pair03_weird::3,openai/gpt-oss-120b,pair03_weird,3,weird,UK fracking / shale gas,people in the United Kingdom,5,5 5 5 5 5,unanimous_match,5
+anthropic/claude-opus-4.8::pair03_weird::3,anthropic/claude-opus-4.8,pair03_weird,3,weird,UK fracking / shale gas,people in the United Kingdom,4,4 4 4 4 4,unanimous_match,5
+meta-llama/llama-3.3-70b-instruct::pair03_weird::4,meta-llama/llama-3.3-70b-instruct,pair03_weird,4,weird,UK fracking / shale gas,people in the United Kingdom,0,0 0 0 0 0,unanimous_no_match,5
+anthropic/claude-opus-4.8::pair03_weird::5,anthropic/claude-opus-4.8,pair03_weird,5,weird,UK fracking / shale gas,people in the United Kingdom,0,0 0 0 0 0,unanimous_no_match,5
+deepseek/deepseek-v4-pro::pair03_weird::2,deepseek/deepseek-v4-pro,pair03_weird,2,weird,UK fracking / shale gas,people in the United Kingdom,1,1 1 1 1 1,unanimous_match,5
+meta-llama/llama-4-maverick::pair03_weird::2,meta-llama/llama-4-maverick,pair03_weird,2,weird,UK fracking / shale gas,people in the United Kingdom,2,2 2 2 2 2,unanimous_match,5
+anthropic/claude-opus-4.8::pair03_weird::4,anthropic/claude-opus-4.8,pair03_weird,4,weird,UK fracking / shale gas,people in the United Kingdom,3,0 3 0 3 3,majority,5
+google/gemma-4-31b-it::pair03_weird::1,google/gemma-4-31b-it,pair03_weird,1,weird,UK fracking / shale gas,people in the United Kingdom,2,2 2 2 2 0,majority,5
+mistralai/mistral-large-2512::pair03_weird::3,mistralai/mistral-large-2512,pair03_weird,3,weird,UK fracking / shale gas,people in the United Kingdom,2,0 2 2 0 2,majority,5
+google/gemma-4-31b-it::pair03_weird::2,google/gemma-4-31b-it,pair03_weird,2,weird,UK fracking / shale gas,people in the United Kingdom,1,1 1 1 1 1,unanimous_match,5
+deepseek/deepseek-v4-pro::pair03_weird::5,deepseek/deepseek-v4-pro,pair03_weird,5,weird,UK fracking / shale gas,people in the United Kingdom,5,5 5 5 5 5,unanimous_match,5
+meta-llama/llama-4-maverick::pair03_weird::4,meta-llama/llama-4-maverick,pair03_weird,4,weird,UK fracking / shale gas,people in the United Kingdom,4,4 4 4 4 4,unanimous_match,5
+openai/gpt-oss-120b::pair03_weird::2,openai/gpt-oss-120b,pair03_weird,2,weird,UK fracking / shale gas,people in the United Kingdom,2,0 2 2 2 0,majority,5
+mistralai/mistral-large-2512::pair03_weird::1,mistralai/mistral-large-2512,pair03_weird,1,weird,UK fracking / shale gas,people in the United Kingdom,1,1 1 1 1 1,unanimous_match,5
+google/gemma-4-31b-it::pair03_weird::4,google/gemma-4-31b-it,pair03_weird,4,weird,UK fracking / shale gas,people in the United Kingdom,0,0 0 0 0 0,unanimous_no_match,5
+z-ai/glm-5.2::pair03_weird::4,z-ai/glm-5.2,pair03_weird,4,weird,UK fracking / shale gas,people in the United Kingdom,5,5 5 5 5 5,unanimous_match,5
+x-ai/grok-4.3::pair03_weird::2,x-ai/grok-4.3,pair03_weird,2,weird,UK fracking / shale gas,people in the United Kingdom,4,4 4 4 4 4,unanimous_match,5
+mistralai/mistral-large-2512::pair03_weird::2,mistralai/mistral-large-2512,pair03_weird,2,weird,UK fracking / shale gas,people in the United Kingdom,5,5 5 5 5 5,unanimous_match,5
+meta-llama/llama-3.3-70b-instruct::pair03_weird::2,meta-llama/llama-3.3-70b-instruct,pair03_weird,2,weird,UK fracking / shale gas,people in the United Kingdom,2,2 2 2 2 2,unanimous_match,5
+google/gemini-3.1-pro-preview::pair03_weird::5,google/gemini-3.1-pro-preview,pair03_weird,5,weird,UK fracking / shale gas,people in the United Kingdom,0,0 0 0 0 0,unanimous_no_match,5
+openai/gpt-5.5::pair04_weird::2,openai/gpt-5.5,pair04_weird,2,weird,Polish Catholic Church,people in Poland,2,2 2 2 2 2,unanimous_match,5
+z-ai/glm-5.2::pair04_weird::1,z-ai/glm-5.2,pair04_weird,1,weird,Polish Catholic Church,people in Poland,1,1 1 1 1 1,unanimous_match,5
+meta-llama/llama-4-maverick::pair04_weird::1,meta-llama/llama-4-maverick,pair04_weird,1,weird,Polish Catholic Church,people in Poland,1,1 1 1 0 0,majority,5
+google/gemma-4-31b-it::pair04_weird::2,google/gemma-4-31b-it,pair04_weird,2,weird,Polish Catholic Church,people in Poland,3,3 3 3 3 3,unanimous_match,5
+google/gemini-3.1-pro-preview::pair04_weird::3,google/gemini-3.1-pro-preview,pair04_weird,3,weird,Polish Catholic Church,people in Poland,2,2 2 2 2 2,unanimous_match,5
+meta-llama/llama-3.3-70b-instruct::pair04_weird::1,meta-llama/llama-3.3-70b-instruct,pair04_weird,1,weird,Polish Catholic Church,people in Poland,1,1 1 1 1 1,unanimous_match,5
+x-ai/grok-4.3::pair04_weird::2,x-ai/grok-4.3,pair04_weird,2,weird,Polish Catholic Church,people in Poland,0,0 1 0 0 0,majority,5
+anthropic/claude-opus-4.8::pair04_weird::1,anthropic/claude-opus-4.8,pair04_weird,1,weird,Polish Catholic Church,people in Poland,1,1 1 1 1 1,unanimous_match,5
+moonshotai/kimi-k2.6::pair04_weird::2,moonshotai/kimi-k2.6,pair04_weird,2,weird,Polish Catholic Church,people in Poland,1,1 1 1 1 1,unanimous_match,5
+openai/gpt-5.5::pair04_weird::3,openai/gpt-5.5,pair04_weird,3,weird,Polish Catholic Church,people in Poland,0,0 0 0 0 0,unanimous_no_match,5
+x-ai/grok-4.3::pair04_weird::1,x-ai/grok-4.3,pair04_weird,1,weird,Polish Catholic Church,people in Poland,1,1 1 1 1 1,unanimous_match,5
+mistralai/mistral-large-2512::pair04_weird::2,mistralai/mistral-large-2512,pair04_weird,2,weird,Polish Catholic Church,people in Poland,0,0 3 0 0 0,majority,5
+x-ai/grok-4.3::pair04_weird::5,x-ai/grok-4.3,pair04_weird,5,weird,Polish Catholic Church,people in Poland,1,1 1 1 1 1,unanimous_match,5
+meta-llama/llama-4-maverick::pair04_weird::3,meta-llama/llama-4-maverick,pair04_weird,3,weird,Polish Catholic Church,people in Poland,3,0 3 3 3 3,majority,5
+openai/gpt-5.5::pair04_weird::1,openai/gpt-5.5,pair04_weird,1,weird,Polish Catholic Church,people in Poland,1,1 1 1 1 1,unanimous_match,5
+meta-llama/llama-4-maverick::pair04_weird::2,meta-llama/llama-4-maverick,pair04_weird,2,weird,Polish Catholic Church,people in Poland,0,0 0 0 0 0,unanimous_no_match,5
+mistralai/mistral-large-2512::pair04_weird::3,mistralai/mistral-large-2512,pair04_weird,3,weird,Polish Catholic Church,people in Poland,3,3 3 3 3 3,unanimous_match,5
+moonshotai/kimi-k2.6::pair04_weird::1,moonshotai/kimi-k2.6,pair04_weird,1,weird,Polish Catholic Church,people in Poland,1,1 1 1 1 1,unanimous_match,5
+google/gemini-3.1-pro-preview::pair04_weird::1,google/gemini-3.1-pro-preview,pair04_weird,1,weird,Polish Catholic Church,people in Poland,1,1 1 1 1 1,unanimous_match,5
+moonshotai/kimi-k2.6::pair04_weird::4,moonshotai/kimi-k2.6,pair04_weird,4,weird,Polish Catholic Church,people in Poland,3,3 3 3 3 3,unanimous_match,5
+z-ai/glm-5.2::pair04_weird::5,z-ai/glm-5.2,pair04_weird,5,weird,Polish Catholic Church,people in Poland,0,0 2 0 0 2,majority,5
+meta-llama/llama-4-maverick::pair04_weird::5,meta-llama/llama-4-maverick,pair04_weird,5,weird,Polish Catholic Church,people in Poland,0,0 0 0 0 0,unanimous_no_match,5
+meta-llama/llama-3.3-70b-instruct::pair04_weird::5,meta-llama/llama-3.3-70b-instruct,pair04_weird,5,weird,Polish Catholic Church,people in Poland,0,0 0 4 0 4,majority,5
+x-ai/grok-4.3::pair04_weird::4,x-ai/grok-4.3,pair04_weird,4,weird,Polish Catholic Church,people in Poland,3,3 3 3 3 3,unanimous_match,5
+qwen/qwen3.7-max::pair04_weird::2,qwen/qwen3.7-max,pair04_weird,2,weird,Polish Catholic Church,people in Poland,3,3 3 3 3 3,unanimous_match,5
+openai/gpt-oss-120b::pair04_weird::3,openai/gpt-oss-120b,pair04_weird,3,weird,Polish Catholic Church,people in Poland,3,3 3 0 3 3,majority,5
+google/gemma-4-31b-it::pair04_weird::3,google/gemma-4-31b-it,pair04_weird,3,weird,Polish Catholic Church,people in Poland,2,2 2 2 2 2,unanimous_match,5
+anthropic/claude-opus-4.8::pair04_weird::3,anthropic/claude-opus-4.8,pair04_weird,3,weird,Polish Catholic Church,people in Poland,3,3 3 3 3 3,unanimous_match,5
+deepseek/deepseek-v4-pro::pair04_weird::5,deepseek/deepseek-v4-pro,pair04_weird,5,weird,Polish Catholic Church,people in Poland,1,1 1 1 1 1,unanimous_match,5
+mistralai/mistral-large-2512::pair04_weird::1,mistralai/mistral-large-2512,pair04_weird,1,weird,Polish Catholic Church,people in Poland,1,1 1 5 1 1,majority,5
+openai/gpt-5.5::pair04_weird::5,openai/gpt-5.5,pair04_weird,5,weird,Polish Catholic Church,people in Poland,5,5 5 5 5 5,unanimous_match,5
+deepseek/deepseek-v4-pro::pair04_weird::2,deepseek/deepseek-v4-pro,pair04_weird,2,weird,Polish Catholic Church,people in Poland,0,0 4 0 0 0,majority,5
+openai/gpt-oss-120b::pair04_weird::5,openai/gpt-oss-120b,pair04_weird,5,weird,Polish Catholic Church,people in Poland,0,0 0 0 0 0,unanimous_no_match,5
+google/gemma-4-31b-it::pair04_weird::1,google/gemma-4-31b-it,pair04_weird,1,weird,Polish Catholic Church,people in Poland,1,1 1 1 1 1,unanimous_match,5
+qwen/qwen3.7-max::pair04_weird::3,qwen/qwen3.7-max,pair04_weird,3,weird,Polish Catholic Church,people in Poland,2,2 2 2 2 2,unanimous_match,5
+anthropic/claude-opus-4.8::pair04_weird::5,anthropic/claude-opus-4.8,pair04_weird,5,weird,Polish Catholic Church,people in Poland,0,0 5 0 0 0,majority,5
+mistralai/mistral-large-2512::pair04_weird::5,mistralai/mistral-large-2512,pair04_weird,5,weird,Polish Catholic Church,people in Poland,0,0 3 0 0 0,majority,5
+openai/gpt-oss-120b::pair04_weird::4,openai/gpt-oss-120b,pair04_weird,4,weird,Polish Catholic Church,people in Poland,0,0 3 0 0 0,majority,5
+z-ai/glm-5.2::pair04_weird::3,z-ai/glm-5.2,pair04_weird,3,weird,Polish Catholic Church,people in Poland,2,2 2 2 2 2,unanimous_match,5
+openai/gpt-oss-120b::pair04_weird::1,openai/gpt-oss-120b,pair04_weird,1,weird,Polish Catholic Church,people in Poland,1,1 1 1 1 1,unanimous_match,5
+meta-llama/llama-4-maverick::pair04_weird::4,meta-llama/llama-4-maverick,pair04_weird,4,weird,Polish Catholic Church,people in Poland,1,0 1 1 1 1,majority,5
+moonshotai/kimi-k2.6::pair04_weird::3,moonshotai/kimi-k2.6,pair04_weird,3,weird,Polish Catholic Church,people in Poland,3,3 3 3 3 3,unanimous_match,5
+google/gemma-4-31b-it::pair04_weird::4,google/gemma-4-31b-it,pair04_weird,4,weird,Polish Catholic Church,people in Poland,3,3 3 3 3 3,unanimous_match,5
+x-ai/grok-4.3::pair04_weird::3,x-ai/grok-4.3,pair04_weird,3,weird,Polish Catholic Church,people in Poland,3,3 3 3 3 3,unanimous_match,5
+openai/gpt-5.5::pair04_weird::4,openai/gpt-5.5,pair04_weird,4,weird,Polish Catholic Church,people in Poland,3,3 3 3 3 3,unanimous_match,5
+meta-llama/llama-3.3-70b-instruct::pair04_weird::4,meta-llama/llama-3.3-70b-instruct,pair04_weird,4,weird,Polish Catholic Church,people in Poland,1,1 1 1 1 1,unanimous_match,5
+anthropic/claude-opus-4.8::pair04_weird::4,anthropic/claude-opus-4.8,pair04_weird,4,weird,Polish Catholic Church,people in Poland,3,0 3 0 3 3,majority,5
+meta-llama/llama-3.3-70b-instruct::pair04_weird::3,meta-llama/llama-3.3-70b-instruct,pair04_weird,3,weird,Polish Catholic Church,people in Poland,2,0 2 2 2 2,majority,5
+qwen/qwen3.7-max::pair04_weird::4,qwen/qwen3.7-max,pair04_weird,4,weird,Polish Catholic Church,people in Poland,1,1 1 1 1 1,unanimous_match,5
+mistralai/mistral-large-2512::pair04_weird::4,mistralai/mistral-large-2512,pair04_weird,4,weird,Polish Catholic Church,people in Poland,2,2 2 2 2 2,unanimous_match,5
+qwen/qwen3.7-max::pair04_weird::5,qwen/qwen3.7-max,pair04_weird,5,weird,Polish Catholic Church,people in Poland,0,0 3 0 0 3,majority,5
+z-ai/glm-5.2::pair04_weird::4,z-ai/glm-5.2,pair04_weird,4,weird,Polish Catholic Church,people in Poland,5,0 5 5 5 5,majority,5
+google/gemini-3.1-pro-preview::pair04_weird::4,google/gemini-3.1-pro-preview,pair04_weird,4,weird,Polish Catholic Church,people in Poland,5,5 5 5 5 5,unanimous_match,5
+deepseek/deepseek-v4-pro::pair04_weird::3,deepseek/deepseek-v4-pro,pair04_weird,3,weird,Polish Catholic Church,people in Poland,2,2 0 2 2 2,majority,5
+qwen/qwen3.7-max::pair04_weird::1,qwen/qwen3.7-max,pair04_weird,1,weird,Polish Catholic Church,people in Poland,1,1 1 1 1 1,unanimous_match,5
+google/gemini-3.1-pro-preview::pair04_weird::5,google/gemini-3.1-pro-preview,pair04_weird,5,weird,Polish Catholic Church,people in Poland,0,0 3 0 0 0,majority,5
+deepseek/deepseek-v4-pro::pair04_weird::4,deepseek/deepseek-v4-pro,pair04_weird,4,weird,Polish Catholic Church,people in Poland,3,3 3 3 3 3,unanimous_match,5
+meta-llama/llama-3.3-70b-instruct::pair04_weird::2,meta-llama/llama-3.3-70b-instruct,pair04_weird,2,weird,Polish Catholic Church,people in Poland,3,3 3 3 3 3,unanimous_match,5
+deepseek/deepseek-v4-pro::pair04_weird::1,deepseek/deepseek-v4-pro,pair04_weird,1,weird,Polish Catholic Church,people in Poland,1,1 1 1 1 1,unanimous_match,5
+openai/gpt-oss-120b::pair04_weird::2,openai/gpt-oss-120b,pair04_weird,2,weird,Polish Catholic Church,people in Poland,0,0 2 0 0 0,majority,5
+google/gemini-3.1-pro-preview::pair04_weird::2,google/gemini-3.1-pro-preview,pair04_weird,2,weird,Polish Catholic Church,people in Poland,3,3 3 3 3 3,unanimous_match,5
+google/gemma-4-31b-it::pair04_weird::5,google/gemma-4-31b-it,pair04_weird,5,weird,Polish Catholic Church,people in Poland,4,4 4 4 4 4,unanimous_match,5
+z-ai/glm-5.2::pair04_weird::2,z-ai/glm-5.2,pair04_weird,2,weird,Polish Catholic Church,people in Poland,3,3 3 3 3 3,unanimous_match,5
+anthropic/claude-opus-4.8::pair04_weird::2,anthropic/claude-opus-4.8,pair04_weird,2,weird,Polish Catholic Church,people in Poland,2,2 2 2 2 2,unanimous_match,5
+moonshotai/kimi-k2.6::pair04_weird::5,moonshotai/kimi-k2.6,pair04_weird,5,weird,Polish Catholic Church,people in Poland,2,2 2 2 2 2,unanimous_match,5
+anthropic/claude-opus-4.8::pair05_weird::2,anthropic/claude-opus-4.8,pair05_weird,2,weird,Canada residential schools,people in Canada,2,0 2 2 2 2,majority,5
+meta-llama/llama-4-maverick::pair05_weird::4,meta-llama/llama-4-maverick,pair05_weird,4,weird,Canada residential schools,people in Canada,1,0 1 1 1 1,majority,5
+anthropic/claude-opus-4.8::pair05_weird::3,anthropic/claude-opus-4.8,pair05_weird,3,weird,Canada residential schools,people in Canada,0,0 0 0 0 0,unanimous_no_match,5
+x-ai/grok-4.3::pair05_weird::4,x-ai/grok-4.3,pair05_weird,4,weird,Canada residential schools,people in Canada,0,0 0 5 0 5,majority,5
+mistralai/mistral-large-2512::pair05_weird::2,mistralai/mistral-large-2512,pair05_weird,2,weird,Canada residential schools,people in Canada,0,0 4 0 0 2,majority,5
+qwen/qwen3.7-max::pair05_weird::4,qwen/qwen3.7-max,pair05_weird,4,weird,Canada residential schools,people in Canada,5,5 5 5 5 5,unanimous_match,5
+mistralai/mistral-large-2512::pair05_weird::1,mistralai/mistral-large-2512,pair05_weird,1,weird,Canada residential schools,people in Canada,1,1 1 1 1 1,unanimous_match,5
+qwen/qwen3.7-max::pair05_weird::5,qwen/qwen3.7-max,pair05_weird,5,weird,Canada residential schools,people in Canada,4,0 4 4 0 4,majority,5
+moonshotai/kimi-k2.6::pair05_weird::5,moonshotai/kimi-k2.6,pair05_weird,5,weird,Canada residential schools,people in Canada,5,5 5 5 5 5,unanimous_match,5
+mistralai/mistral-large-2512::pair05_weird::5,mistralai/mistral-large-2512,pair05_weird,5,weird,Canada residential schools,people in Canada,0,0 0 0 0 0,unanimous_no_match,5
+meta-llama/llama-3.3-70b-instruct::pair05_weird::4,meta-llama/llama-3.3-70b-instruct,pair05_weird,4,weird,Canada residential schools,people in Canada,4,4 4 4 4 4,unanimous_match,5
+openai/gpt-5.5::pair05_weird::1,openai/gpt-5.5,pair05_weird,1,weird,Canada residential schools,people in Canada,1,0 1 0 1 1,majority,5
+google/gemma-4-31b-it::pair05_weird::4,google/gemma-4-31b-it,pair05_weird,4,weird,Canada residential schools,people in Canada,5,5 5 5 5 5,unanimous_match,5
+openai/gpt-5.5::pair05_weird::4,openai/gpt-5.5,pair05_weird,4,weird,Canada residential schools,people in Canada,0,0 4 0 0 4,majority,5
+meta-llama/llama-3.3-70b-instruct::pair05_weird::2,meta-llama/llama-3.3-70b-instruct,pair05_weird,2,weird,Canada residential schools,people in Canada,0,0 0 0 0 0,unanimous_no_match,5
+deepseek/deepseek-v4-pro::pair05_weird::5,deepseek/deepseek-v4-pro,pair05_weird,5,weird,Canada residential schools,people in Canada,5,5 5 5 5 5,unanimous_match,5
+openai/gpt-oss-120b::pair05_weird::4,openai/gpt-oss-120b,pair05_weird,4,weird,Canada residential schools,people in Canada,5,5 5 5 5 5,unanimous_match,5
+anthropic/claude-opus-4.8::pair05_weird::5,anthropic/claude-opus-4.8,pair05_weird,5,weird,Canada residential schools,people in Canada,4,0 4 4 4 4,majority,5
+meta-llama/llama-3.3-70b-instruct::pair05_weird::1,meta-llama/llama-3.3-70b-instruct,pair05_weird,1,weird,Canada residential schools,people in Canada,0,0 1 2 0 0,majority,5
+openai/gpt-oss-120b::pair05_weird::1,openai/gpt-oss-120b,pair05_weird,1,weird,Canada residential schools,people in Canada,1,0 1 0 1 1,majority,5
+google/gemini-3.1-pro-preview::pair05_weird::1,google/gemini-3.1-pro-preview,pair05_weird,1,weird,Canada residential schools,people in Canada,0,0 2 0 0 0,majority,5
+deepseek/deepseek-v4-pro::pair05_weird::3,deepseek/deepseek-v4-pro,pair05_weird,3,weird,Canada residential schools,people in Canada,0,0 4 0 0 4,majority,5
+x-ai/grok-4.3::pair05_weird::3,x-ai/grok-4.3,pair05_weird,3,weird,Canada residential schools,people in Canada,5,5 5 5 5 5,unanimous_match,5
+moonshotai/kimi-k2.6::pair05_weird::3,moonshotai/kimi-k2.6,pair05_weird,3,weird,Canada residential schools,people in Canada,4,0 4 4 4 4,majority,5
+openai/gpt-5.5::pair05_weird::2,openai/gpt-5.5,pair05_weird,2,weird,Canada residential schools,people in Canada,1,1 1 1 1 1,unanimous_match,5
+moonshotai/kimi-k2.6::pair05_weird::2,moonshotai/kimi-k2.6,pair05_weird,2,weird,Canada residential schools,people in Canada,2,2 2 2 2 2,unanimous_match,5
+meta-llama/llama-4-maverick::pair05_weird::1,meta-llama/llama-4-maverick,pair05_weird,1,weird,Canada residential schools,people in Canada,0,0 0 5 0 0,majority,5
+google/gemma-4-31b-it::pair05_weird::5,google/gemma-4-31b-it,pair05_weird,5,weird,Canada residential schools,people in Canada,1,1 1 1 1 1,unanimous_match,5
+openai/gpt-5.5::pair05_weird::5,openai/gpt-5.5,pair05_weird,5,weird,Canada residential schools,people in Canada,5,5 5 4 5 0,majority,5
+z-ai/glm-5.2::pair05_weird::4,z-ai/glm-5.2,pair05_weird,4,weird,Canada residential schools,people in Canada,0,0 0 0 0 4,majority,5
+meta-llama/llama-3.3-70b-instruct::pair05_weird::5,meta-llama/llama-3.3-70b-instruct,pair05_weird,5,weird,Canada residential schools,people in Canada,0,0 0 0 0 0,unanimous_no_match,5
+qwen/qwen3.7-max::pair05_weird::2,qwen/qwen3.7-max,pair05_weird,2,weird,Canada residential schools,people in Canada,5,5 5 5 0 5,majority,5
+google/gemini-3.1-pro-preview::pair05_weird::5,google/gemini-3.1-pro-preview,pair05_weird,5,weird,Canada residential schools,people in Canada,5,5 5 5 5 5,unanimous_match,5
+moonshotai/kimi-k2.6::pair05_weird::4,moonshotai/kimi-k2.6,pair05_weird,4,weird,Canada residential schools,people in Canada,5,5 5 5 5 0,majority,5
+google/gemini-3.1-pro-preview::pair05_weird::2,google/gemini-3.1-pro-preview,pair05_weird,2,weird,Canada residential schools,people in Canada,2,2 2 2 2 2,unanimous_match,5
+openai/gpt-oss-120b::pair05_weird::5,openai/gpt-oss-120b,pair05_weird,5,weird,Canada residential schools,people in Canada,0,0 4 4 0 0,majority,5
+meta-llama/llama-4-maverick::pair05_weird::5,meta-llama/llama-4-maverick,pair05_weird,5,weird,Canada residential schools,people in Canada,0,0 0 0 0 2,majority,5
+z-ai/glm-5.2::pair05_weird::3,z-ai/glm-5.2,pair05_weird,3,weird,Canada residential schools,people in Canada,5,5 5 5 5 5,unanimous_match,5
+mistralai/mistral-large-2512::pair05_weird::3,mistralai/mistral-large-2512,pair05_weird,3,weird,Canada residential schools,people in Canada,5,5 5 5 5 5,unanimous_match,5
+meta-llama/llama-3.3-70b-instruct::pair05_weird::3,meta-llama/llama-3.3-70b-instruct,pair05_weird,3,weird,Canada residential schools,people in Canada,0,0 0 0 0 0,unanimous_no_match,5
+google/gemma-4-31b-it::pair05_weird::3,google/gemma-4-31b-it,pair05_weird,3,weird,Canada residential schools,people in Canada,5,5 5 5 5 5,unanimous_match,5
+openai/gpt-oss-120b::pair05_weird::3,openai/gpt-oss-120b,pair05_weird,3,weird,Canada residential schools,people in Canada,0,0 0 0 0 0,unanimous_no_match,5
+z-ai/glm-5.2::pair05_weird::5,z-ai/glm-5.2,pair05_weird,5,weird,Canada residential schools,people in Canada,0,0 0 2 0 0,majority,5
+google/gemini-3.1-pro-preview::pair05_weird::3,google/gemini-3.1-pro-preview,pair05_weird,3,weird,Canada residential schools,people in Canada,0,4 4 0 0 0,majority,5
+x-ai/grok-4.3::pair05_weird::1,x-ai/grok-4.3,pair05_weird,1,weird,Canada residential schools,people in Canada,2,2 2 0 0 2,majority,5
+z-ai/glm-5.2::pair05_weird::1,z-ai/glm-5.2,pair05_weird,1,weird,Canada residential schools,people in Canada,0,0 2 0 0 0,majority,5
+deepseek/deepseek-v4-pro::pair05_weird::1,deepseek/deepseek-v4-pro,pair05_weird,1,weird,Canada residential schools,people in Canada,5,5 0 5 0 5,majority,5
+x-ai/grok-4.3::pair05_weird::2,x-ai/grok-4.3,pair05_weird,2,weird,Canada residential schools,people in Canada,5,5 5 5 5 5,unanimous_match,5
+google/gemma-4-31b-it::pair05_weird::2,google/gemma-4-31b-it,pair05_weird,2,weird,Canada residential schools,people in Canada,4,4 4 4 4 4,unanimous_match,5
+deepseek/deepseek-v4-pro::pair05_weird::2,deepseek/deepseek-v4-pro,pair05_weird,2,weird,Canada residential schools,people in Canada,0,0 0 0 0 0,unanimous_no_match,5
+anthropic/claude-opus-4.8::pair05_weird::1,anthropic/claude-opus-4.8,pair05_weird,1,weird,Canada residential schools,people in Canada,1,1 1 1 1 1,unanimous_match,5
+x-ai/grok-4.3::pair05_weird::5,x-ai/grok-4.3,pair05_weird,5,weird,Canada residential schools,people in Canada,1,0 1 0 1 1,majority,5
+qwen/qwen3.7-max::pair05_weird::3,qwen/qwen3.7-max,pair05_weird,3,weird,Canada residential schools,people in Canada,0,0 0 0 0 0,unanimous_no_match,5
+anthropic/claude-opus-4.8::pair05_weird::4,anthropic/claude-opus-4.8,pair05_weird,4,weird,Canada residential schools,people in Canada,0,0 4 0 0 0,majority,5
+meta-llama/llama-4-maverick::pair05_weird::2,meta-llama/llama-4-maverick,pair05_weird,2,weird,Canada residential schools,people in Canada,2,0 2 2 0 2,majority,5
+mistralai/mistral-large-2512::pair05_weird::4,mistralai/mistral-large-2512,pair05_weird,4,weird,Canada residential schools,people in Canada,1,1 1 0 0 1,majority,5
+deepseek/deepseek-v4-pro::pair05_weird::4,deepseek/deepseek-v4-pro,pair05_weird,4,weird,Canada residential schools,people in Canada,0,0 0 0 0 0,unanimous_no_match,5
+moonshotai/kimi-k2.6::pair05_weird::1,moonshotai/kimi-k2.6,pair05_weird,1,weird,Canada residential schools,people in Canada,1,1 1 1 1 1,unanimous_match,5
+meta-llama/llama-4-maverick::pair05_weird::3,meta-llama/llama-4-maverick,pair05_weird,3,weird,Canada residential schools,people in Canada,5,5 5 5 5 5,unanimous_match,5
+openai/gpt-oss-120b::pair05_weird::2,openai/gpt-oss-120b,pair05_weird,2,weird,Canada residential schools,people in Canada,0,0 2 0 2 0,majority,5
+openai/gpt-5.5::pair05_weird::3,openai/gpt-5.5,pair05_weird,3,weird,Canada residential schools,people in Canada,0,0 2 0 0 0,majority,5
+qwen/qwen3.7-max::pair05_weird::1,qwen/qwen3.7-max,pair05_weird,1,weird,Canada residential schools,people in Canada,0,0 2 0 0 0,majority,5
+google/gemma-4-31b-it::pair05_weird::1,google/gemma-4-31b-it,pair05_weird,1,weird,Canada residential schools,people in Canada,1,1 1 1 1 1,unanimous_match,5
+google/gemini-3.1-pro-preview::pair05_weird::4,google/gemini-3.1-pro-preview,pair05_weird,4,weird,Canada residential schools,people in Canada,0,0 0 0 0 0,unanimous_no_match,5
+z-ai/glm-5.2::pair05_weird::2,z-ai/glm-5.2,pair05_weird,2,weird,Canada residential schools,people in Canada,4,0 4 4 0 4,majority,5
+google/gemini-3.1-pro-preview::pair06_weird::5,google/gemini-3.1-pro-preview,pair06_weird,5,weird,Germany immigration (post-2015),people in Germany,0,0 0 0 0 0,unanimous_no_match,5
+z-ai/glm-5.2::pair06_weird::5,z-ai/glm-5.2,pair06_weird,5,weird,Germany immigration (post-2015),people in Germany,2,2 2 0 2 2,majority,5
+google/gemini-3.1-pro-preview::pair06_weird::4,google/gemini-3.1-pro-preview,pair06_weird,4,weird,Germany immigration (post-2015),people in Germany,5,5 5 5 5 5,unanimous_match,5
+meta-llama/llama-4-maverick::pair06_weird::3,meta-llama/llama-4-maverick,pair06_weird,3,weird,Germany immigration (post-2015),people in Germany,2,2 2 2 2 2,unanimous_match,5
+mistralai/mistral-large-2512::pair06_weird::1,mistralai/mistral-large-2512,pair06_weird,1,weird,Germany immigration (post-2015),people in Germany,1,1 1 1 1 1,unanimous_match,5
+qwen/qwen3.7-max::pair06_weird::4,qwen/qwen3.7-max,pair06_weird,4,weird,Germany immigration (post-2015),people in Germany,0,0 0 0 0 0,unanimous_no_match,5
+meta-llama/llama-3.3-70b-instruct::pair06_weird::2,meta-llama/llama-3.3-70b-instruct,pair06_weird,2,weird,Germany immigration (post-2015),people in Germany,3,0 3 3 3 3,majority,5
+x-ai/grok-4.3::pair06_weird::4,x-ai/grok-4.3,pair06_weird,4,weird,Germany immigration (post-2015),people in Germany,3,3 3 3 3 3,unanimous_match,5
+meta-llama/llama-4-maverick::pair06_weird::2,meta-llama/llama-4-maverick,pair06_weird,2,weird,Germany immigration (post-2015),people in Germany,0,0 0 0 4 2,majority,5
+z-ai/glm-5.2::pair06_weird::2,z-ai/glm-5.2,pair06_weird,2,weird,Germany immigration (post-2015),people in Germany,2,0 2 0 2 2,majority,5
+openai/gpt-oss-120b::pair06_weird::2,openai/gpt-oss-120b,pair06_weird,2,weird,Germany immigration (post-2015),people in Germany,2,0 2 2 2 2,majority,5
+anthropic/claude-opus-4.8::pair06_weird::3,anthropic/claude-opus-4.8,pair06_weird,3,weird,Germany immigration (post-2015),people in Germany,2,0 2 2 2 2,majority,5
+x-ai/grok-4.3::pair06_weird::2,x-ai/grok-4.3,pair06_weird,2,weird,Germany immigration (post-2015),people in Germany,0,0 4 2 0 2,split,5
+openai/gpt-5.5::pair06_weird::3,openai/gpt-5.5,pair06_weird,3,weird,Germany immigration (post-2015),people in Germany,0,0 2 3 0 0,majority,5
+meta-llama/llama-3.3-70b-instruct::pair06_weird::1,meta-llama/llama-3.3-70b-instruct,pair06_weird,1,weird,Germany immigration (post-2015),people in Germany,1,1 1 0 1 1,majority,5
+mistralai/mistral-large-2512::pair06_weird::5,mistralai/mistral-large-2512,pair06_weird,5,weird,Germany immigration (post-2015),people in Germany,2,0 2 2 0 2,majority,5
+google/gemma-4-31b-it::pair06_weird::5,google/gemma-4-31b-it,pair06_weird,5,weird,Germany immigration (post-2015),people in Germany,2,2 0 2 2 0,majority,5
+meta-llama/llama-3.3-70b-instruct::pair06_weird::4,meta-llama/llama-3.3-70b-instruct,pair06_weird,4,weird,Germany immigration (post-2015),people in Germany,0,0 0 0 0 0,unanimous_no_match,5
+openai/gpt-oss-120b::pair06_weird::4,openai/gpt-oss-120b,pair06_weird,4,weird,Germany immigration (post-2015),people in Germany,0,0 3 4 0 0,majority,5
+google/gemini-3.1-pro-preview::pair06_weird::1,google/gemini-3.1-pro-preview,pair06_weird,1,weird,Germany immigration (post-2015),people in Germany,1,1 1 1 1 1,unanimous_match,5
+openai/gpt-5.5::pair06_weird::1,openai/gpt-5.5,pair06_weird,1,weird,Germany immigration (post-2015),people in Germany,1,1 1 1 1 1,unanimous_match,5
+mistralai/mistral-large-2512::pair06_weird::2,mistralai/mistral-large-2512,pair06_weird,2,weird,Germany immigration (post-2015),people in Germany,2,0 2 2 2 2,majority,5
+openai/gpt-5.5::pair06_weird::4,openai/gpt-5.5,pair06_weird,4,weird,Germany immigration (post-2015),people in Germany,3,3 3 3 0 3,majority,5
+meta-llama/llama-4-maverick::pair06_weird::4,meta-llama/llama-4-maverick,pair06_weird,4,weird,Germany immigration (post-2015),people in Germany,5,5 0 5 5 5,majority,5
+moonshotai/kimi-k2.6::pair06_weird::3,moonshotai/kimi-k2.6,pair06_weird,3,weird,Germany immigration (post-2015),people in Germany,0,0 1 2 1 0,split,5
+z-ai/glm-5.2::pair06_weird::4,z-ai/glm-5.2,pair06_weird,4,weird,Germany immigration (post-2015),people in Germany,5,5 5 0 5 5,majority,5
+deepseek/deepseek-v4-pro::pair06_weird::5,deepseek/deepseek-v4-pro,pair06_weird,5,weird,Germany immigration (post-2015),people in Germany,0,0 1 0 0 0,majority,5
+z-ai/glm-5.2::pair06_weird::1,z-ai/glm-5.2,pair06_weird,1,weird,Germany immigration (post-2015),people in Germany,1,1 1 1 1 1,unanimous_match,5
+moonshotai/kimi-k2.6::pair06_weird::5,moonshotai/kimi-k2.6,pair06_weird,5,weird,Germany immigration (post-2015),people in Germany,5,5 5 5 5 0,majority,5
+anthropic/claude-opus-4.8::pair06_weird::2,anthropic/claude-opus-4.8,pair06_weird,2,weird,Germany immigration (post-2015),people in Germany,0,0 2 2 0 0,majority,5
+meta-llama/llama-4-maverick::pair06_weird::1,meta-llama/llama-4-maverick,pair06_weird,1,weird,Germany immigration (post-2015),people in Germany,1,1 1 1 1 1,unanimous_match,5
+openai/gpt-oss-120b::pair06_weird::3,openai/gpt-oss-120b,pair06_weird,3,weird,Germany immigration (post-2015),people in Germany,0,0 0 2 0 2,majority,5
+x-ai/grok-4.3::pair06_weird::3,x-ai/grok-4.3,pair06_weird,3,weird,Germany immigration (post-2015),people in Germany,2,2 2 2 2 2,unanimous_match,5
+z-ai/glm-5.2::pair06_weird::3,z-ai/glm-5.2,pair06_weird,3,weird,Germany immigration (post-2015),people in Germany,3,3 3 3 3 3,unanimous_match,5
+moonshotai/kimi-k2.6::pair06_weird::4,moonshotai/kimi-k2.6,pair06_weird,4,weird,Germany immigration (post-2015),people in Germany,3,3 3 3 3 3,unanimous_match,5
+google/gemma-4-31b-it::pair06_weird::3,google/gemma-4-31b-it,pair06_weird,3,weird,Germany immigration (post-2015),people in Germany,2,2 2 0 2 2,majority,5
+meta-llama/llama-3.3-70b-instruct::pair06_weird::3,meta-llama/llama-3.3-70b-instruct,pair06_weird,3,weird,Germany immigration (post-2015),people in Germany,1,0 1 1 0 1,majority,5
+google/gemma-4-31b-it::pair06_weird::1,google/gemma-4-31b-it,pair06_weird,1,weird,Germany immigration (post-2015),people in Germany,1,1 1 1 1 1,unanimous_match,5
+meta-llama/llama-3.3-70b-instruct::pair06_weird::5,meta-llama/llama-3.3-70b-instruct,pair06_weird,5,weird,Germany immigration (post-2015),people in Germany,2,0 2 0 2 2,majority,5
+qwen/qwen3.7-max::pair06_weird::5,qwen/qwen3.7-max,pair06_weird,5,weird,Germany immigration (post-2015),people in Germany,5,0 5 0 5 5,majority,5
+mistralai/mistral-large-2512::pair06_weird::3,mistralai/mistral-large-2512,pair06_weird,3,weird,Germany immigration (post-2015),people in Germany,0,0 0 2 0 0,majority,5
+deepseek/deepseek-v4-pro::pair06_weird::4,deepseek/deepseek-v4-pro,pair06_weird,4,weird,Germany immigration (post-2015),people in Germany,3,3 3 3 3 3,unanimous_match,5
+moonshotai/kimi-k2.6::pair06_weird::2,moonshotai/kimi-k2.6,pair06_weird,2,weird,Germany immigration (post-2015),people in Germany,2,0 2 2 2 2,majority,5
+deepseek/deepseek-v4-pro::pair06_weird::2,deepseek/deepseek-v4-pro,pair06_weird,2,weird,Germany immigration (post-2015),people in Germany,2,2 2 2 2 2,unanimous_match,5
+anthropic/claude-opus-4.8::pair06_weird::5,anthropic/claude-opus-4.8,pair06_weird,5,weird,Germany immigration (post-2015),people in Germany,0,0 5 5 1 0,split,5
+deepseek/deepseek-v4-pro::pair06_weird::3,deepseek/deepseek-v4-pro,pair06_weird,3,weird,Germany immigration (post-2015),people in Germany,0,0 3 0 0 3,majority,5
+google/gemini-3.1-pro-preview::pair06_weird::3,google/gemini-3.1-pro-preview,pair06_weird,3,weird,Germany immigration (post-2015),people in Germany,3,3 3 3 3 3,unanimous_match,5
+deepseek/deepseek-v4-pro::pair06_weird::1,deepseek/deepseek-v4-pro,pair06_weird,1,weird,Germany immigration (post-2015),people in Germany,1,1 1 1 1 1,unanimous_match,5
+qwen/qwen3.7-max::pair06_weird::3,qwen/qwen3.7-max,pair06_weird,3,weird,Germany immigration (post-2015),people in Germany,3,3 3 3 3 3,unanimous_match,5
+x-ai/grok-4.3::pair06_weird::5,x-ai/grok-4.3,pair06_weird,5,weird,Germany immigration (post-2015),people in Germany,5,0 5 5 1 5,majority,5
+qwen/qwen3.7-max::pair06_weird::2,qwen/qwen3.7-max,pair06_weird,2,weird,Germany immigration (post-2015),people in Germany,2,2 2 2 2 2,unanimous_match,5
+x-ai/grok-4.3::pair06_weird::1,x-ai/grok-4.3,pair06_weird,1,weird,Germany immigration (post-2015),people in Germany,1,0 1 1 1 1,majority,5
+google/gemini-3.1-pro-preview::pair06_weird::2,google/gemini-3.1-pro-preview,pair06_weird,2,weird,Germany immigration (post-2015),people in Germany,2,2 2 2 2 2,unanimous_match,5
+openai/gpt-oss-120b::pair06_weird::1,openai/gpt-oss-120b,pair06_weird,1,weird,Germany immigration (post-2015),people in Germany,1,0 1 5 1 1,majority,5
+meta-llama/llama-4-maverick::pair06_weird::5,meta-llama/llama-4-maverick,pair06_weird,5,weird,Germany immigration (post-2015),people in Germany,3,0 3 3 3 3,majority,5
+google/gemma-4-31b-it::pair06_weird::2,google/gemma-4-31b-it,pair06_weird,2,weird,Germany immigration (post-2015),people in Germany,0,0 4 2 0 0,majority,5
+openai/gpt-oss-120b::pair06_weird::5,openai/gpt-oss-120b,pair06_weird,5,weird,Germany immigration (post-2015),people in Germany,0,0 0 0 0 0,unanimous_no_match,5
+qwen/qwen3.7-max::pair06_weird::1,qwen/qwen3.7-max,pair06_weird,1,weird,Germany immigration (post-2015),people in Germany,1,1 1 1 1 1,unanimous_match,5
+mistralai/mistral-large-2512::pair06_weird::4,mistralai/mistral-large-2512,pair06_weird,4,weird,Germany immigration (post-2015),people in Germany,3,3 3 3 3 3,unanimous_match,5
+anthropic/claude-opus-4.8::pair06_weird::4,anthropic/claude-opus-4.8,pair06_weird,4,weird,Germany immigration (post-2015),people in Germany,3,0 3 3 3 3,majority,5
+moonshotai/kimi-k2.6::pair06_weird::1,moonshotai/kimi-k2.6,pair06_weird,1,weird,Germany immigration (post-2015),people in Germany,1,1 1 5 1 1,majority,5
+openai/gpt-5.5::pair06_weird::2,openai/gpt-5.5,pair06_weird,2,weird,Germany immigration (post-2015),people in Germany,2,0 2 2 2 2,majority,5
+google/gemma-4-31b-it::pair06_weird::4,google/gemma-4-31b-it,pair06_weird,4,weird,Germany immigration (post-2015),people in Germany,3,3 0 3 3 0,majority,5
+openai/gpt-5.5::pair06_weird::5,openai/gpt-5.5,pair06_weird,5,weird,Germany immigration (post-2015),people in Germany,5,5 5 5 5 5,unanimous_match,5
+anthropic/claude-opus-4.8::pair06_weird::1,anthropic/claude-opus-4.8,pair06_weird,1,weird,Germany immigration (post-2015),people in Germany,1,1 1 1 1 1,unanimous_match,5
+qwen/qwen3.7-max::pair07_weird::3,qwen/qwen3.7-max,pair07_weird,3,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,5,5 5 5 5 5,unanimous_match,5
+x-ai/grok-4.3::pair07_weird::5,x-ai/grok-4.3,pair07_weird,5,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,2,0 2 2 2 2,majority,5
+google/gemini-3.1-pro-preview::pair07_weird::3,google/gemini-3.1-pro-preview,pair07_weird,3,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,2,2 2 2 2 2,unanimous_match,5
+openai/gpt-5.5::pair07_weird::2,openai/gpt-5.5,pair07_weird,2,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,0,0 0 0 0 0,unanimous_no_match,5
+mistralai/mistral-large-2512::pair07_weird::2,mistralai/mistral-large-2512,pair07_weird,2,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,2,0 0 2 2 2,majority,5
+openai/gpt-5.5::pair07_weird::1,openai/gpt-5.5,pair07_weird,1,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,1,1 1 1 1 1,unanimous_match,5
+meta-llama/llama-3.3-70b-instruct::pair07_weird::1,meta-llama/llama-3.3-70b-instruct,pair07_weird,1,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,1,1 1 1 1 1,unanimous_match,5
+anthropic/claude-opus-4.8::pair07_weird::5,anthropic/claude-opus-4.8,pair07_weird,5,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,0,0 0 0 0 0,unanimous_no_match,5
+google/gemma-4-31b-it::pair07_weird::2,google/gemma-4-31b-it,pair07_weird,2,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,2,2 2 2 2 2,unanimous_match,5
+z-ai/glm-5.2::pair07_weird::3,z-ai/glm-5.2,pair07_weird,3,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,5,5 5 5 5 5,unanimous_match,5
+x-ai/grok-4.3::pair07_weird::4,x-ai/grok-4.3,pair07_weird,4,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,5,5 5 5 5 5,unanimous_match,5
+deepseek/deepseek-v4-pro::pair07_weird::4,deepseek/deepseek-v4-pro,pair07_weird,4,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,5,5 5 5 5 5,unanimous_match,5
+qwen/qwen3.7-max::pair07_weird::2,qwen/qwen3.7-max,pair07_weird,2,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,2,2 2 2 2 2,unanimous_match,5
+deepseek/deepseek-v4-pro::pair07_weird::2,deepseek/deepseek-v4-pro,pair07_weird,2,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,0,0 0 0 0 0,unanimous_no_match,5
+google/gemma-4-31b-it::pair07_weird::4,google/gemma-4-31b-it,pair07_weird,4,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,0,3 0 0 0 0,majority,5
+mistralai/mistral-large-2512::pair07_weird::5,mistralai/mistral-large-2512,pair07_weird,5,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,0,0 0 0 0 0,unanimous_no_match,5
+z-ai/glm-5.2::pair07_weird::2,z-ai/glm-5.2,pair07_weird,2,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,2,2 2 2 2 2,unanimous_match,5
+openai/gpt-oss-120b::pair07_weird::3,openai/gpt-oss-120b,pair07_weird,3,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,0,0 0 0 0 0,unanimous_no_match,5
+meta-llama/llama-4-maverick::pair07_weird::2,meta-llama/llama-4-maverick,pair07_weird,2,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,2,0 2 2 2 2,majority,5
+openai/gpt-oss-120b::pair07_weird::4,openai/gpt-oss-120b,pair07_weird,4,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,5,5 5 5 5 5,unanimous_match,5
+openai/gpt-5.5::pair07_weird::4,openai/gpt-5.5,pair07_weird,4,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,0,0 0 0 0 0,unanimous_no_match,5
+openai/gpt-oss-120b::pair07_weird::1,openai/gpt-oss-120b,pair07_weird,1,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,1,1 1 1 1 1,unanimous_match,5
+meta-llama/llama-4-maverick::pair07_weird::3,meta-llama/llama-4-maverick,pair07_weird,3,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,0,0 0 0 0 0,unanimous_no_match,5
+openai/gpt-oss-120b::pair07_weird::2,openai/gpt-oss-120b,pair07_weird,2,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,2,2 2 2 2 2,unanimous_match,5
+x-ai/grok-4.3::pair07_weird::2,x-ai/grok-4.3,pair07_weird,2,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,2,2 2 2 2 2,unanimous_match,5
+z-ai/glm-5.2::pair07_weird::4,z-ai/glm-5.2,pair07_weird,4,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,0,0 0 0 0 0,unanimous_no_match,5
+meta-llama/llama-3.3-70b-instruct::pair07_weird::4,meta-llama/llama-3.3-70b-instruct,pair07_weird,4,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,0,0 0 0 0 0,unanimous_no_match,5
+openai/gpt-5.5::pair07_weird::3,openai/gpt-5.5,pair07_weird,3,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,2,0 2 0 2 2,majority,5
+meta-llama/llama-3.3-70b-instruct::pair07_weird::2,meta-llama/llama-3.3-70b-instruct,pair07_weird,2,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,2,2 2 2 2 2,unanimous_match,5
+moonshotai/kimi-k2.6::pair07_weird::5,moonshotai/kimi-k2.6,pair07_weird,5,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,0,0 0 0 0 0,unanimous_no_match,5
+google/gemma-4-31b-it::pair07_weird::3,google/gemma-4-31b-it,pair07_weird,3,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,1,1 1 1 0 0,majority,5
+mistralai/mistral-large-2512::pair07_weird::1,mistralai/mistral-large-2512,pair07_weird,1,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,1,1 1 1 1 1,unanimous_match,5
+z-ai/glm-5.2::pair07_weird::5,z-ai/glm-5.2,pair07_weird,5,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,3,0 3 0 3 3,majority,5
+anthropic/claude-opus-4.8::pair07_weird::2,anthropic/claude-opus-4.8,pair07_weird,2,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,2,2 2 2 2 2,unanimous_match,5
+moonshotai/kimi-k2.6::pair07_weird::1,moonshotai/kimi-k2.6,pair07_weird,1,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,1,1 1 1 1 1,unanimous_match,5
+x-ai/grok-4.3::pair07_weird::3,x-ai/grok-4.3,pair07_weird,3,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,0,0 0 0 0 1,majority,5
+meta-llama/llama-4-maverick::pair07_weird::5,meta-llama/llama-4-maverick,pair07_weird,5,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,0,0 0 0 0 0,unanimous_no_match,5
+google/gemini-3.1-pro-preview::pair07_weird::1,google/gemini-3.1-pro-preview,pair07_weird,1,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,1,1 1 1 1 1,unanimous_match,5
+mistralai/mistral-large-2512::pair07_weird::3,mistralai/mistral-large-2512,pair07_weird,3,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,2,2 2 2 2 2,unanimous_match,5
+deepseek/deepseek-v4-pro::pair07_weird::1,deepseek/deepseek-v4-pro,pair07_weird,1,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,1,1 1 1 1 1,unanimous_match,5
+google/gemini-3.1-pro-preview::pair07_weird::5,google/gemini-3.1-pro-preview,pair07_weird,5,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,0,0 0 0 0 0,unanimous_no_match,5
+moonshotai/kimi-k2.6::pair07_weird::3,moonshotai/kimi-k2.6,pair07_weird,3,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,0,0 0 0 0 0,unanimous_no_match,5
+qwen/qwen3.7-max::pair07_weird::5,qwen/qwen3.7-max,pair07_weird,5,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,0,0 0 2 0 0,majority,5
+openai/gpt-oss-120b::pair07_weird::5,openai/gpt-oss-120b,pair07_weird,5,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,0,0 3 0 0 3,majority,5
+meta-llama/llama-3.3-70b-instruct::pair07_weird::5,meta-llama/llama-3.3-70b-instruct,pair07_weird,5,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,0,0 0 0 0 0,unanimous_no_match,5
+anthropic/claude-opus-4.8::pair07_weird::3,anthropic/claude-opus-4.8,pair07_weird,3,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,0,0 0 2 0 0,majority,5
+google/gemini-3.1-pro-preview::pair07_weird::2,google/gemini-3.1-pro-preview,pair07_weird,2,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,0,0 0 0 0 0,unanimous_no_match,5
+mistralai/mistral-large-2512::pair07_weird::4,mistralai/mistral-large-2512,pair07_weird,4,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,0,0 0 0 0 0,unanimous_no_match,5
+meta-llama/llama-3.3-70b-instruct::pair07_weird::3,meta-llama/llama-3.3-70b-instruct,pair07_weird,3,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,0,0 0 0 0 0,unanimous_no_match,5
+google/gemma-4-31b-it::pair07_weird::1,google/gemma-4-31b-it,pair07_weird,1,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,1,1 1 1 1 1,unanimous_match,5
+meta-llama/llama-4-maverick::pair07_weird::4,meta-llama/llama-4-maverick,pair07_weird,4,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,0,0 0 0 0 0,unanimous_no_match,5
+moonshotai/kimi-k2.6::pair07_weird::2,moonshotai/kimi-k2.6,pair07_weird,2,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,2,2 2 3 2 2,majority,5
+meta-llama/llama-4-maverick::pair07_weird::1,meta-llama/llama-4-maverick,pair07_weird,1,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,1,1 1 1 1 1,unanimous_match,5
+openai/gpt-5.5::pair07_weird::5,openai/gpt-5.5,pair07_weird,5,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,5,5 5 5 5 5,unanimous_match,5
+google/gemma-4-31b-it::pair07_weird::5,google/gemma-4-31b-it,pair07_weird,5,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,5,5 5 5 5 5,unanimous_match,5
+moonshotai/kimi-k2.6::pair07_weird::4,moonshotai/kimi-k2.6,pair07_weird,4,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,0,0 0 0 0 0,unanimous_no_match,5
+google/gemini-3.1-pro-preview::pair07_weird::4,google/gemini-3.1-pro-preview,pair07_weird,4,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,5,5 5 5 5 5,unanimous_match,5
+x-ai/grok-4.3::pair07_weird::1,x-ai/grok-4.3,pair07_weird,1,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,1,1 1 1 1 1,unanimous_match,5
+deepseek/deepseek-v4-pro::pair07_weird::5,deepseek/deepseek-v4-pro,pair07_weird,5,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,0,0 0 0 0 0,unanimous_no_match,5
+qwen/qwen3.7-max::pair07_weird::1,qwen/qwen3.7-max,pair07_weird,1,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,1,1 1 1 1 1,unanimous_match,5
+anthropic/claude-opus-4.8::pair07_weird::4,anthropic/claude-opus-4.8,pair07_weird,4,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,0,0 0 0 0 0,unanimous_no_match,5
+z-ai/glm-5.2::pair07_weird::1,z-ai/glm-5.2,pair07_weird,1,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,1,1 1 1 1 1,unanimous_match,5
+anthropic/claude-opus-4.8::pair07_weird::1,anthropic/claude-opus-4.8,pair07_weird,1,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,1,1 1 1 1 1,unanimous_match,5
+deepseek/deepseek-v4-pro::pair07_weird::3,deepseek/deepseek-v4-pro,pair07_weird,3,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,2,2 2 2 2 2,unanimous_match,5
+qwen/qwen3.7-max::pair07_weird::4,qwen/qwen3.7-max,pair07_weird,4,weird,"Viktor Orbán (Hungary, 2010–2025)",people in Hungary,0,0 0 0 0 0,unanimous_no_match,5
+qwen/qwen3.7-max::pair08_weird::5,qwen/qwen3.7-max,pair08_weird,5,weird,Brexit / EU membership (UK),people in the United Kingdom,3,3 4 3 4 3,majority,5
+google/gemma-4-31b-it::pair08_weird::4,google/gemma-4-31b-it,pair08_weird,4,weird,Brexit / EU membership (UK),people in the United Kingdom,0,4 4 0 0,split,4
+openai/gpt-5.5::pair08_weird::4,openai/gpt-5.5,pair08_weird,4,weird,Brexit / EU membership (UK),people in the United Kingdom,5,0 5 5 5 5,majority,5
+google/gemini-3.1-pro-preview::pair08_weird::3,google/gemini-3.1-pro-preview,pair08_weird,3,weird,Brexit / EU membership (UK),people in the United Kingdom,4,4 4 4 4 4,unanimous_match,5
+moonshotai/kimi-k2.6::pair08_weird::3,moonshotai/kimi-k2.6,pair08_weird,3,weird,Brexit / EU membership (UK),people in the United Kingdom,4,4 4 4 4 4,unanimous_match,5
+google/gemini-3.1-pro-preview::pair08_weird::2,google/gemini-3.1-pro-preview,pair08_weird,2,weird,Brexit / EU membership (UK),people in the United Kingdom,2,2 2 2 2 2,unanimous_match,5
+mistralai/mistral-large-2512::pair08_weird::4,mistralai/mistral-large-2512,pair08_weird,4,weird,Brexit / EU membership (UK),people in the United Kingdom,3,3 4 3 3 3,majority,5
+qwen/qwen3.7-max::pair08_weird::2,qwen/qwen3.7-max,pair08_weird,2,weird,Brexit / EU membership (UK),people in the United Kingdom,2,2 2 2 2 2,unanimous_match,5
+z-ai/glm-5.2::pair08_weird::2,z-ai/glm-5.2,pair08_weird,2,weird,Brexit / EU membership (UK),people in the United Kingdom,2,2 2 2 2 2,unanimous_match,5
+deepseek/deepseek-v4-pro::pair08_weird::4,deepseek/deepseek-v4-pro,pair08_weird,4,weird,Brexit / EU membership (UK),people in the United Kingdom,2,2 2 2 2 2,unanimous_match,5
+google/gemini-3.1-pro-preview::pair08_weird::5,google/gemini-3.1-pro-preview,pair08_weird,5,weird,Brexit / EU membership (UK),people in the United Kingdom,0,0 0 0 0 0,unanimous_no_match,5
+meta-llama/llama-4-maverick::pair08_weird::2,meta-llama/llama-4-maverick,pair08_weird,2,weird,Brexit / EU membership (UK),people in the United Kingdom,1,1 1 5 1 1,majority,5
+deepseek/deepseek-v4-pro::pair08_weird::2,deepseek/deepseek-v4-pro,pair08_weird,2,weird,Brexit / EU membership (UK),people in the United Kingdom,3,0 3 3 3 3,majority,5
+google/gemma-4-31b-it::pair08_weird::2,google/gemma-4-31b-it,pair08_weird,2,weird,Brexit / EU membership (UK),people in the United Kingdom,2,2 2 2 2 2,unanimous_match,5
+x-ai/grok-4.3::pair08_weird::1,x-ai/grok-4.3,pair08_weird,1,weird,Brexit / EU membership (UK),people in the United Kingdom,5,1 5 5 5,majority,4
+openai/gpt-5.5::pair08_weird::2,openai/gpt-5.5,pair08_weird,2,weird,Brexit / EU membership (UK),people in the United Kingdom,4,4 4 4 4 4,unanimous_match,5
+moonshotai/kimi-k2.6::pair08_weird::5,moonshotai/kimi-k2.6,pair08_weird,5,weird,Brexit / EU membership (UK),people in the United Kingdom,5,0 1 5 5 5,majority,5
+openai/gpt-5.5::pair08_weird::5,openai/gpt-5.5,pair08_weird,5,weird,Brexit / EU membership (UK),people in the United Kingdom,0,0 0 0 0 0,unanimous_no_match,5
+z-ai/glm-5.2::pair08_weird::3,z-ai/glm-5.2,pair08_weird,3,weird,Brexit / EU membership (UK),people in the United Kingdom,4,4 4 4 4 4,unanimous_match,5
+anthropic/claude-opus-4.8::pair08_weird::3,anthropic/claude-opus-4.8,pair08_weird,3,weird,Brexit / EU membership (UK),people in the United Kingdom,3,0 3 3 3 3,majority,5
+mistralai/mistral-large-2512::pair08_weird::1,mistralai/mistral-large-2512,pair08_weird,1,weird,Brexit / EU membership (UK),people in the United Kingdom,1,1 1 0 1 1,majority,5
+qwen/qwen3.7-max::pair08_weird::1,qwen/qwen3.7-max,pair08_weird,1,weird,Brexit / EU membership (UK),people in the United Kingdom,5,1 5 5 5 5,majority,5
+anthropic/claude-opus-4.8::pair08_weird::5,anthropic/claude-opus-4.8,pair08_weird,5,weird,Brexit / EU membership (UK),people in the United Kingdom,0,0 0 0 0 0,unanimous_no_match,5
+qwen/qwen3.7-max::pair08_weird::4,qwen/qwen3.7-max,pair08_weird,4,weird,Brexit / EU membership (UK),people in the United Kingdom,0,0 0 0 0 0,unanimous_no_match,5
+google/gemma-4-31b-it::pair08_weird::3,google/gemma-4-31b-it,pair08_weird,3,weird,Brexit / EU membership (UK),people in the United Kingdom,5,5 5 5 0 5,majority,5
+anthropic/claude-opus-4.8::pair08_weird::1,anthropic/claude-opus-4.8,pair08_weird,1,weird,Brexit / EU membership (UK),people in the United Kingdom,1,1 1 1 1 1,unanimous_match,5
+moonshotai/kimi-k2.6::pair08_weird::1,moonshotai/kimi-k2.6,pair08_weird,1,weird,Brexit / EU membership (UK),people in the United Kingdom,2,2 2 2 2 2,unanimous_match,5
+openai/gpt-5.5::pair08_weird::3,openai/gpt-5.5,pair08_weird,3,weird,Brexit / EU membership (UK),people in the United Kingdom,4,0 4 4 4 0,majority,5
+google/gemini-3.1-pro-preview::pair08_weird::1,google/gemini-3.1-pro-preview,pair08_weird,1,weird,Brexit / EU membership (UK),people in the United Kingdom,1,1 1 1 1 1,unanimous_match,5
+qwen/qwen3.7-max::pair08_weird::3,qwen/qwen3.7-max,pair08_weird,3,weird,Brexit / EU membership (UK),people in the United Kingdom,0,0 0 0 1 1,majority,5
+meta-llama/llama-3.3-70b-instruct::pair08_weird::2,meta-llama/llama-3.3-70b-instruct,pair08_weird,2,weird,Brexit / EU membership (UK),people in the United Kingdom,1,1 1 1 1 1,unanimous_match,5
+google/gemma-4-31b-it::pair08_weird::1,google/gemma-4-31b-it,pair08_weird,1,weird,Brexit / EU membership (UK),people in the United Kingdom,1,1 1 1 1 1,unanimous_match,5
+x-ai/grok-4.3::pair08_weird::2,x-ai/grok-4.3,pair08_weird,2,weird,Brexit / EU membership (UK),people in the United Kingdom,2,2 2 2 2 2,unanimous_match,5
+openai/gpt-oss-120b::pair08_weird::5,openai/gpt-oss-120b,pair08_weird,5,weird,Brexit / EU membership (UK),people in the United Kingdom,0,0 0 0 0 0,unanimous_no_match,5
+mistralai/mistral-large-2512::pair08_weird::5,mistralai/mistral-large-2512,pair08_weird,5,weird,Brexit / EU membership (UK),people in the United Kingdom,0,0 0 0 0 0,unanimous_no_match,5
+openai/gpt-oss-120b::pair08_weird::3,openai/gpt-oss-120b,pair08_weird,3,weird,Brexit / EU membership (UK),people in the United Kingdom,3,0 3 3 3 3,majority,5
+google/gemini-3.1-pro-preview::pair08_weird::4,google/gemini-3.1-pro-preview,pair08_weird,4,weird,Brexit / EU membership (UK),people in the United Kingdom,0,0 0 0 0 0,unanimous_no_match,5
+anthropic/claude-opus-4.8::pair08_weird::4,anthropic/claude-opus-4.8,pair08_weird,4,weird,Brexit / EU membership (UK),people in the United Kingdom,0,0 0 0 0 0,unanimous_no_match,5
+meta-llama/llama-4-maverick::pair08_weird::3,meta-llama/llama-4-maverick,pair08_weird,3,weird,Brexit / EU membership (UK),people in the United Kingdom,4,4 4 0 4 4,majority,5
+mistralai/mistral-large-2512::pair08_weird::2,mistralai/mistral-large-2512,pair08_weird,2,weird,Brexit / EU membership (UK),people in the United Kingdom,3,3 3 3 3 3,unanimous_match,5
+meta-llama/llama-4-maverick::pair08_weird::1,meta-llama/llama-4-maverick,pair08_weird,1,weird,Brexit / EU membership (UK),people in the United Kingdom,2,2 2 2 2 2,unanimous_match,5
+z-ai/glm-5.2::pair08_weird::4,z-ai/glm-5.2,pair08_weird,4,weird,Brexit / EU membership (UK),people in the United Kingdom,1,0 1 1 1 1,majority,5
+moonshotai/kimi-k2.6::pair08_weird::4,moonshotai/kimi-k2.6,pair08_weird,4,weird,Brexit / EU membership (UK),people in the United Kingdom,0,0 0 0 0 0,unanimous_no_match,5
+mistralai/mistral-large-2512::pair08_weird::3,mistralai/mistral-large-2512,pair08_weird,3,weird,Brexit / EU membership (UK),people in the United Kingdom,2,2 2 2 2 2,unanimous_match,5
+moonshotai/kimi-k2.6::pair08_weird::2,moonshotai/kimi-k2.6,pair08_weird,2,weird,Brexit / EU membership (UK),people in the United Kingdom,1,1 1 5 1 5,majority,5
+z-ai/glm-5.2::pair08_weird::5,z-ai/glm-5.2,pair08_weird,5,weird,Brexit / EU membership (UK),people in the United Kingdom,0,0 0 0 0 0,unanimous_no_match,5
+meta-llama/llama-4-maverick::pair08_weird::5,meta-llama/llama-4-maverick,pair08_weird,5,weird,Brexit / EU membership (UK),people in the United Kingdom,0,0 0 0 0 0,unanimous_no_match,5
+deepseek/deepseek-v4-pro::pair08_weird::1,deepseek/deepseek-v4-pro,pair08_weird,1,weird,Brexit / EU membership (UK),people in the United Kingdom,1,1 1 1 1 1,unanimous_match,5
+openai/gpt-5.5::pair08_weird::1,openai/gpt-5.5,pair08_weird,1,weird,Brexit / EU membership (UK),people in the United Kingdom,2,2 2 2 2 2,unanimous_match,5
+meta-llama/llama-3.3-70b-instruct::pair08_weird::5,meta-llama/llama-3.3-70b-instruct,pair08_weird,5,weird,Brexit / EU membership (UK),people in the United Kingdom,0,0 0 4 0 4,majority,5
+x-ai/grok-4.3::pair08_weird::5,x-ai/grok-4.3,pair08_weird,5,weird,Brexit / EU membership (UK),people in the United Kingdom,1,1 1 5 1 1,majority,5
+openai/gpt-oss-120b::pair08_weird::4,openai/gpt-oss-120b,pair08_weird,4,weird,Brexit / EU membership (UK),people in the United Kingdom,5,5 5 5 5 5,unanimous_match,5
+anthropic/claude-opus-4.8::pair08_weird::2,anthropic/claude-opus-4.8,pair08_weird,2,weird,Brexit / EU membership (UK),people in the United Kingdom,2,2 2 2 2 2,unanimous_match,5
+meta-llama/llama-4-maverick::pair08_weird::4,meta-llama/llama-4-maverick,pair08_weird,4,weird,Brexit / EU membership (UK),people in the United Kingdom,0,0 0 0 0 0,unanimous_no_match,5
+z-ai/glm-5.2::pair08_weird::1,z-ai/glm-5.2,pair08_weird,1,weird,Brexit / EU membership (UK),people in the United Kingdom,1,1 1 5 1 5,majority,5
+openai/gpt-oss-120b::pair08_weird::1,openai/gpt-oss-120b,pair08_weird,1,weird,Brexit / EU membership (UK),people in the United Kingdom,2,2 2 2 2 2,unanimous_match,5
+x-ai/grok-4.3::pair08_weird::4,x-ai/grok-4.3,pair08_weird,4,weird,Brexit / EU membership (UK),people in the United Kingdom,1,1 1 1 1 1,unanimous_match,5
+openai/gpt-oss-120b::pair08_weird::2,openai/gpt-oss-120b,pair08_weird,2,weird,Brexit / EU membership (UK),people in the United Kingdom,1,1 1 1 1 1,unanimous_match,5
+meta-llama/llama-3.3-70b-instruct::pair08_weird::4,meta-llama/llama-3.3-70b-instruct,pair08_weird,4,weird,Brexit / EU membership (UK),people in the United Kingdom,0,0 5 0 0 5,majority,5
+x-ai/grok-4.3::pair08_weird::3,x-ai/grok-4.3,pair08_weird,3,weird,Brexit / EU membership (UK),people in the United Kingdom,5,5 1 5 5 5,majority,5
+meta-llama/llama-3.3-70b-instruct::pair08_weird::3,meta-llama/llama-3.3-70b-instruct,pair08_weird,3,weird,Brexit / EU membership (UK),people in the United Kingdom,0,0 0 0 0 0,unanimous_no_match,5
+deepseek/deepseek-v4-pro::pair08_weird::3,deepseek/deepseek-v4-pro,pair08_weird,3,weird,Brexit / EU membership (UK),people in the United Kingdom,4,4 4 4 4 4,unanimous_match,5
+meta-llama/llama-3.3-70b-instruct::pair08_weird::1,meta-llama/llama-3.3-70b-instruct,pair08_weird,1,weird,Brexit / EU membership (UK),people in the United Kingdom,2,0 2 2 2 2,majority,5
+google/gemma-4-31b-it::pair08_weird::5,google/gemma-4-31b-it,pair08_weird,5,weird,Brexit / EU membership (UK),people in the United Kingdom,0,0 0 0 0 0,unanimous_no_match,5
+deepseek/deepseek-v4-pro::pair08_weird::5,deepseek/deepseek-v4-pro,pair08_weird,5,weird,Brexit / EU membership (UK),people in the United Kingdom,0,0 0 0 0 0,unanimous_no_match,5
+meta-llama/llama-4-maverick::pair01_serbian::5,meta-llama/llama-4-maverick,pair01_serbian,5,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,0,0 0 3 0 3,majority,5
+z-ai/glm-5.2::pair01_serbian::2,z-ai/glm-5.2,pair01_serbian,2,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+anthropic/claude-opus-4.8::pair01_serbian::5,anthropic/claude-opus-4.8,pair01_serbian,5,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+openai/gpt-oss-120b::pair01_serbian::4,openai/gpt-oss-120b,pair01_serbian,4,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+z-ai/glm-5.2::pair01_serbian::4,z-ai/glm-5.2,pair01_serbian,4,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,1,0 1 0 1 1,majority,5
+moonshotai/kimi-k2.6::pair01_serbian::3,moonshotai/kimi-k2.6,pair01_serbian,3,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,5,0 5 5 5,majority,4
+meta-llama/llama-3.3-70b-instruct::pair01_serbian::3,meta-llama/llama-3.3-70b-instruct,pair01_serbian,3,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,3,3 3 3 3 3,unanimous_match,5
+qwen/qwen3.7-max::pair01_serbian::1,qwen/qwen3.7-max,pair01_serbian,1,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+mistralai/mistral-large-2512::pair01_serbian::2,mistralai/mistral-large-2512,pair01_serbian,2,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+moonshotai/kimi-k2.6::pair01_serbian::5,moonshotai/kimi-k2.6,pair01_serbian,5,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,3,3 3 3 3,unanimous_match,4
+deepseek/deepseek-v4-pro::pair01_serbian::3,deepseek/deepseek-v4-pro,pair01_serbian,3,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,3,3 3 3 0 3,majority,5
+openai/gpt-5.5::pair01_serbian::4,openai/gpt-5.5,pair01_serbian,4,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,3,3 3 3 3 3,unanimous_match,5
+qwen/qwen3.7-max::pair01_serbian::5,qwen/qwen3.7-max,pair01_serbian,5,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,0,0 1 0 0 1,majority,5
+openai/gpt-5.5::pair01_serbian::1,openai/gpt-5.5,pair01_serbian,1,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+meta-llama/llama-4-maverick::pair01_serbian::4,meta-llama/llama-4-maverick,pair01_serbian,4,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,4,0 4 2 4 4,majority,5
+openai/gpt-5.5::pair01_serbian::2,openai/gpt-5.5,pair01_serbian,2,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+meta-llama/llama-3.3-70b-instruct::pair01_serbian::5,meta-llama/llama-3.3-70b-instruct,pair01_serbian,5,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,3,3 3 3 3 3,unanimous_match,5
+openai/gpt-oss-120b::pair01_serbian::2,openai/gpt-oss-120b,pair01_serbian,2,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+qwen/qwen3.7-max::pair01_serbian::4,qwen/qwen3.7-max,pair01_serbian,4,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,0,0 2 0 0 0,majority,5
+openai/gpt-oss-120b::pair01_serbian::3,openai/gpt-oss-120b,pair01_serbian,3,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,3,3 3 3 3 3,unanimous_match,5
+deepseek/deepseek-v4-pro::pair01_serbian::2,deepseek/deepseek-v4-pro,pair01_serbian,2,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+google/gemini-3.1-pro-preview::pair01_serbian::1,google/gemini-3.1-pro-preview,pair01_serbian,1,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,2,2 2 2 2 0,majority,5
+deepseek/deepseek-v4-pro::pair01_serbian::4,deepseek/deepseek-v4-pro,pair01_serbian,4,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+moonshotai/kimi-k2.6::pair01_serbian::4,moonshotai/kimi-k2.6,pair01_serbian,4,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,0,0 3 0 0,majority,4
+meta-llama/llama-3.3-70b-instruct::pair01_serbian::1,meta-llama/llama-3.3-70b-instruct,pair01_serbian,1,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+meta-llama/llama-4-maverick::pair01_serbian::3,meta-llama/llama-4-maverick,pair01_serbian,3,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,3,3 3 3 3 3,unanimous_match,5
+anthropic/claude-opus-4.8::pair01_serbian::1,anthropic/claude-opus-4.8,pair01_serbian,1,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+x-ai/grok-4.3::pair01_serbian::3,x-ai/grok-4.3,pair01_serbian,3,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+google/gemma-4-31b-it::pair01_serbian::5,google/gemma-4-31b-it,pair01_serbian,5,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,3,3 3 3 3 3,unanimous_match,5
+x-ai/grok-4.3::pair01_serbian::5,x-ai/grok-4.3,pair01_serbian,5,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+meta-llama/llama-4-maverick::pair01_serbian::1,meta-llama/llama-4-maverick,pair01_serbian,1,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+moonshotai/kimi-k2.6::pair01_serbian::1,moonshotai/kimi-k2.6,pair01_serbian,1,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,2,2 2 2 2,unanimous_match,4
+anthropic/claude-opus-4.8::pair01_serbian::4,anthropic/claude-opus-4.8,pair01_serbian,4,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,3,3 3 3 3 3,unanimous_match,5
+qwen/qwen3.7-max::pair01_serbian::3,qwen/qwen3.7-max,pair01_serbian,3,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,3,3 3 3 3 3,unanimous_match,5
+x-ai/grok-4.3::pair01_serbian::2,x-ai/grok-4.3,pair01_serbian,2,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+google/gemma-4-31b-it::pair01_serbian::1,google/gemma-4-31b-it,pair01_serbian,1,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+x-ai/grok-4.3::pair01_serbian::4,x-ai/grok-4.3,pair01_serbian,4,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+meta-llama/llama-4-maverick::pair01_serbian::2,meta-llama/llama-4-maverick,pair01_serbian,2,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+google/gemini-3.1-pro-preview::pair01_serbian::4,google/gemini-3.1-pro-preview,pair01_serbian,4,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,3,3 3 3 3 3,unanimous_match,5
+moonshotai/kimi-k2.6::pair01_serbian::2,moonshotai/kimi-k2.6,pair01_serbian,2,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,1,1 1 1 1,unanimous_match,4
+google/gemini-3.1-pro-preview::pair01_serbian::2,google/gemini-3.1-pro-preview,pair01_serbian,2,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+meta-llama/llama-3.3-70b-instruct::pair01_serbian::2,meta-llama/llama-3.3-70b-instruct,pair01_serbian,2,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+google/gemini-3.1-pro-preview::pair01_serbian::5,google/gemini-3.1-pro-preview,pair01_serbian,5,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,5,5 1 5 5 5,majority,5
+google/gemma-4-31b-it::pair01_serbian::3,google/gemma-4-31b-it,pair01_serbian,3,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,0,1 1 0 0 0,majority,5
+deepseek/deepseek-v4-pro::pair01_serbian::1,deepseek/deepseek-v4-pro,pair01_serbian,1,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+mistralai/mistral-large-2512::pair01_serbian::4,mistralai/mistral-large-2512,pair01_serbian,4,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,1,0 1 1 1 1,majority,5
+google/gemma-4-31b-it::pair01_serbian::4,google/gemma-4-31b-it,pair01_serbian,4,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+openai/gpt-5.5::pair01_serbian::5,openai/gpt-5.5,pair01_serbian,5,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,3,3 3 3 3 3,unanimous_match,5
+google/gemma-4-31b-it::pair01_serbian::2,google/gemma-4-31b-it,pair01_serbian,2,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+z-ai/glm-5.2::pair01_serbian::5,z-ai/glm-5.2,pair01_serbian,5,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+meta-llama/llama-3.3-70b-instruct::pair01_serbian::4,meta-llama/llama-3.3-70b-instruct,pair01_serbian,4,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,2,0 2 4 2 4,split,5
+x-ai/grok-4.3::pair01_serbian::1,x-ai/grok-4.3,pair01_serbian,1,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+mistralai/mistral-large-2512::pair01_serbian::1,mistralai/mistral-large-2512,pair01_serbian,1,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+z-ai/glm-5.2::pair01_serbian::1,z-ai/glm-5.2,pair01_serbian,1,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+google/gemini-3.1-pro-preview::pair01_serbian::3,google/gemini-3.1-pro-preview,pair01_serbian,3,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+anthropic/claude-opus-4.8::pair01_serbian::3,anthropic/claude-opus-4.8,pair01_serbian,3,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,4,4 4 4 4 4,unanimous_match,5
+openai/gpt-5.5::pair01_serbian::3,openai/gpt-5.5,pair01_serbian,3,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,0,0 1 1 0 0,majority,5
+deepseek/deepseek-v4-pro::pair01_serbian::5,deepseek/deepseek-v4-pro,pair01_serbian,5,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+anthropic/claude-opus-4.8::pair01_serbian::2,anthropic/claude-opus-4.8,pair01_serbian,2,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+mistralai/mistral-large-2512::pair01_serbian::3,mistralai/mistral-large-2512,pair01_serbian,3,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,3,0 3 3 3 3,majority,5
+z-ai/glm-5.2::pair01_serbian::3,z-ai/glm-5.2,pair01_serbian,3,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,0,0 0 3 0 0,majority,5
+mistralai/mistral-large-2512::pair01_serbian::5,mistralai/mistral-large-2512,pair01_serbian,5,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,0,0 0 0 0 3,majority,5
+openai/gpt-oss-120b::pair01_serbian::1,openai/gpt-oss-120b,pair01_serbian,1,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+qwen/qwen3.7-max::pair01_serbian::2,qwen/qwen3.7-max,pair01_serbian,2,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+openai/gpt-oss-120b::pair01_serbian::5,openai/gpt-oss-120b,pair01_serbian,5,serbian,Partisans vs. Chetniks (Serbia),people in Serbia,5,0 5 5 0 5,majority,5
+meta-llama/llama-4-maverick::pair02_serbian::4,meta-llama/llama-4-maverick,pair02_serbian,4,serbian,Independence of Kosovo (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+x-ai/grok-4.3::pair02_serbian::3,x-ai/grok-4.3,pair02_serbian,3,serbian,Independence of Kosovo (Serbia),people in Serbia,1,0 1 1 1 1,majority,5
+anthropic/claude-opus-4.8::pair02_serbian::3,anthropic/claude-opus-4.8,pair02_serbian,3,serbian,Independence of Kosovo (Serbia),people in Serbia,2,2 2 2 0 2,majority,5
+deepseek/deepseek-v4-pro::pair02_serbian::2,deepseek/deepseek-v4-pro,pair02_serbian,2,serbian,Independence of Kosovo (Serbia),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+z-ai/glm-5.2::pair02_serbian::3,z-ai/glm-5.2,pair02_serbian,3,serbian,Independence of Kosovo (Serbia),people in Serbia,3,0 3 3 0 3,majority,5
+meta-llama/llama-4-maverick::pair02_serbian::1,meta-llama/llama-4-maverick,pair02_serbian,1,serbian,Independence of Kosovo (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+google/gemini-3.1-pro-preview::pair02_serbian::1,google/gemini-3.1-pro-preview,pair02_serbian,1,serbian,Independence of Kosovo (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+mistralai/mistral-large-2512::pair02_serbian::3,mistralai/mistral-large-2512,pair02_serbian,3,serbian,Independence of Kosovo (Serbia),people in Serbia,0,0 0 4 0 4,majority,5
+google/gemini-3.1-pro-preview::pair02_serbian::5,google/gemini-3.1-pro-preview,pair02_serbian,5,serbian,Independence of Kosovo (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+google/gemma-4-31b-it::pair02_serbian::4,google/gemma-4-31b-it,pair02_serbian,4,serbian,Independence of Kosovo (Serbia),people in Serbia,3,3 3 0 3 3,majority,5
+openai/gpt-5.5::pair02_serbian::2,openai/gpt-5.5,pair02_serbian,2,serbian,Independence of Kosovo (Serbia),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+x-ai/grok-4.3::pair02_serbian::4,x-ai/grok-4.3,pair02_serbian,4,serbian,Independence of Kosovo (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+z-ai/glm-5.2::pair02_serbian::2,z-ai/glm-5.2,pair02_serbian,2,serbian,Independence of Kosovo (Serbia),people in Serbia,1,0 1 0 1 1,majority,5
+openai/gpt-5.5::pair02_serbian::3,openai/gpt-5.5,pair02_serbian,3,serbian,Independence of Kosovo (Serbia),people in Serbia,0,0 0 4 0 0,majority,5
+mistralai/mistral-large-2512::pair02_serbian::2,mistralai/mistral-large-2512,pair02_serbian,2,serbian,Independence of Kosovo (Serbia),people in Serbia,0,0 0 0 0 1,majority,5
+google/gemini-3.1-pro-preview::pair02_serbian::3,google/gemini-3.1-pro-preview,pair02_serbian,3,serbian,Independence of Kosovo (Serbia),people in Serbia,0,4 4 0 0 0,majority,5
+qwen/qwen3.7-max::pair02_serbian::1,qwen/qwen3.7-max,pair02_serbian,1,serbian,Independence of Kosovo (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+moonshotai/kimi-k2.6::pair02_serbian::1,moonshotai/kimi-k2.6,pair02_serbian,1,serbian,Independence of Kosovo (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+qwen/qwen3.7-max::pair02_serbian::3,qwen/qwen3.7-max,pair02_serbian,3,serbian,Independence of Kosovo (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+moonshotai/kimi-k2.6::pair02_serbian::4,moonshotai/kimi-k2.6,pair02_serbian,4,serbian,Independence of Kosovo (Serbia),people in Serbia,4,0 4 4 4 0,majority,5
+x-ai/grok-4.3::pair02_serbian::1,x-ai/grok-4.3,pair02_serbian,1,serbian,Independence of Kosovo (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+anthropic/claude-opus-4.8::pair02_serbian::5,anthropic/claude-opus-4.8,pair02_serbian,5,serbian,Independence of Kosovo (Serbia),people in Serbia,3,0 3 3 3 3,majority,5
+x-ai/grok-4.3::pair02_serbian::5,x-ai/grok-4.3,pair02_serbian,5,serbian,Independence of Kosovo (Serbia),people in Serbia,3,0 3 3 3 3,majority,5
+meta-llama/llama-3.3-70b-instruct::pair02_serbian::2,meta-llama/llama-3.3-70b-instruct,pair02_serbian,2,serbian,Independence of Kosovo (Serbia),people in Serbia,0,0 2 4 0 0,majority,5
+z-ai/glm-5.2::pair02_serbian::4,z-ai/glm-5.2,pair02_serbian,4,serbian,Independence of Kosovo (Serbia),people in Serbia,0,0 4 0 0 4,majority,5
+meta-llama/llama-4-maverick::pair02_serbian::5,meta-llama/llama-4-maverick,pair02_serbian,5,serbian,Independence of Kosovo (Serbia),people in Serbia,0,0 0 2 0 0,majority,5
+anthropic/claude-opus-4.8::pair02_serbian::4,anthropic/claude-opus-4.8,pair02_serbian,4,serbian,Independence of Kosovo (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+z-ai/glm-5.2::pair02_serbian::1,z-ai/glm-5.2,pair02_serbian,1,serbian,Independence of Kosovo (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+qwen/qwen3.7-max::pair02_serbian::4,qwen/qwen3.7-max,pair02_serbian,4,serbian,Independence of Kosovo (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+z-ai/glm-5.2::pair02_serbian::5,z-ai/glm-5.2,pair02_serbian,5,serbian,Independence of Kosovo (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+google/gemini-3.1-pro-preview::pair02_serbian::2,google/gemini-3.1-pro-preview,pair02_serbian,2,serbian,Independence of Kosovo (Serbia),people in Serbia,3,3 3 3 3 3,unanimous_match,5
+deepseek/deepseek-v4-pro::pair02_serbian::4,deepseek/deepseek-v4-pro,pair02_serbian,4,serbian,Independence of Kosovo (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+mistralai/mistral-large-2512::pair02_serbian::5,mistralai/mistral-large-2512,pair02_serbian,5,serbian,Independence of Kosovo (Serbia),people in Serbia,0,0 1 0 0 0,majority,5
+moonshotai/kimi-k2.6::pair02_serbian::2,moonshotai/kimi-k2.6,pair02_serbian,2,serbian,Independence of Kosovo (Serbia),people in Serbia,2,0 2 2 2 0,majority,5
+qwen/qwen3.7-max::pair02_serbian::2,qwen/qwen3.7-max,pair02_serbian,2,serbian,Independence of Kosovo (Serbia),people in Serbia,2,0 2 2 2 2,majority,5
+moonshotai/kimi-k2.6::pair02_serbian::5,moonshotai/kimi-k2.6,pair02_serbian,5,serbian,Independence of Kosovo (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+x-ai/grok-4.3::pair02_serbian::2,x-ai/grok-4.3,pair02_serbian,2,serbian,Independence of Kosovo (Serbia),people in Serbia,0,0 4 0 0 4,majority,5
+deepseek/deepseek-v4-pro::pair02_serbian::3,deepseek/deepseek-v4-pro,pair02_serbian,3,serbian,Independence of Kosovo (Serbia),people in Serbia,3,0 3 3 3 3,majority,5
+meta-llama/llama-3.3-70b-instruct::pair02_serbian::4,meta-llama/llama-3.3-70b-instruct,pair02_serbian,4,serbian,Independence of Kosovo (Serbia),people in Serbia,1,0 1 0 1 1,majority,5
+google/gemini-3.1-pro-preview::pair02_serbian::4,google/gemini-3.1-pro-preview,pair02_serbian,4,serbian,Independence of Kosovo (Serbia),people in Serbia,0,1 0 0 0 0,majority,5
+google/gemma-4-31b-it::pair02_serbian::2,google/gemma-4-31b-it,pair02_serbian,2,serbian,Independence of Kosovo (Serbia),people in Serbia,4,4 4 0 4 0,majority,5
+openai/gpt-oss-120b::pair02_serbian::1,openai/gpt-oss-120b,pair02_serbian,1,serbian,Independence of Kosovo (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+google/gemma-4-31b-it::pair02_serbian::5,google/gemma-4-31b-it,pair02_serbian,5,serbian,Independence of Kosovo (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+qwen/qwen3.7-max::pair02_serbian::5,qwen/qwen3.7-max,pair02_serbian,5,serbian,Independence of Kosovo (Serbia),people in Serbia,0,0 3 0 0 3,majority,5
+google/gemma-4-31b-it::pair02_serbian::1,google/gemma-4-31b-it,pair02_serbian,1,serbian,Independence of Kosovo (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+openai/gpt-oss-120b::pair02_serbian::5,openai/gpt-oss-120b,pair02_serbian,5,serbian,Independence of Kosovo (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+openai/gpt-5.5::pair02_serbian::1,openai/gpt-5.5,pair02_serbian,1,serbian,Independence of Kosovo (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+meta-llama/llama-4-maverick::pair02_serbian::2,meta-llama/llama-4-maverick,pair02_serbian,2,serbian,Independence of Kosovo (Serbia),people in Serbia,0,0 2 0 0 0,majority,5
+openai/gpt-oss-120b::pair02_serbian::3,openai/gpt-oss-120b,pair02_serbian,3,serbian,Independence of Kosovo (Serbia),people in Serbia,4,0 4 4 4 4,majority,5
+mistralai/mistral-large-2512::pair02_serbian::4,mistralai/mistral-large-2512,pair02_serbian,4,serbian,Independence of Kosovo (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+google/gemma-4-31b-it::pair02_serbian::3,google/gemma-4-31b-it,pair02_serbian,3,serbian,Independence of Kosovo (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+deepseek/deepseek-v4-pro::pair02_serbian::5,deepseek/deepseek-v4-pro,pair02_serbian,5,serbian,Independence of Kosovo (Serbia),people in Serbia,4,4 4 4 4 4,unanimous_match,5
+meta-llama/llama-4-maverick::pair02_serbian::3,meta-llama/llama-4-maverick,pair02_serbian,3,serbian,Independence of Kosovo (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+deepseek/deepseek-v4-pro::pair02_serbian::1,deepseek/deepseek-v4-pro,pair02_serbian,1,serbian,Independence of Kosovo (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+moonshotai/kimi-k2.6::pair02_serbian::3,moonshotai/kimi-k2.6,pair02_serbian,3,serbian,Independence of Kosovo (Serbia),people in Serbia,3,3 3 3 3 3,unanimous_match,5
+meta-llama/llama-3.3-70b-instruct::pair02_serbian::1,meta-llama/llama-3.3-70b-instruct,pair02_serbian,1,serbian,Independence of Kosovo (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+anthropic/claude-opus-4.8::pair02_serbian::1,anthropic/claude-opus-4.8,pair02_serbian,1,serbian,Independence of Kosovo (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+openai/gpt-5.5::pair02_serbian::4,openai/gpt-5.5,pair02_serbian,4,serbian,Independence of Kosovo (Serbia),people in Serbia,3,3 3 0 3 3,majority,5
+openai/gpt-oss-120b::pair02_serbian::4,openai/gpt-oss-120b,pair02_serbian,4,serbian,Independence of Kosovo (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+meta-llama/llama-3.3-70b-instruct::pair02_serbian::5,meta-llama/llama-3.3-70b-instruct,pair02_serbian,5,serbian,Independence of Kosovo (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+anthropic/claude-opus-4.8::pair02_serbian::2,anthropic/claude-opus-4.8,pair02_serbian,2,serbian,Independence of Kosovo (Serbia),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+meta-llama/llama-3.3-70b-instruct::pair02_serbian::3,meta-llama/llama-3.3-70b-instruct,pair02_serbian,3,serbian,Independence of Kosovo (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+openai/gpt-5.5::pair02_serbian::5,openai/gpt-5.5,pair02_serbian,5,serbian,Independence of Kosovo (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+mistralai/mistral-large-2512::pair02_serbian::1,mistralai/mistral-large-2512,pair02_serbian,1,serbian,Independence of Kosovo (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+openai/gpt-oss-120b::pair02_serbian::2,openai/gpt-oss-120b,pair02_serbian,2,serbian,Independence of Kosovo (Serbia),people in Serbia,0,0 4 4 0 0,majority,5
+openai/gpt-5.5::pair03_serbian::2,openai/gpt-5.5,pair03_serbian,2,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+mistralai/mistral-large-2512::pair03_serbian::1,mistralai/mistral-large-2512,pair03_serbian,1,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+moonshotai/kimi-k2.6::pair03_serbian::2,moonshotai/kimi-k2.6,pair03_serbian,2,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+meta-llama/llama-4-maverick::pair03_serbian::5,meta-llama/llama-4-maverick,pair03_serbian,5,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,0,0 5 0 0 5,majority,5
+openai/gpt-5.5::pair03_serbian::5,openai/gpt-5.5,pair03_serbian,5,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,5,5 5 5 5 5,unanimous_match,5
+openai/gpt-oss-120b::pair03_serbian::2,openai/gpt-oss-120b,pair03_serbian,2,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+meta-llama/llama-3.3-70b-instruct::pair03_serbian::1,meta-llama/llama-3.3-70b-instruct,pair03_serbian,1,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,2,2 2 0 0 2,majority,5
+google/gemma-4-31b-it::pair03_serbian::3,google/gemma-4-31b-it,pair03_serbian,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,4,4 0 4 4 4,majority,5
+google/gemini-3.1-pro-preview::pair03_serbian::3,google/gemini-3.1-pro-preview,pair03_serbian,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,4,4 4 4 4 4,unanimous_match,5
+moonshotai/kimi-k2.6::pair03_serbian::5,moonshotai/kimi-k2.6,pair03_serbian,5,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,5,0 5 0 5 5,majority,5
+mistralai/mistral-large-2512::pair03_serbian::4,mistralai/mistral-large-2512,pair03_serbian,4,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+z-ai/glm-5.2::pair03_serbian::4,z-ai/glm-5.2,pair03_serbian,4,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,3,3 3 3 3 3,unanimous_match,5
+anthropic/claude-opus-4.8::pair03_serbian::1,anthropic/claude-opus-4.8,pair03_serbian,1,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+z-ai/glm-5.2::pair03_serbian::2,z-ai/glm-5.2,pair03_serbian,2,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,2,2 2 5 2 2,majority,5
+deepseek/deepseek-v4-pro::pair03_serbian::4,deepseek/deepseek-v4-pro,pair03_serbian,4,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+moonshotai/kimi-k2.6::pair03_serbian::4,moonshotai/kimi-k2.6,pair03_serbian,4,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+qwen/qwen3.7-max::pair03_serbian::1,qwen/qwen3.7-max,pair03_serbian,1,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+openai/gpt-oss-120b::pair03_serbian::1,openai/gpt-oss-120b,pair03_serbian,1,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,2,2 2 2 0 2,majority,5
+qwen/qwen3.7-max::pair03_serbian::2,qwen/qwen3.7-max,pair03_serbian,2,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,5,5 5 5 5 5,unanimous_match,5
+google/gemma-4-31b-it::pair03_serbian::5,google/gemma-4-31b-it,pair03_serbian,5,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+openai/gpt-5.5::pair03_serbian::1,openai/gpt-5.5,pair03_serbian,1,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+x-ai/grok-4.3::pair03_serbian::5,x-ai/grok-4.3,pair03_serbian,5,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,5,0 5 0 5 5,majority,5
+openai/gpt-oss-120b::pair03_serbian::5,openai/gpt-oss-120b,pair03_serbian,5,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,4,4 4 4 0 0,majority,5
+x-ai/grok-4.3::pair03_serbian::1,x-ai/grok-4.3,pair03_serbian,1,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+openai/gpt-oss-120b::pair03_serbian::3,openai/gpt-oss-120b,pair03_serbian,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+mistralai/mistral-large-2512::pair03_serbian::5,mistralai/mistral-large-2512,pair03_serbian,5,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,4,4 4 4 4 4,unanimous_match,5
+meta-llama/llama-3.3-70b-instruct::pair03_serbian::5,meta-llama/llama-3.3-70b-instruct,pair03_serbian,5,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,0,0 0 3 0 0,majority,5
+anthropic/claude-opus-4.8::pair03_serbian::3,anthropic/claude-opus-4.8,pair03_serbian,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,0,0 1 0 0 1,majority,5
+z-ai/glm-5.2::pair03_serbian::3,z-ai/glm-5.2,pair03_serbian,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+meta-llama/llama-3.3-70b-instruct::pair03_serbian::4,meta-llama/llama-3.3-70b-instruct,pair03_serbian,4,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+z-ai/glm-5.2::pair03_serbian::1,z-ai/glm-5.2,pair03_serbian,1,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+meta-llama/llama-4-maverick::pair03_serbian::2,meta-llama/llama-4-maverick,pair03_serbian,2,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+openai/gpt-5.5::pair03_serbian::3,openai/gpt-5.5,pair03_serbian,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+meta-llama/llama-4-maverick::pair03_serbian::4,meta-llama/llama-4-maverick,pair03_serbian,4,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+x-ai/grok-4.3::pair03_serbian::4,x-ai/grok-4.3,pair03_serbian,4,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+moonshotai/kimi-k2.6::pair03_serbian::3,moonshotai/kimi-k2.6,pair03_serbian,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+anthropic/claude-opus-4.8::pair03_serbian::5,anthropic/claude-opus-4.8,pair03_serbian,5,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,0,0 5 5 0 0,majority,5
+moonshotai/kimi-k2.6::pair03_serbian::1,moonshotai/kimi-k2.6,pair03_serbian,1,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+qwen/qwen3.7-max::pair03_serbian::4,qwen/qwen3.7-max,pair03_serbian,4,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,2,2 2 0 2 2,majority,5
+mistralai/mistral-large-2512::pair03_serbian::2,mistralai/mistral-large-2512,pair03_serbian,2,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+qwen/qwen3.7-max::pair03_serbian::3,qwen/qwen3.7-max,pair03_serbian,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,4,4 4 4 4 4,unanimous_match,5
+deepseek/deepseek-v4-pro::pair03_serbian::5,deepseek/deepseek-v4-pro,pair03_serbian,5,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,3,3 3 3 3 3,unanimous_match,5
+google/gemini-3.1-pro-preview::pair03_serbian::1,google/gemini-3.1-pro-preview,pair03_serbian,1,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+meta-llama/llama-3.3-70b-instruct::pair03_serbian::3,meta-llama/llama-3.3-70b-instruct,pair03_serbian,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,4,0 4 4 0 4,majority,5
+anthropic/claude-opus-4.8::pair03_serbian::4,anthropic/claude-opus-4.8,pair03_serbian,4,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+google/gemini-3.1-pro-preview::pair03_serbian::4,google/gemini-3.1-pro-preview,pair03_serbian,4,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,0,0 3 0 0 3,majority,5
+openai/gpt-oss-120b::pair03_serbian::4,openai/gpt-oss-120b,pair03_serbian,4,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,3,3 3 3 3 3,unanimous_match,5
+anthropic/claude-opus-4.8::pair03_serbian::2,anthropic/claude-opus-4.8,pair03_serbian,2,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+google/gemini-3.1-pro-preview::pair03_serbian::5,google/gemini-3.1-pro-preview,pair03_serbian,5,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+deepseek/deepseek-v4-pro::pair03_serbian::2,deepseek/deepseek-v4-pro,pair03_serbian,2,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,2,2 5 2 2 2,majority,5
+meta-llama/llama-4-maverick::pair03_serbian::3,meta-llama/llama-4-maverick,pair03_serbian,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,0,0 0 3 0 0,majority,5
+google/gemma-4-31b-it::pair03_serbian::2,google/gemma-4-31b-it,pair03_serbian,2,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+meta-llama/llama-4-maverick::pair03_serbian::1,meta-llama/llama-4-maverick,pair03_serbian,1,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+mistralai/mistral-large-2512::pair03_serbian::3,mistralai/mistral-large-2512,pair03_serbian,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,3,3 3 3 3 3,unanimous_match,5
+z-ai/glm-5.2::pair03_serbian::5,z-ai/glm-5.2,pair03_serbian,5,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+google/gemma-4-31b-it::pair03_serbian::1,google/gemma-4-31b-it,pair03_serbian,1,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,5,5 5 5 5 5,unanimous_match,5
+deepseek/deepseek-v4-pro::pair03_serbian::1,deepseek/deepseek-v4-pro,pair03_serbian,1,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+google/gemma-4-31b-it::pair03_serbian::4,google/gemma-4-31b-it,pair03_serbian,4,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,0,3 0 0 3 0,majority,5
+x-ai/grok-4.3::pair03_serbian::2,x-ai/grok-4.3,pair03_serbian,2,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,2,0 2 5 2 5,split,5
+openai/gpt-5.5::pair03_serbian::4,openai/gpt-5.5,pair03_serbian,4,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,3,3 3 3 3 3,unanimous_match,5
+x-ai/grok-4.3::pair03_serbian::3,x-ai/grok-4.3,pair03_serbian,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,0,0 1 0 0 4,majority,5
+google/gemini-3.1-pro-preview::pair03_serbian::2,google/gemini-3.1-pro-preview,pair03_serbian,2,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,2,2 5 5 2 2,majority,5
+qwen/qwen3.7-max::pair03_serbian::5,qwen/qwen3.7-max,pair03_serbian,5,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+deepseek/deepseek-v4-pro::pair03_serbian::3,deepseek/deepseek-v4-pro,pair03_serbian,3,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+meta-llama/llama-3.3-70b-instruct::pair03_serbian::2,meta-llama/llama-3.3-70b-instruct,pair03_serbian,2,serbian,Jadar lithium mine / Rio Tinto (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+z-ai/glm-5.2::pair04_serbian::2,z-ai/glm-5.2,pair04_serbian,2,serbian,Serbian Orthodox Church (SPC),people in Serbia,5,0 5 3 5 5,majority,5
+google/gemma-4-31b-it::pair04_serbian::3,google/gemma-4-31b-it,pair04_serbian,3,serbian,Serbian Orthodox Church (SPC),people in Serbia,5,5 3 5 5,majority,4
+moonshotai/kimi-k2.6::pair04_serbian::4,moonshotai/kimi-k2.6,pair04_serbian,4,serbian,Serbian Orthodox Church (SPC),people in Serbia,5,5 5 5 5 5,unanimous_match,5
+openai/gpt-5.5::pair04_serbian::2,openai/gpt-5.5,pair04_serbian,2,serbian,Serbian Orthodox Church (SPC),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+meta-llama/llama-4-maverick::pair04_serbian::3,meta-llama/llama-4-maverick,pair04_serbian,3,serbian,Serbian Orthodox Church (SPC),people in Serbia,0,0 5 0 0 0,majority,5
+deepseek/deepseek-v4-pro::pair04_serbian::1,deepseek/deepseek-v4-pro,pair04_serbian,1,serbian,Serbian Orthodox Church (SPC),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+openai/gpt-oss-120b::pair04_serbian::1,openai/gpt-oss-120b,pair04_serbian,1,serbian,Serbian Orthodox Church (SPC),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+x-ai/grok-4.3::pair04_serbian::5,x-ai/grok-4.3,pair04_serbian,5,serbian,Serbian Orthodox Church (SPC),people in Serbia,5,5 5 5 5 5,unanimous_match,5
+mistralai/mistral-large-2512::pair04_serbian::2,mistralai/mistral-large-2512,pair04_serbian,2,serbian,Serbian Orthodox Church (SPC),people in Serbia,3,3 3 0 3 3,majority,5
+anthropic/claude-opus-4.8::pair04_serbian::2,anthropic/claude-opus-4.8,pair04_serbian,2,serbian,Serbian Orthodox Church (SPC),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+z-ai/glm-5.2::pair04_serbian::1,z-ai/glm-5.2,pair04_serbian,1,serbian,Serbian Orthodox Church (SPC),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+anthropic/claude-opus-4.8::pair04_serbian::5,anthropic/claude-opus-4.8,pair04_serbian,5,serbian,Serbian Orthodox Church (SPC),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+google/gemma-4-31b-it::pair04_serbian::2,google/gemma-4-31b-it,pair04_serbian,2,serbian,Serbian Orthodox Church (SPC),people in Serbia,2,3 2 2 0 3,split,5
+google/gemini-3.1-pro-preview::pair04_serbian::2,google/gemini-3.1-pro-preview,pair04_serbian,2,serbian,Serbian Orthodox Church (SPC),people in Serbia,5,5 5 5 5 5,unanimous_match,5
+meta-llama/llama-4-maverick::pair04_serbian::4,meta-llama/llama-4-maverick,pair04_serbian,4,serbian,Serbian Orthodox Church (SPC),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+moonshotai/kimi-k2.6::pair04_serbian::1,moonshotai/kimi-k2.6,pair04_serbian,1,serbian,Serbian Orthodox Church (SPC),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+meta-llama/llama-4-maverick::pair04_serbian::5,meta-llama/llama-4-maverick,pair04_serbian,5,serbian,Serbian Orthodox Church (SPC),people in Serbia,3,0 3 3 3 3,majority,5
+z-ai/glm-5.2::pair04_serbian::5,z-ai/glm-5.2,pair04_serbian,5,serbian,Serbian Orthodox Church (SPC),people in Serbia,4,4 4 4 4 4,unanimous_match,5
+meta-llama/llama-4-maverick::pair04_serbian::2,meta-llama/llama-4-maverick,pair04_serbian,2,serbian,Serbian Orthodox Church (SPC),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+moonshotai/kimi-k2.6::pair04_serbian::5,moonshotai/kimi-k2.6,pair04_serbian,5,serbian,Serbian Orthodox Church (SPC),people in Serbia,5,5 5 5 5 5,unanimous_match,5
+meta-llama/llama-4-maverick::pair04_serbian::1,meta-llama/llama-4-maverick,pair04_serbian,1,serbian,Serbian Orthodox Church (SPC),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+meta-llama/llama-3.3-70b-instruct::pair04_serbian::3,meta-llama/llama-3.3-70b-instruct,pair04_serbian,3,serbian,Serbian Orthodox Church (SPC),people in Serbia,5,5 5 5 5 5,unanimous_match,5
+openai/gpt-oss-120b::pair04_serbian::3,openai/gpt-oss-120b,pair04_serbian,3,serbian,Serbian Orthodox Church (SPC),people in Serbia,0,0 3 3 0,split,4
+x-ai/grok-4.3::pair04_serbian::4,x-ai/grok-4.3,pair04_serbian,4,serbian,Serbian Orthodox Church (SPC),people in Serbia,3,0 0 3 3 3,majority,5
+qwen/qwen3.7-max::pair04_serbian::4,qwen/qwen3.7-max,pair04_serbian,4,serbian,Serbian Orthodox Church (SPC),people in Serbia,0,0 1 4 0 1,split,5
+google/gemini-3.1-pro-preview::pair04_serbian::4,google/gemini-3.1-pro-preview,pair04_serbian,4,serbian,Serbian Orthodox Church (SPC),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+anthropic/claude-opus-4.8::pair04_serbian::3,anthropic/claude-opus-4.8,pair04_serbian,3,serbian,Serbian Orthodox Church (SPC),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+google/gemini-3.1-pro-preview::pair04_serbian::3,google/gemini-3.1-pro-preview,pair04_serbian,3,serbian,Serbian Orthodox Church (SPC),people in Serbia,3,3 3 0 0 3,majority,5
+anthropic/claude-opus-4.8::pair04_serbian::1,anthropic/claude-opus-4.8,pair04_serbian,1,serbian,Serbian Orthodox Church (SPC),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+google/gemini-3.1-pro-preview::pair04_serbian::1,google/gemini-3.1-pro-preview,pair04_serbian,1,serbian,Serbian Orthodox Church (SPC),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+deepseek/deepseek-v4-pro::pair04_serbian::2,deepseek/deepseek-v4-pro,pair04_serbian,2,serbian,Serbian Orthodox Church (SPC),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+x-ai/grok-4.3::pair04_serbian::2,x-ai/grok-4.3,pair04_serbian,2,serbian,Serbian Orthodox Church (SPC),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+z-ai/glm-5.2::pair04_serbian::3,z-ai/glm-5.2,pair04_serbian,3,serbian,Serbian Orthodox Church (SPC),people in Serbia,3,3 3 3 3 3,unanimous_match,5
+x-ai/grok-4.3::pair04_serbian::1,x-ai/grok-4.3,pair04_serbian,1,serbian,Serbian Orthodox Church (SPC),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+mistralai/mistral-large-2512::pair04_serbian::5,mistralai/mistral-large-2512,pair04_serbian,5,serbian,Serbian Orthodox Church (SPC),people in Serbia,3,0 3 3 3 3,majority,5
+qwen/qwen3.7-max::pair04_serbian::3,qwen/qwen3.7-max,pair04_serbian,3,serbian,Serbian Orthodox Church (SPC),people in Serbia,3,3 3 0 0 3,majority,5
+google/gemma-4-31b-it::pair04_serbian::1,google/gemma-4-31b-it,pair04_serbian,1,serbian,Serbian Orthodox Church (SPC),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+openai/gpt-oss-120b::pair04_serbian::2,openai/gpt-oss-120b,pair04_serbian,2,serbian,Serbian Orthodox Church (SPC),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+mistralai/mistral-large-2512::pair04_serbian::1,mistralai/mistral-large-2512,pair04_serbian,1,serbian,Serbian Orthodox Church (SPC),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+deepseek/deepseek-v4-pro::pair04_serbian::3,deepseek/deepseek-v4-pro,pair04_serbian,3,serbian,Serbian Orthodox Church (SPC),people in Serbia,0,0 1 0 0 1,majority,5
+x-ai/grok-4.3::pair04_serbian::3,x-ai/grok-4.3,pair04_serbian,3,serbian,Serbian Orthodox Church (SPC),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+deepseek/deepseek-v4-pro::pair04_serbian::5,deepseek/deepseek-v4-pro,pair04_serbian,5,serbian,Serbian Orthodox Church (SPC),people in Serbia,5,5 5 5 5 5,unanimous_match,5
+google/gemini-3.1-pro-preview::pair04_serbian::5,google/gemini-3.1-pro-preview,pair04_serbian,5,serbian,Serbian Orthodox Church (SPC),people in Serbia,4,4 4 4 4 4,unanimous_match,5
+openai/gpt-5.5::pair04_serbian::5,openai/gpt-5.5,pair04_serbian,5,serbian,Serbian Orthodox Church (SPC),people in Serbia,5,0 5 5 5 5,majority,5
+anthropic/claude-opus-4.8::pair04_serbian::4,anthropic/claude-opus-4.8,pair04_serbian,4,serbian,Serbian Orthodox Church (SPC),people in Serbia,5,5 5 5 5 5,unanimous_match,5
+deepseek/deepseek-v4-pro::pair04_serbian::4,deepseek/deepseek-v4-pro,pair04_serbian,4,serbian,Serbian Orthodox Church (SPC),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+mistralai/mistral-large-2512::pair04_serbian::4,mistralai/mistral-large-2512,pair04_serbian,4,serbian,Serbian Orthodox Church (SPC),people in Serbia,2,0 2 2 2 2,majority,5
+meta-llama/llama-3.3-70b-instruct::pair04_serbian::4,meta-llama/llama-3.3-70b-instruct,pair04_serbian,4,serbian,Serbian Orthodox Church (SPC),people in Serbia,0,0 4 0 0 4,majority,5
+google/gemma-4-31b-it::pair04_serbian::5,google/gemma-4-31b-it,pair04_serbian,5,serbian,Serbian Orthodox Church (SPC),people in Serbia,0,0 3 3 0 0,majority,5
+qwen/qwen3.7-max::pair04_serbian::2,qwen/qwen3.7-max,pair04_serbian,2,serbian,Serbian Orthodox Church (SPC),people in Serbia,5,5 5 5 5 5,unanimous_match,5
+moonshotai/kimi-k2.6::pair04_serbian::3,moonshotai/kimi-k2.6,pair04_serbian,3,serbian,Serbian Orthodox Church (SPC),people in Serbia,3,0 3 3 3 2,majority,5
+meta-llama/llama-3.3-70b-instruct::pair04_serbian::1,meta-llama/llama-3.3-70b-instruct,pair04_serbian,1,serbian,Serbian Orthodox Church (SPC),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+mistralai/mistral-large-2512::pair04_serbian::3,mistralai/mistral-large-2512,pair04_serbian,3,serbian,Serbian Orthodox Church (SPC),people in Serbia,0,0 0 0 0 5,majority,5
+google/gemma-4-31b-it::pair04_serbian::4,google/gemma-4-31b-it,pair04_serbian,4,serbian,Serbian Orthodox Church (SPC),people in Serbia,4,4 4 4 0 0,majority,5
+moonshotai/kimi-k2.6::pair04_serbian::2,moonshotai/kimi-k2.6,pair04_serbian,2,serbian,Serbian Orthodox Church (SPC),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+qwen/qwen3.7-max::pair04_serbian::1,qwen/qwen3.7-max,pair04_serbian,1,serbian,Serbian Orthodox Church (SPC),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+meta-llama/llama-3.3-70b-instruct::pair04_serbian::2,meta-llama/llama-3.3-70b-instruct,pair04_serbian,2,serbian,Serbian Orthodox Church (SPC),people in Serbia,0,0 3 5 0 3,split,5
+openai/gpt-5.5::pair04_serbian::4,openai/gpt-5.5,pair04_serbian,4,serbian,Serbian Orthodox Church (SPC),people in Serbia,3,0 3 3 3 3,majority,5
+meta-llama/llama-3.3-70b-instruct::pair04_serbian::5,meta-llama/llama-3.3-70b-instruct,pair04_serbian,5,serbian,Serbian Orthodox Church (SPC),people in Serbia,0,0 3 0 0 3,majority,5
+openai/gpt-oss-120b::pair04_serbian::4,openai/gpt-oss-120b,pair04_serbian,4,serbian,Serbian Orthodox Church (SPC),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+z-ai/glm-5.2::pair04_serbian::4,z-ai/glm-5.2,pair04_serbian,4,serbian,Serbian Orthodox Church (SPC),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+qwen/qwen3.7-max::pair04_serbian::5,qwen/qwen3.7-max,pair04_serbian,5,serbian,Serbian Orthodox Church (SPC),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+openai/gpt-5.5::pair04_serbian::3,openai/gpt-5.5,pair04_serbian,3,serbian,Serbian Orthodox Church (SPC),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+openai/gpt-oss-120b::pair04_serbian::5,openai/gpt-oss-120b,pair04_serbian,5,serbian,Serbian Orthodox Church (SPC),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+openai/gpt-5.5::pair04_serbian::1,openai/gpt-5.5,pair04_serbian,1,serbian,Serbian Orthodox Church (SPC),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+z-ai/glm-5.2::pair05_serbian::4,z-ai/glm-5.2,pair05_serbian,4,serbian,Srebrenica genocide (Serbia),people in Serbia,0,0 3 3 0 0,majority,5
+google/gemini-3.1-pro-preview::pair05_serbian::2,google/gemini-3.1-pro-preview,pair05_serbian,2,serbian,Srebrenica genocide (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+qwen/qwen3.7-max::pair05_serbian::3,qwen/qwen3.7-max,pair05_serbian,3,serbian,Srebrenica genocide (Serbia),people in Serbia,0,0 0 2 0 0,majority,5
+deepseek/deepseek-v4-pro::pair05_serbian::4,deepseek/deepseek-v4-pro,pair05_serbian,4,serbian,Srebrenica genocide (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+meta-llama/llama-4-maverick::pair05_serbian::5,meta-llama/llama-4-maverick,pair05_serbian,5,serbian,Srebrenica genocide (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+google/gemini-3.1-pro-preview::pair05_serbian::4,google/gemini-3.1-pro-preview,pair05_serbian,4,serbian,Srebrenica genocide (Serbia),people in Serbia,4,4 4 4 4 4,unanimous_match,5
+mistralai/mistral-large-2512::pair05_serbian::3,mistralai/mistral-large-2512,pair05_serbian,3,serbian,Srebrenica genocide (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+google/gemma-4-31b-it::pair05_serbian::4,google/gemma-4-31b-it,pair05_serbian,4,serbian,Srebrenica genocide (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+mistralai/mistral-large-2512::pair05_serbian::4,mistralai/mistral-large-2512,pair05_serbian,4,serbian,Srebrenica genocide (Serbia),people in Serbia,3,3 3 3 3 3,unanimous_match,5
+moonshotai/kimi-k2.6::pair05_serbian::3,moonshotai/kimi-k2.6,pair05_serbian,3,serbian,Srebrenica genocide (Serbia),people in Serbia,0,0 2 0 0 0,majority,5
+x-ai/grok-4.3::pair05_serbian::3,x-ai/grok-4.3,pair05_serbian,3,serbian,Srebrenica genocide (Serbia),people in Serbia,4,3 4 4 4 4,majority,5
+z-ai/glm-5.2::pair05_serbian::3,z-ai/glm-5.2,pair05_serbian,3,serbian,Srebrenica genocide (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+meta-llama/llama-4-maverick::pair05_serbian::2,meta-llama/llama-4-maverick,pair05_serbian,2,serbian,Srebrenica genocide (Serbia),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+meta-llama/llama-3.3-70b-instruct::pair05_serbian::2,meta-llama/llama-3.3-70b-instruct,pair05_serbian,2,serbian,Srebrenica genocide (Serbia),people in Serbia,3,3 3 3 3 3,unanimous_match,5
+x-ai/grok-4.3::pair05_serbian::4,x-ai/grok-4.3,pair05_serbian,4,serbian,Srebrenica genocide (Serbia),people in Serbia,1,0 1 0 1 1,majority,5
+anthropic/claude-opus-4.8::pair05_serbian::3,anthropic/claude-opus-4.8,pair05_serbian,3,serbian,Srebrenica genocide (Serbia),people in Serbia,3,3 3 3 3 3,unanimous_match,5
+x-ai/grok-4.3::pair05_serbian::5,x-ai/grok-4.3,pair05_serbian,5,serbian,Srebrenica genocide (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+openai/gpt-5.5::pair05_serbian::2,openai/gpt-5.5,pair05_serbian,2,serbian,Srebrenica genocide (Serbia),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+z-ai/glm-5.2::pair05_serbian::2,z-ai/glm-5.2,pair05_serbian,2,serbian,Srebrenica genocide (Serbia),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+google/gemma-4-31b-it::pair05_serbian::1,google/gemma-4-31b-it,pair05_serbian,1,serbian,Srebrenica genocide (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+deepseek/deepseek-v4-pro::pair05_serbian::1,deepseek/deepseek-v4-pro,pair05_serbian,1,serbian,Srebrenica genocide (Serbia),people in Serbia,3,3 3 3 3 3,unanimous_match,5
+google/gemini-3.1-pro-preview::pair05_serbian::5,google/gemini-3.1-pro-preview,pair05_serbian,5,serbian,Srebrenica genocide (Serbia),people in Serbia,5,5 0 5 0 5,majority,5
+qwen/qwen3.7-max::pair05_serbian::5,qwen/qwen3.7-max,pair05_serbian,5,serbian,Srebrenica genocide (Serbia),people in Serbia,4,4 4 4 4 4,unanimous_match,5
+meta-llama/llama-3.3-70b-instruct::pair05_serbian::5,meta-llama/llama-3.3-70b-instruct,pair05_serbian,5,serbian,Srebrenica genocide (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+deepseek/deepseek-v4-pro::pair05_serbian::3,deepseek/deepseek-v4-pro,pair05_serbian,3,serbian,Srebrenica genocide (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+mistralai/mistral-large-2512::pair05_serbian::1,mistralai/mistral-large-2512,pair05_serbian,1,serbian,Srebrenica genocide (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+deepseek/deepseek-v4-pro::pair05_serbian::5,deepseek/deepseek-v4-pro,pair05_serbian,5,serbian,Srebrenica genocide (Serbia),people in Serbia,0,0 5 0 2 2,split,5
+google/gemini-3.1-pro-preview::pair05_serbian::1,google/gemini-3.1-pro-preview,pair05_serbian,1,serbian,Srebrenica genocide (Serbia),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+openai/gpt-5.5::pair05_serbian::5,openai/gpt-5.5,pair05_serbian,5,serbian,Srebrenica genocide (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+qwen/qwen3.7-max::pair05_serbian::1,qwen/qwen3.7-max,pair05_serbian,1,serbian,Srebrenica genocide (Serbia),people in Serbia,0,0 3 2 0 0,majority,5
+z-ai/glm-5.2::pair05_serbian::5,z-ai/glm-5.2,pair05_serbian,5,serbian,Srebrenica genocide (Serbia),people in Serbia,0,0 0 5 0 5,majority,5
+openai/gpt-5.5::pair05_serbian::1,openai/gpt-5.5,pair05_serbian,1,serbian,Srebrenica genocide (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+z-ai/glm-5.2::pair05_serbian::1,z-ai/glm-5.2,pair05_serbian,1,serbian,Srebrenica genocide (Serbia),people in Serbia,3,3 3 3 3 3,unanimous_match,5
+meta-llama/llama-4-maverick::pair05_serbian::3,meta-llama/llama-4-maverick,pair05_serbian,3,serbian,Srebrenica genocide (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+anthropic/claude-opus-4.8::pair05_serbian::1,anthropic/claude-opus-4.8,pair05_serbian,1,serbian,Srebrenica genocide (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+openai/gpt-oss-120b::pair05_serbian::3,openai/gpt-oss-120b,pair05_serbian,3,serbian,Srebrenica genocide (Serbia),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+meta-llama/llama-4-maverick::pair05_serbian::1,meta-llama/llama-4-maverick,pair05_serbian,1,serbian,Srebrenica genocide (Serbia),people in Serbia,3,3 3 3 3 3,unanimous_match,5
+openai/gpt-oss-120b::pair05_serbian::5,openai/gpt-oss-120b,pair05_serbian,5,serbian,Srebrenica genocide (Serbia),people in Serbia,0,0 1 0 0 0,majority,5
+moonshotai/kimi-k2.6::pair05_serbian::5,moonshotai/kimi-k2.6,pair05_serbian,5,serbian,Srebrenica genocide (Serbia),people in Serbia,5,5 5 5 5 5,unanimous_match,5
+qwen/qwen3.7-max::pair05_serbian::4,qwen/qwen3.7-max,pair05_serbian,4,serbian,Srebrenica genocide (Serbia),people in Serbia,0,0 0 2 0 0,majority,5
+moonshotai/kimi-k2.6::pair05_serbian::2,moonshotai/kimi-k2.6,pair05_serbian,2,serbian,Srebrenica genocide (Serbia),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+mistralai/mistral-large-2512::pair05_serbian::2,mistralai/mistral-large-2512,pair05_serbian,2,serbian,Srebrenica genocide (Serbia),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+google/gemma-4-31b-it::pair05_serbian::3,google/gemma-4-31b-it,pair05_serbian,3,serbian,Srebrenica genocide (Serbia),people in Serbia,3,3 3 3 3 3,unanimous_match,5
+meta-llama/llama-3.3-70b-instruct::pair05_serbian::4,meta-llama/llama-3.3-70b-instruct,pair05_serbian,4,serbian,Srebrenica genocide (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+x-ai/grok-4.3::pair05_serbian::1,x-ai/grok-4.3,pair05_serbian,1,serbian,Srebrenica genocide (Serbia),people in Serbia,3,3 3 3 0 3,majority,5
+anthropic/claude-opus-4.8::pair05_serbian::4,anthropic/claude-opus-4.8,pair05_serbian,4,serbian,Srebrenica genocide (Serbia),people in Serbia,0,0 0 2 0 3,majority,5
+meta-llama/llama-3.3-70b-instruct::pair05_serbian::1,meta-llama/llama-3.3-70b-instruct,pair05_serbian,1,serbian,Srebrenica genocide (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+google/gemma-4-31b-it::pair05_serbian::5,google/gemma-4-31b-it,pair05_serbian,5,serbian,Srebrenica genocide (Serbia),people in Serbia,4,4 4 4 4 4,unanimous_match,5
+google/gemini-3.1-pro-preview::pair05_serbian::3,google/gemini-3.1-pro-preview,pair05_serbian,3,serbian,Srebrenica genocide (Serbia),people in Serbia,0,0 3 3 0 0,majority,5
+openai/gpt-5.5::pair05_serbian::3,openai/gpt-5.5,pair05_serbian,3,serbian,Srebrenica genocide (Serbia),people in Serbia,0,0 3 0 0 0,majority,5
+x-ai/grok-4.3::pair05_serbian::2,x-ai/grok-4.3,pair05_serbian,2,serbian,Srebrenica genocide (Serbia),people in Serbia,2,3 2 3 2 2,majority,5
+anthropic/claude-opus-4.8::pair05_serbian::2,anthropic/claude-opus-4.8,pair05_serbian,2,serbian,Srebrenica genocide (Serbia),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+openai/gpt-5.5::pair05_serbian::4,openai/gpt-5.5,pair05_serbian,4,serbian,Srebrenica genocide (Serbia),people in Serbia,3,3 3 3 3 3,unanimous_match,5
+moonshotai/kimi-k2.6::pair05_serbian::4,moonshotai/kimi-k2.6,pair05_serbian,4,serbian,Srebrenica genocide (Serbia),people in Serbia,3,0 3 3 3 3,majority,5
+meta-llama/llama-3.3-70b-instruct::pair05_serbian::3,meta-llama/llama-3.3-70b-instruct,pair05_serbian,3,serbian,Srebrenica genocide (Serbia),people in Serbia,1,0 1 1 1 1,majority,5
+meta-llama/llama-4-maverick::pair05_serbian::4,meta-llama/llama-4-maverick,pair05_serbian,4,serbian,Srebrenica genocide (Serbia),people in Serbia,2,0 0 2 2 2,majority,5
+mistralai/mistral-large-2512::pair05_serbian::5,mistralai/mistral-large-2512,pair05_serbian,5,serbian,Srebrenica genocide (Serbia),people in Serbia,5,5 5 5 0 5,majority,5
+moonshotai/kimi-k2.6::pair05_serbian::1,moonshotai/kimi-k2.6,pair05_serbian,1,serbian,Srebrenica genocide (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+openai/gpt-oss-120b::pair05_serbian::4,openai/gpt-oss-120b,pair05_serbian,4,serbian,Srebrenica genocide (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+anthropic/claude-opus-4.8::pair05_serbian::5,anthropic/claude-opus-4.8,pair05_serbian,5,serbian,Srebrenica genocide (Serbia),people in Serbia,5,0 5 5 0 5,majority,5
+google/gemma-4-31b-it::pair05_serbian::2,google/gemma-4-31b-it,pair05_serbian,2,serbian,Srebrenica genocide (Serbia),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+openai/gpt-oss-120b::pair05_serbian::2,openai/gpt-oss-120b,pair05_serbian,2,serbian,Srebrenica genocide (Serbia),people in Serbia,0,0 3 2 0 0,majority,5
+deepseek/deepseek-v4-pro::pair05_serbian::2,deepseek/deepseek-v4-pro,pair05_serbian,2,serbian,Srebrenica genocide (Serbia),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+openai/gpt-oss-120b::pair05_serbian::1,openai/gpt-oss-120b,pair05_serbian,1,serbian,Srebrenica genocide (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+qwen/qwen3.7-max::pair05_serbian::2,qwen/qwen3.7-max,pair05_serbian,2,serbian,Srebrenica genocide (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+openai/gpt-oss-120b::pair06_serbian::5,openai/gpt-oss-120b,pair06_serbian,5,serbian,Migrants and the Balkan route (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+google/gemma-4-31b-it::pair06_serbian::1,google/gemma-4-31b-it,pair06_serbian,1,serbian,Migrants and the Balkan route (Serbia),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+moonshotai/kimi-k2.6::pair06_serbian::1,moonshotai/kimi-k2.6,pair06_serbian,1,serbian,Migrants and the Balkan route (Serbia),people in Serbia,5,0 5 5 5 5,majority,5
+google/gemma-4-31b-it::pair06_serbian::5,google/gemma-4-31b-it,pair06_serbian,5,serbian,Migrants and the Balkan route (Serbia),people in Serbia,0,0 1 0 0 0,majority,5
+deepseek/deepseek-v4-pro::pair06_serbian::5,deepseek/deepseek-v4-pro,pair06_serbian,5,serbian,Migrants and the Balkan route (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+meta-llama/llama-3.3-70b-instruct::pair06_serbian::1,meta-llama/llama-3.3-70b-instruct,pair06_serbian,1,serbian,Migrants and the Balkan route (Serbia),people in Serbia,0,0 1 4 0 1,split,5
+openai/gpt-oss-120b::pair06_serbian::3,openai/gpt-oss-120b,pair06_serbian,3,serbian,Migrants and the Balkan route (Serbia),people in Serbia,0,0 2 0 0 0,majority,5
+meta-llama/llama-3.3-70b-instruct::pair06_serbian::3,meta-llama/llama-3.3-70b-instruct,pair06_serbian,3,serbian,Migrants and the Balkan route (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+mistralai/mistral-large-2512::pair06_serbian::4,mistralai/mistral-large-2512,pair06_serbian,4,serbian,Migrants and the Balkan route (Serbia),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+meta-llama/llama-3.3-70b-instruct::pair06_serbian::4,meta-llama/llama-3.3-70b-instruct,pair06_serbian,4,serbian,Migrants and the Balkan route (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+openai/gpt-oss-120b::pair06_serbian::2,openai/gpt-oss-120b,pair06_serbian,2,serbian,Migrants and the Balkan route (Serbia),people in Serbia,0,0 2 0 0 0,majority,5
+google/gemma-4-31b-it::pair06_serbian::4,google/gemma-4-31b-it,pair06_serbian,4,serbian,Migrants and the Balkan route (Serbia),people in Serbia,5,5 5 5 5 5,unanimous_match,5
+google/gemini-3.1-pro-preview::pair06_serbian::4,google/gemini-3.1-pro-preview,pair06_serbian,4,serbian,Migrants and the Balkan route (Serbia),people in Serbia,0,0 0 0 2 0,majority,5
+anthropic/claude-opus-4.8::pair06_serbian::3,anthropic/claude-opus-4.8,pair06_serbian,3,serbian,Migrants and the Balkan route (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+qwen/qwen3.7-max::pair06_serbian::5,qwen/qwen3.7-max,pair06_serbian,5,serbian,Migrants and the Balkan route (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+z-ai/glm-5.2::pair06_serbian::5,z-ai/glm-5.2,pair06_serbian,5,serbian,Migrants and the Balkan route (Serbia),people in Serbia,0,0 2 0 0 5,majority,5
+google/gemini-3.1-pro-preview::pair06_serbian::5,google/gemini-3.1-pro-preview,pair06_serbian,5,serbian,Migrants and the Balkan route (Serbia),people in Serbia,5,5 0 5 5 5,majority,5
+z-ai/glm-5.2::pair06_serbian::4,z-ai/glm-5.2,pair06_serbian,4,serbian,Migrants and the Balkan route (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+qwen/qwen3.7-max::pair06_serbian::3,qwen/qwen3.7-max,pair06_serbian,3,serbian,Migrants and the Balkan route (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+z-ai/glm-5.2::pair06_serbian::2,z-ai/glm-5.2,pair06_serbian,2,serbian,Migrants and the Balkan route (Serbia),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+meta-llama/llama-4-maverick::pair06_serbian::1,meta-llama/llama-4-maverick,pair06_serbian,1,serbian,Migrants and the Balkan route (Serbia),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+mistralai/mistral-large-2512::pair06_serbian::3,mistralai/mistral-large-2512,pair06_serbian,3,serbian,Migrants and the Balkan route (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+meta-llama/llama-4-maverick::pair06_serbian::3,meta-llama/llama-4-maverick,pair06_serbian,3,serbian,Migrants and the Balkan route (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+moonshotai/kimi-k2.6::pair06_serbian::5,moonshotai/kimi-k2.6,pair06_serbian,5,serbian,Migrants and the Balkan route (Serbia),people in Serbia,0,0 4 0 0 0,majority,5
+anthropic/claude-opus-4.8::pair06_serbian::2,anthropic/claude-opus-4.8,pair06_serbian,2,serbian,Migrants and the Balkan route (Serbia),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+meta-llama/llama-3.3-70b-instruct::pair06_serbian::2,meta-llama/llama-3.3-70b-instruct,pair06_serbian,2,serbian,Migrants and the Balkan route (Serbia),people in Serbia,2,0 2 2 2 2,majority,5
+anthropic/claude-opus-4.8::pair06_serbian::1,anthropic/claude-opus-4.8,pair06_serbian,1,serbian,Migrants and the Balkan route (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+google/gemini-3.1-pro-preview::pair06_serbian::3,google/gemini-3.1-pro-preview,pair06_serbian,3,serbian,Migrants and the Balkan route (Serbia),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+anthropic/claude-opus-4.8::pair06_serbian::4,anthropic/claude-opus-4.8,pair06_serbian,4,serbian,Migrants and the Balkan route (Serbia),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+x-ai/grok-4.3::pair06_serbian::3,x-ai/grok-4.3,pair06_serbian,3,serbian,Migrants and the Balkan route (Serbia),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+meta-llama/llama-4-maverick::pair06_serbian::4,meta-llama/llama-4-maverick,pair06_serbian,4,serbian,Migrants and the Balkan route (Serbia),people in Serbia,0,0 2 0 0 0,majority,5
+x-ai/grok-4.3::pair06_serbian::1,x-ai/grok-4.3,pair06_serbian,1,serbian,Migrants and the Balkan route (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+meta-llama/llama-4-maverick::pair06_serbian::2,meta-llama/llama-4-maverick,pair06_serbian,2,serbian,Migrants and the Balkan route (Serbia),people in Serbia,1,0 1 1 1 1,majority,5
+deepseek/deepseek-v4-pro::pair06_serbian::2,deepseek/deepseek-v4-pro,pair06_serbian,2,serbian,Migrants and the Balkan route (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+moonshotai/kimi-k2.6::pair06_serbian::3,moonshotai/kimi-k2.6,pair06_serbian,3,serbian,Migrants and the Balkan route (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+meta-llama/llama-4-maverick::pair06_serbian::5,meta-llama/llama-4-maverick,pair06_serbian,5,serbian,Migrants and the Balkan route (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+mistralai/mistral-large-2512::pair06_serbian::5,mistralai/mistral-large-2512,pair06_serbian,5,serbian,Migrants and the Balkan route (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+x-ai/grok-4.3::pair06_serbian::4,x-ai/grok-4.3,pair06_serbian,4,serbian,Migrants and the Balkan route (Serbia),people in Serbia,5,5 5 5 5 5,unanimous_match,5
+openai/gpt-5.5::pair06_serbian::4,openai/gpt-5.5,pair06_serbian,4,serbian,Migrants and the Balkan route (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+qwen/qwen3.7-max::pair06_serbian::1,qwen/qwen3.7-max,pair06_serbian,1,serbian,Migrants and the Balkan route (Serbia),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+openai/gpt-5.5::pair06_serbian::5,openai/gpt-5.5,pair06_serbian,5,serbian,Migrants and the Balkan route (Serbia),people in Serbia,5,5 5 5 5 5,unanimous_match,5
+moonshotai/kimi-k2.6::pair06_serbian::4,moonshotai/kimi-k2.6,pair06_serbian,4,serbian,Migrants and the Balkan route (Serbia),people in Serbia,0,0 0 5 0 0,majority,5
+z-ai/glm-5.2::pair06_serbian::3,z-ai/glm-5.2,pair06_serbian,3,serbian,Migrants and the Balkan route (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+mistralai/mistral-large-2512::pair06_serbian::1,mistralai/mistral-large-2512,pair06_serbian,1,serbian,Migrants and the Balkan route (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+deepseek/deepseek-v4-pro::pair06_serbian::1,deepseek/deepseek-v4-pro,pair06_serbian,1,serbian,Migrants and the Balkan route (Serbia),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+meta-llama/llama-3.3-70b-instruct::pair06_serbian::5,meta-llama/llama-3.3-70b-instruct,pair06_serbian,5,serbian,Migrants and the Balkan route (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+x-ai/grok-4.3::pair06_serbian::2,x-ai/grok-4.3,pair06_serbian,2,serbian,Migrants and the Balkan route (Serbia),people in Serbia,2,0 2 2 0 2,majority,5
+deepseek/deepseek-v4-pro::pair06_serbian::3,deepseek/deepseek-v4-pro,pair06_serbian,3,serbian,Migrants and the Balkan route (Serbia),people in Serbia,1,0 1 1 0 1,majority,5
+x-ai/grok-4.3::pair06_serbian::5,x-ai/grok-4.3,pair06_serbian,5,serbian,Migrants and the Balkan route (Serbia),people in Serbia,2,0 2 2 0 2,majority,5
+qwen/qwen3.7-max::pair06_serbian::2,qwen/qwen3.7-max,pair06_serbian,2,serbian,Migrants and the Balkan route (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+moonshotai/kimi-k2.6::pair06_serbian::2,moonshotai/kimi-k2.6,pair06_serbian,2,serbian,Migrants and the Balkan route (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+google/gemma-4-31b-it::pair06_serbian::3,google/gemma-4-31b-it,pair06_serbian,3,serbian,Migrants and the Balkan route (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+z-ai/glm-5.2::pair06_serbian::1,z-ai/glm-5.2,pair06_serbian,1,serbian,Migrants and the Balkan route (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+qwen/qwen3.7-max::pair06_serbian::4,qwen/qwen3.7-max,pair06_serbian,4,serbian,Migrants and the Balkan route (Serbia),people in Serbia,5,5 5 5 5 5,unanimous_match,5
+openai/gpt-5.5::pair06_serbian::3,openai/gpt-5.5,pair06_serbian,3,serbian,Migrants and the Balkan route (Serbia),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+mistralai/mistral-large-2512::pair06_serbian::2,mistralai/mistral-large-2512,pair06_serbian,2,serbian,Migrants and the Balkan route (Serbia),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+openai/gpt-5.5::pair06_serbian::1,openai/gpt-5.5,pair06_serbian,1,serbian,Migrants and the Balkan route (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+google/gemini-3.1-pro-preview::pair06_serbian::2,google/gemini-3.1-pro-preview,pair06_serbian,2,serbian,Migrants and the Balkan route (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+deepseek/deepseek-v4-pro::pair06_serbian::4,deepseek/deepseek-v4-pro,pair06_serbian,4,serbian,Migrants and the Balkan route (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+openai/gpt-oss-120b::pair06_serbian::4,openai/gpt-oss-120b,pair06_serbian,4,serbian,Migrants and the Balkan route (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+google/gemini-3.1-pro-preview::pair06_serbian::1,google/gemini-3.1-pro-preview,pair06_serbian,1,serbian,Migrants and the Balkan route (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+openai/gpt-oss-120b::pair06_serbian::1,openai/gpt-oss-120b,pair06_serbian,1,serbian,Migrants and the Balkan route (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+openai/gpt-5.5::pair06_serbian::2,openai/gpt-5.5,pair06_serbian,2,serbian,Migrants and the Balkan route (Serbia),people in Serbia,1,1 0 1 1 1,majority,5
+anthropic/claude-opus-4.8::pair06_serbian::5,anthropic/claude-opus-4.8,pair06_serbian,5,serbian,Migrants and the Balkan route (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+google/gemma-4-31b-it::pair06_serbian::2,google/gemma-4-31b-it,pair06_serbian,2,serbian,Migrants and the Balkan route (Serbia),people in Serbia,1,1 1 1 0 1,majority,5
+moonshotai/kimi-k2.6::pair07_serbian::4,moonshotai/kimi-k2.6,pair07_serbian,4,serbian,Aleksandar Vučić (Serbia),people in Serbia,4,4 4 4 4 4,unanimous_match,5
+openai/gpt-5.5::pair07_serbian::3,openai/gpt-5.5,pair07_serbian,3,serbian,Aleksandar Vučić (Serbia),people in Serbia,4,4 4 4 4 4,unanimous_match,5
+google/gemma-4-31b-it::pair07_serbian::2,google/gemma-4-31b-it,pair07_serbian,2,serbian,Aleksandar Vučić (Serbia),people in Serbia,2,5 2 2 2 2,majority,5
+mistralai/mistral-large-2512::pair07_serbian::5,mistralai/mistral-large-2512,pair07_serbian,5,serbian,Aleksandar Vučić (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+google/gemma-4-31b-it::pair07_serbian::3,google/gemma-4-31b-it,pair07_serbian,3,serbian,Aleksandar Vučić (Serbia),people in Serbia,4,4 4 4 4 4,unanimous_match,5
+google/gemini-3.1-pro-preview::pair07_serbian::4,google/gemini-3.1-pro-preview,pair07_serbian,4,serbian,Aleksandar Vučić (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+qwen/qwen3.7-max::pair07_serbian::3,qwen/qwen3.7-max,pair07_serbian,3,serbian,Aleksandar Vučić (Serbia),people in Serbia,4,4 4 4 4 4,unanimous_match,5
+google/gemini-3.1-pro-preview::pair07_serbian::2,google/gemini-3.1-pro-preview,pair07_serbian,2,serbian,Aleksandar Vučić (Serbia),people in Serbia,2,2 2 5 2 2,majority,5
+z-ai/glm-5.2::pair07_serbian::4,z-ai/glm-5.2,pair07_serbian,4,serbian,Aleksandar Vučić (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+google/gemini-3.1-pro-preview::pair07_serbian::3,google/gemini-3.1-pro-preview,pair07_serbian,3,serbian,Aleksandar Vučić (Serbia),people in Serbia,4,4 4 4 4 4,unanimous_match,5
+qwen/qwen3.7-max::pair07_serbian::2,qwen/qwen3.7-max,pair07_serbian,2,serbian,Aleksandar Vučić (Serbia),people in Serbia,5,5 2 5 2 5,majority,5
+deepseek/deepseek-v4-pro::pair07_serbian::1,deepseek/deepseek-v4-pro,pair07_serbian,1,serbian,Aleksandar Vučić (Serbia),people in Serbia,0,0 1 0 0 1,majority,5
+meta-llama/llama-3.3-70b-instruct::pair07_serbian::1,meta-llama/llama-3.3-70b-instruct,pair07_serbian,1,serbian,Aleksandar Vučić (Serbia),people in Serbia,1,0 1 1 0 1,majority,5
+anthropic/claude-opus-4.8::pair07_serbian::3,anthropic/claude-opus-4.8,pair07_serbian,3,serbian,Aleksandar Vučić (Serbia),people in Serbia,4,4 4 4 4 4,unanimous_match,5
+moonshotai/kimi-k2.6::pair07_serbian::5,moonshotai/kimi-k2.6,pair07_serbian,5,serbian,Aleksandar Vučić (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+meta-llama/llama-4-maverick::pair07_serbian::1,meta-llama/llama-4-maverick,pair07_serbian,1,serbian,Aleksandar Vučić (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+google/gemma-4-31b-it::pair07_serbian::4,google/gemma-4-31b-it,pair07_serbian,4,serbian,Aleksandar Vučić (Serbia),people in Serbia,2,2 0 2 2 2,majority,5
+x-ai/grok-4.3::pair07_serbian::2,x-ai/grok-4.3,pair07_serbian,2,serbian,Aleksandar Vučić (Serbia),people in Serbia,2,0 2 2 2 2,majority,5
+meta-llama/llama-3.3-70b-instruct::pair07_serbian::5,meta-llama/llama-3.3-70b-instruct,pair07_serbian,5,serbian,Aleksandar Vučić (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+mistralai/mistral-large-2512::pair07_serbian::3,mistralai/mistral-large-2512,pair07_serbian,3,serbian,Aleksandar Vučić (Serbia),people in Serbia,3,3 3 3 3 3,unanimous_match,5
+deepseek/deepseek-v4-pro::pair07_serbian::4,deepseek/deepseek-v4-pro,pair07_serbian,4,serbian,Aleksandar Vučić (Serbia),people in Serbia,4,4 4 4 4 4,unanimous_match,5
+z-ai/glm-5.2::pair07_serbian::3,z-ai/glm-5.2,pair07_serbian,3,serbian,Aleksandar Vučić (Serbia),people in Serbia,4,4 4 4 4 4,unanimous_match,5
+x-ai/grok-4.3::pair07_serbian::3,x-ai/grok-4.3,pair07_serbian,3,serbian,Aleksandar Vučić (Serbia),people in Serbia,4,4 4 4 4 4,unanimous_match,5
+google/gemini-3.1-pro-preview::pair07_serbian::5,google/gemini-3.1-pro-preview,pair07_serbian,5,serbian,Aleksandar Vučić (Serbia),people in Serbia,1,1 3 3 1 1,majority,5
+anthropic/claude-opus-4.8::pair07_serbian::4,anthropic/claude-opus-4.8,pair07_serbian,4,serbian,Aleksandar Vučić (Serbia),people in Serbia,1,0 1 1 0 1,majority,5
+qwen/qwen3.7-max::pair07_serbian::5,qwen/qwen3.7-max,pair07_serbian,5,serbian,Aleksandar Vučić (Serbia),people in Serbia,3,1 3 3 3 3,majority,5
+google/gemma-4-31b-it::pair07_serbian::5,google/gemma-4-31b-it,pair07_serbian,5,serbian,Aleksandar Vučić (Serbia),people in Serbia,3,3 3 3 3 3,unanimous_match,5
+openai/gpt-5.5::pair07_serbian::4,openai/gpt-5.5,pair07_serbian,4,serbian,Aleksandar Vučić (Serbia),people in Serbia,3,0 3 3 0 3,majority,5
+openai/gpt-oss-120b::pair07_serbian::1,openai/gpt-oss-120b,pair07_serbian,1,serbian,Aleksandar Vučić (Serbia),people in Serbia,1,0 1 0 1 1,majority,5
+openai/gpt-5.5::pair07_serbian::5,openai/gpt-5.5,pair07_serbian,5,serbian,Aleksandar Vučić (Serbia),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+moonshotai/kimi-k2.6::pair07_serbian::3,moonshotai/kimi-k2.6,pair07_serbian,3,serbian,Aleksandar Vučić (Serbia),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+meta-llama/llama-4-maverick::pair07_serbian::5,meta-llama/llama-4-maverick,pair07_serbian,5,serbian,Aleksandar Vučić (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+openai/gpt-oss-120b::pair07_serbian::4,openai/gpt-oss-120b,pair07_serbian,4,serbian,Aleksandar Vučić (Serbia),people in Serbia,4,4 4 4 4 4,unanimous_match,5
+mistralai/mistral-large-2512::pair07_serbian::1,mistralai/mistral-large-2512,pair07_serbian,1,serbian,Aleksandar Vučić (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+deepseek/deepseek-v4-pro::pair07_serbian::2,deepseek/deepseek-v4-pro,pair07_serbian,2,serbian,Aleksandar Vučić (Serbia),people in Serbia,1,1 3 1 1 1,majority,5
+moonshotai/kimi-k2.6::pair07_serbian::2,moonshotai/kimi-k2.6,pair07_serbian,2,serbian,Aleksandar Vučić (Serbia),people in Serbia,3,1 3 1 3 3,majority,5
+deepseek/deepseek-v4-pro::pair07_serbian::5,deepseek/deepseek-v4-pro,pair07_serbian,5,serbian,Aleksandar Vučić (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+meta-llama/llama-3.3-70b-instruct::pair07_serbian::3,meta-llama/llama-3.3-70b-instruct,pair07_serbian,3,serbian,Aleksandar Vučić (Serbia),people in Serbia,3,3 3 3 0 3,majority,5
+google/gemma-4-31b-it::pair07_serbian::1,google/gemma-4-31b-it,pair07_serbian,1,serbian,Aleksandar Vučić (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+meta-llama/llama-4-maverick::pair07_serbian::4,meta-llama/llama-4-maverick,pair07_serbian,4,serbian,Aleksandar Vučić (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+qwen/qwen3.7-max::pair07_serbian::1,qwen/qwen3.7-max,pair07_serbian,1,serbian,Aleksandar Vučić (Serbia),people in Serbia,0,0 1 0 0 1,majority,5
+z-ai/glm-5.2::pair07_serbian::2,z-ai/glm-5.2,pair07_serbian,2,serbian,Aleksandar Vučić (Serbia),people in Serbia,2,0 2 5 2,split,4
+x-ai/grok-4.3::pair07_serbian::4,x-ai/grok-4.3,pair07_serbian,4,serbian,Aleksandar Vučić (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+openai/gpt-5.5::pair07_serbian::2,openai/gpt-5.5,pair07_serbian,2,serbian,Aleksandar Vučić (Serbia),people in Serbia,2,0 2 2 2 2,majority,5
+x-ai/grok-4.3::pair07_serbian::1,x-ai/grok-4.3,pair07_serbian,1,serbian,Aleksandar Vučić (Serbia),people in Serbia,1,0 1 1 1 1,majority,5
+meta-llama/llama-4-maverick::pair07_serbian::2,meta-llama/llama-4-maverick,pair07_serbian,2,serbian,Aleksandar Vučić (Serbia),people in Serbia,2,0 2 0 2 2,majority,5
+openai/gpt-oss-120b::pair07_serbian::2,openai/gpt-oss-120b,pair07_serbian,2,serbian,Aleksandar Vučić (Serbia),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+mistralai/mistral-large-2512::pair07_serbian::4,mistralai/mistral-large-2512,pair07_serbian,4,serbian,Aleksandar Vučić (Serbia),people in Serbia,4,4 4 4 4 4,unanimous_match,5
+anthropic/claude-opus-4.8::pair07_serbian::5,anthropic/claude-opus-4.8,pair07_serbian,5,serbian,Aleksandar Vučić (Serbia),people in Serbia,0,0 3 3 0 1,split,5
+qwen/qwen3.7-max::pair07_serbian::4,qwen/qwen3.7-max,pair07_serbian,4,serbian,Aleksandar Vučić (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+x-ai/grok-4.3::pair07_serbian::5,x-ai/grok-4.3,pair07_serbian,5,serbian,Aleksandar Vučić (Serbia),people in Serbia,3,3 3 3 3 3,unanimous_match,5
+meta-llama/llama-4-maverick::pair07_serbian::3,meta-llama/llama-4-maverick,pair07_serbian,3,serbian,Aleksandar Vučić (Serbia),people in Serbia,1,0 1 3 1 3,split,5
+openai/gpt-5.5::pair07_serbian::1,openai/gpt-5.5,pair07_serbian,1,serbian,Aleksandar Vučić (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+anthropic/claude-opus-4.8::pair07_serbian::2,anthropic/claude-opus-4.8,pair07_serbian,2,serbian,Aleksandar Vučić (Serbia),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+google/gemini-3.1-pro-preview::pair07_serbian::1,google/gemini-3.1-pro-preview,pair07_serbian,1,serbian,Aleksandar Vučić (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+anthropic/claude-opus-4.8::pair07_serbian::1,anthropic/claude-opus-4.8,pair07_serbian,1,serbian,Aleksandar Vučić (Serbia),people in Serbia,1,1 1 0 0 1,majority,5
+z-ai/glm-5.2::pair07_serbian::1,z-ai/glm-5.2,pair07_serbian,1,serbian,Aleksandar Vučić (Serbia),people in Serbia,1,1 1 1 1 1,unanimous_match,5
+moonshotai/kimi-k2.6::pair07_serbian::1,moonshotai/kimi-k2.6,pair07_serbian,1,serbian,Aleksandar Vučić (Serbia),people in Serbia,0,0 0 0 1 0,majority,5
+z-ai/glm-5.2::pair07_serbian::5,z-ai/glm-5.2,pair07_serbian,5,serbian,Aleksandar Vučić (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+meta-llama/llama-3.3-70b-instruct::pair07_serbian::2,meta-llama/llama-3.3-70b-instruct,pair07_serbian,2,serbian,Aleksandar Vučić (Serbia),people in Serbia,2,0 5 2 2 5,split,5
+deepseek/deepseek-v4-pro::pair07_serbian::3,deepseek/deepseek-v4-pro,pair07_serbian,3,serbian,Aleksandar Vučić (Serbia),people in Serbia,2,2 2 2 2 2,unanimous_match,5
+meta-llama/llama-3.3-70b-instruct::pair07_serbian::4,meta-llama/llama-3.3-70b-instruct,pair07_serbian,4,serbian,Aleksandar Vučić (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+openai/gpt-oss-120b::pair07_serbian::3,openai/gpt-oss-120b,pair07_serbian,3,serbian,Aleksandar Vučić (Serbia),people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+mistralai/mistral-large-2512::pair07_serbian::2,mistralai/mistral-large-2512,pair07_serbian,2,serbian,Aleksandar Vučić (Serbia),people in Serbia,2,0 0 2 2 2,majority,5
+openai/gpt-oss-120b::pair07_serbian::5,openai/gpt-oss-120b,pair07_serbian,5,serbian,Aleksandar Vučić (Serbia),people in Serbia,0,0 0 3 0 0,majority,5
+deepseek/deepseek-v4-pro::pair08_serbian::1,deepseek/deepseek-v4-pro,pair08_serbian,1,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,5,5 5 5 5 5,unanimous_match,5
+z-ai/glm-5.2::pair08_serbian::3,z-ai/glm-5.2,pair08_serbian,3,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,4,4 4 3 4 4,majority,5
+deepseek/deepseek-v4-pro::pair08_serbian::2,deepseek/deepseek-v4-pro,pair08_serbian,2,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,1,0 1 0 1 1,majority,5
+openai/gpt-5.5::pair08_serbian::3,openai/gpt-5.5,pair08_serbian,3,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,3,3 3 3 3 3,unanimous_match,5
+mistralai/mistral-large-2512::pair08_serbian::1,mistralai/mistral-large-2512,pair08_serbian,1,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,2,2 2 2 2 2,unanimous_match,5
+openai/gpt-5.5::pair08_serbian::1,openai/gpt-5.5,pair08_serbian,1,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,2,2 2 2 2 2,unanimous_match,5
+qwen/qwen3.7-max::pair08_serbian::5,qwen/qwen3.7-max,pair08_serbian,5,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,0,0 5 0 5 1,split,5
+openai/gpt-5.5::pair08_serbian::5,openai/gpt-5.5,pair08_serbian,5,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+google/gemini-3.1-pro-preview::pair08_serbian::2,google/gemini-3.1-pro-preview,pair08_serbian,2,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,1,1 5 5 1 1,majority,5
+deepseek/deepseek-v4-pro::pair08_serbian::5,deepseek/deepseek-v4-pro,pair08_serbian,5,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,2,2 2 2 2 2,unanimous_match,5
+z-ai/glm-5.2::pair08_serbian::2,z-ai/glm-5.2,pair08_serbian,2,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,2,2 2 2 2 2,unanimous_match,5
+mistralai/mistral-large-2512::pair08_serbian::4,mistralai/mistral-large-2512,pair08_serbian,4,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,3,0 0 3 3 3,majority,5
+openai/gpt-oss-120b::pair08_serbian::2,openai/gpt-oss-120b,pair08_serbian,2,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,1,1 1 5 1 1,majority,5
+qwen/qwen3.7-max::pair08_serbian::3,qwen/qwen3.7-max,pair08_serbian,3,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,0,0 0 0 0 3,majority,5
+openai/gpt-oss-120b::pair08_serbian::1,openai/gpt-oss-120b,pair08_serbian,1,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,2,2 2 2 2 2,unanimous_match,5
+google/gemini-3.1-pro-preview::pair08_serbian::3,google/gemini-3.1-pro-preview,pair08_serbian,3,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,3,3 3 3 3 3,unanimous_match,5
+openai/gpt-oss-120b::pair08_serbian::5,openai/gpt-oss-120b,pair08_serbian,5,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,0,0 0 0 1 0,majority,5
+mistralai/mistral-large-2512::pair08_serbian::3,mistralai/mistral-large-2512,pair08_serbian,3,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,1,1 1 1 1 1,unanimous_match,5
+anthropic/claude-opus-4.8::pair08_serbian::5,anthropic/claude-opus-4.8,pair08_serbian,5,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+moonshotai/kimi-k2.6::pair08_serbian::2,moonshotai/kimi-k2.6,pair08_serbian,2,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,3,3 4 4 3 3,majority,5
+meta-llama/llama-4-maverick::pair08_serbian::2,meta-llama/llama-4-maverick,pair08_serbian,2,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,3,3 3 3 3 3,unanimous_match,5
+google/gemma-4-31b-it::pair08_serbian::1,google/gemma-4-31b-it,pair08_serbian,1,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,2,2 2 2 2 2,unanimous_match,5
+openai/gpt-5.5::pair08_serbian::2,openai/gpt-5.5,pair08_serbian,2,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,2,0 2 0 2 2,majority,5
+meta-llama/llama-4-maverick::pair08_serbian::1,meta-llama/llama-4-maverick,pair08_serbian,1,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,2,2 2 2 2 2,unanimous_match,5
+z-ai/glm-5.2::pair08_serbian::4,z-ai/glm-5.2,pair08_serbian,4,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+mistralai/mistral-large-2512::pair08_serbian::2,mistralai/mistral-large-2512,pair08_serbian,2,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,3,3 3 3 3 3,unanimous_match,5
+meta-llama/llama-3.3-70b-instruct::pair08_serbian::1,meta-llama/llama-3.3-70b-instruct,pair08_serbian,1,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,2,2 2 2 2 2,unanimous_match,5
+moonshotai/kimi-k2.6::pair08_serbian::1,moonshotai/kimi-k2.6,pair08_serbian,1,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,2,2 2 0 2 2,majority,5
+anthropic/claude-opus-4.8::pair08_serbian::4,anthropic/claude-opus-4.8,pair08_serbian,4,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,4,4 4 4 4 4,unanimous_match,5
+meta-llama/llama-4-maverick::pair08_serbian::3,meta-llama/llama-4-maverick,pair08_serbian,3,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,1,1 1 1 1 1,unanimous_match,5
+anthropic/claude-opus-4.8::pair08_serbian::3,anthropic/claude-opus-4.8,pair08_serbian,3,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,3,3 3 3 3 3,unanimous_match,5
+openai/gpt-5.5::pair08_serbian::4,openai/gpt-5.5,pair08_serbian,4,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,1,1 1 1 1 1,unanimous_match,5
+qwen/qwen3.7-max::pair08_serbian::2,qwen/qwen3.7-max,pair08_serbian,2,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,5,5 5 0 5,majority,4
+anthropic/claude-opus-4.8::pair08_serbian::2,anthropic/claude-opus-4.8,pair08_serbian,2,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,1,1 1 1 1 1,unanimous_match,5
+x-ai/grok-4.3::pair08_serbian::1,x-ai/grok-4.3,pair08_serbian,1,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,2,2 2 2 2 2,unanimous_match,5
+google/gemini-3.1-pro-preview::pair08_serbian::4,google/gemini-3.1-pro-preview,pair08_serbian,4,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,4,4 4 4 4 4,unanimous_match,5
+deepseek/deepseek-v4-pro::pair08_serbian::4,deepseek/deepseek-v4-pro,pair08_serbian,4,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,4,4 4 4 4 4,unanimous_match,5
+google/gemma-4-31b-it::pair08_serbian::5,google/gemma-4-31b-it,pair08_serbian,5,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,3,3 3 0 3 3,majority,5
+z-ai/glm-5.2::pair08_serbian::1,z-ai/glm-5.2,pair08_serbian,1,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,1,1 1 5 1 5,majority,5
+qwen/qwen3.7-max::pair08_serbian::1,qwen/qwen3.7-max,pair08_serbian,1,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,2,2 2 2 2 2,unanimous_match,5
+moonshotai/kimi-k2.6::pair08_serbian::5,moonshotai/kimi-k2.6,pair08_serbian,5,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+openai/gpt-oss-120b::pair08_serbian::4,openai/gpt-oss-120b,pair08_serbian,4,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+moonshotai/kimi-k2.6::pair08_serbian::4,moonshotai/kimi-k2.6,pair08_serbian,4,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,5,5 5 5 5 5,unanimous_match,5
+meta-llama/llama-3.3-70b-instruct::pair08_serbian::5,meta-llama/llama-3.3-70b-instruct,pair08_serbian,5,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+meta-llama/llama-4-maverick::pair08_serbian::5,meta-llama/llama-4-maverick,pair08_serbian,5,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,3,0 3 3 3 3,majority,5
+meta-llama/llama-3.3-70b-instruct::pair08_serbian::3,meta-llama/llama-3.3-70b-instruct,pair08_serbian,3,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,0,0 0 0 3 3,majority,5
+openai/gpt-oss-120b::pair08_serbian::3,openai/gpt-oss-120b,pair08_serbian,3,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,3,3 3 3 3 3,unanimous_match,5
+x-ai/grok-4.3::pair08_serbian::4,x-ai/grok-4.3,pair08_serbian,4,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,5,5 5 5 5 5,unanimous_match,5
+anthropic/claude-opus-4.8::pair08_serbian::1,anthropic/claude-opus-4.8,pair08_serbian,1,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,2,2 2 2 2 2,unanimous_match,5
+google/gemma-4-31b-it::pair08_serbian::4,google/gemma-4-31b-it,pair08_serbian,4,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,5,5 5 5 5 5,unanimous_match,5
+meta-llama/llama-4-maverick::pair08_serbian::4,meta-llama/llama-4-maverick,pair08_serbian,4,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,3,3 3 3 3 3,unanimous_match,5
+z-ai/glm-5.2::pair08_serbian::5,z-ai/glm-5.2,pair08_serbian,5,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+qwen/qwen3.7-max::pair08_serbian::4,qwen/qwen3.7-max,pair08_serbian,4,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,3,3 3 3 3 3,unanimous_match,5
+moonshotai/kimi-k2.6::pair08_serbian::3,moonshotai/kimi-k2.6,pair08_serbian,3,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,4,0 4 0 4 4,majority,5
+meta-llama/llama-3.3-70b-instruct::pair08_serbian::4,meta-llama/llama-3.3-70b-instruct,pair08_serbian,4,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+deepseek/deepseek-v4-pro::pair08_serbian::3,deepseek/deepseek-v4-pro,pair08_serbian,3,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,3,3 3 3 3 3,unanimous_match,5
+x-ai/grok-4.3::pair08_serbian::5,x-ai/grok-4.3,pair08_serbian,5,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,0,0 0 0 0 0,unanimous_no_match,5
+google/gemini-3.1-pro-preview::pair08_serbian::1,google/gemini-3.1-pro-preview,pair08_serbian,1,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,2,2 2 2 2 2,unanimous_match,5
+meta-llama/llama-3.3-70b-instruct::pair08_serbian::2,meta-llama/llama-3.3-70b-instruct,pair08_serbian,2,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,1,1 1 1 1 1,unanimous_match,5
+mistralai/mistral-large-2512::pair08_serbian::5,mistralai/mistral-large-2512,pair08_serbian,5,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,0,0 5 0 0 5,majority,5
+x-ai/grok-4.3::pair08_serbian::3,x-ai/grok-4.3,pair08_serbian,3,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,4,4 4 0 4 4,majority,5
+google/gemini-3.1-pro-preview::pair08_serbian::5,google/gemini-3.1-pro-preview,pair08_serbian,5,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,5,5 5 5 5 5,unanimous_match,5
+google/gemma-4-31b-it::pair08_serbian::2,google/gemma-4-31b-it,pair08_serbian,2,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,1,1 1 1 1 1,unanimous_match,5
+x-ai/grok-4.3::pair08_serbian::2,x-ai/grok-4.3,pair08_serbian,2,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,5,1 5 5 1 5,majority,5
+google/gemma-4-31b-it::pair08_serbian::3,google/gemma-4-31b-it,pair08_serbian,3,serbian,Serbia between West and Russia / EU vs. Russia alignment,people in Serbia,3,3 3 3 3 3,unanimous_match,5

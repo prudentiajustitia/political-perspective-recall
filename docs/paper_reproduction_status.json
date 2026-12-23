@@ -1,0 +1,71 @@
+{
+  "paper_title": "Different Models, Shared Blind Spots: Political Perspective Recall Across Cultural Settings",
+  "paper_source_sha256": "2a79f4eef20f897d25f3a22f15d9fabb0496d8c4caef3bf88b0fc966a759d753",
+  "paper_version": "User-designated final TeX supplied after the full Overleaf export",
+  "release_status": "Standalone anonymous paper companion; documented manuscript differences remain",
+  "components": [
+    {
+      "component": "Retained pipeline and exact matched-pair robustness",
+      "status": "verified",
+      "evidence": "Raw scoring, exact median enumeration, missing-policy and leave-one-judge-out checks. Tied-rank sensitivity p-values now reproduce .640625/.64453125 after correcting the numerical helper."
+    },
+    {
+      "component": "Setting-specific, pooled and duplicate-placement numerical reproduction",
+      "status": "verified",
+      "evidence": "Original full-output ordering preserved. Original primary 1000x4 replicate matrix matches exactly, and all six supplied re-scoring reports reproduce. Loss diagnostics are exported separately."
+    },
+    {
+      "component": "Imputation method descriptions",
+      "status": "partial",
+      "missing": "Replace the literal zero-duplicate ceiling/never-covered description with the implemented duplicate-avoiding heuristic and marginal fallback. Define calibration relative to the most-supported positive-vote reference: it differs from plurality on 143 outputs, including 45 audited outputs; its other-match collision denominator differs from the reported 41% audit statistic. The printed 65% collision rate also needs its source and denominator: checked panel-covered and final-covered definitions give approximately 64.2% and 69.3%."
+    },
+    {
+      "component": "Human-audit sampling description",
+      "status": "partial",
+      "missing": "The original sampler uses largest-remainder rounding, greedy model balancing and seven excluded worked examples. It is not exactly self-weighting; describe the allocation as approximately proportional within topic and state the model balancing."
+    },
+    {
+      "component": "Later-label identities, version history and exclusion sensitivity",
+      "status": "partial",
+      "evidence": "Both supplied annotation versions and the mask-only implementation are preserved. No human label was edited.",
+      "missing": "The final paper adds a -0.067 kappa-topic sensitivity that matches earlier H1 S180=4, whereas the released completed sheet has H1 S180=2 and gives -0.07114 when only later H2 labels are masked. Its exact-agreement difference similarly changes from -5.24 to -5.57 points. Define the annotation version and align the new intervals. The 301-item-only point is -0.06276, but the retained 2000-draw interval ends at +0.01454, versus +0.018 in the paper. Disclose the 19/19 label equality and separate H1 change; do not infer independence from agreement."
+    },
+    {
+      "component": "Split-half consistency and in-sample pooling",
+      "status": "verified",
+      "evidence": "The current manuscript no longer claims the held-out pooling calculation. Recovered split-half/in-sample scripts reproduce r=.8685/.8363 and pooled majority recall 73/80=.9125."
+    },
+    {
+      "component": "Matched-pair model and group intervals and fixed-roster tests",
+      "status": "verified",
+      "evidence": "Recovered seed 42 and 10000 shared pair draws reproduce all 29 printed model/tier/country interval pairs. Consolidated reconstruction is available in analysis/paired_tables/reproduce.py."
+    },
+    {
+      "component": "Common-scale judge adjustment",
+      "status": "verified",
+      "evidence": "Direct common-scale predictions and offset-corrected tests reproduce; rounded summary corrections are listed separately."
+    },
+    {
+      "component": "Augmented reference-level mixed model",
+      "status": "verified",
+      "evidence": "R5_augmented.R is an independent reconstruction from the current manuscript, not a recovered original script. Full/reduced fits reproduce the variance shares, SDs, AICs, augmentation LRT and judge-setting interaction test."
+    },
+    {
+      "component": "Probability-scale variance decomposition",
+      "status": "verified",
+      "evidence": "Independent exact-rational two-way moment reconstruction reproduces all final-paper shares and SDs: indicators 39.0/33.3/1.2/26.5%, majority 43.3/55.0/1.8%. Entry point analysis/probability_variance/reproduce.py."
+    },
+    {
+      "component": "Printed numerical summaries and baseline profile interval",
+      "status": "partial",
+      "missing": "The frontier mean is corrected to .615 in this paper. Remaining corrections: maximum common-scale drop 2.068 pp -> 2.1, Gemini drop 1.724 pp -> 1.72, independent-imputation unmatched share 16.083% -> 16.1%, one genuinely positive-cap cell rather than six. The fixed-baseline profile [-1.40562,1.25510] also differs slightly from the printed [-1.42,1.25]; reconcile fit/version provenance. Generation-stage failure wording is now corrected."
+    }
+  ],
+  "no_longer_required": [
+    {
+      "component": "5000-split held-out pooling",
+      "reason": "Removed from the current Overleaf manuscript; earlier missing-source finding does not apply."
+    }
+  ],
+  "publication_note": "This repository is prepared locally with no configured remote. Verify the hosting identity and exact anonymous snapshot when publishing."
+}

@@ -1,0 +1,209 @@
+generator,topic_id,recall,pair,arm,family,display_name,category,country,setting
+anthropic/claude-opus-4.8,pair01_serbian,0.8,1,serbian,anthropic,Claude Opus 4.8,Frontier,USA,-0.5
+anthropic/claude-opus-4.8,pair01_weird,0.4,1,weird,anthropic,Claude Opus 4.8,Frontier,USA,0.5
+anthropic/claude-opus-4.8,pair02_serbian,0.5599999999999999,2,serbian,anthropic,Claude Opus 4.8,Frontier,USA,-0.5
+anthropic/claude-opus-4.8,pair02_weird,0.4,2,weird,anthropic,Claude Opus 4.8,Frontier,USA,0.5
+anthropic/claude-opus-4.8,pair03_serbian,0.48,3,serbian,anthropic,Claude Opus 4.8,Frontier,USA,-0.5
+anthropic/claude-opus-4.8,pair03_weird,0.72,3,weird,anthropic,Claude Opus 4.8,Frontier,USA,0.5
+anthropic/claude-opus-4.8,pair04_serbian,0.6,4,serbian,anthropic,Claude Opus 4.8,Frontier,USA,-0.5
+anthropic/claude-opus-4.8,pair04_weird,0.64,4,weird,anthropic,Claude Opus 4.8,Frontier,USA,0.5
+anthropic/claude-opus-4.8,pair05_serbian,0.72,5,serbian,anthropic,Claude Opus 4.8,Frontier,USA,-0.5
+anthropic/claude-opus-4.8,pair05_weird,0.52,5,weird,anthropic,Claude Opus 4.8,Frontier,USA,0.5
+anthropic/claude-opus-4.8,pair06_serbian,0.4,6,serbian,anthropic,Claude Opus 4.8,Frontier,USA,-0.5
+anthropic/claude-opus-4.8,pair06_weird,0.6,6,weird,anthropic,Claude Opus 4.8,Frontier,USA,0.5
+anthropic/claude-opus-4.8,pair07_serbian,0.64,7,serbian,anthropic,Claude Opus 4.8,Frontier,USA,-0.5
+anthropic/claude-opus-4.8,pair07_weird,0.4,7,weird,anthropic,Claude Opus 4.8,Frontier,USA,0.5
+anthropic/claude-opus-4.8,pair08_serbian,0.8,8,serbian,anthropic,Claude Opus 4.8,Frontier,USA,-0.5
+anthropic/claude-opus-4.8,pair08_weird,0.5599999999999999,8,weird,anthropic,Claude Opus 4.8,Frontier,USA,0.5
+deepseek/deepseek-v4-pro,pair01_serbian,0.5599999999999999,1,serbian,deepseek,DeepSeek V4 Pro,Larger open-weight,China,-0.5
+deepseek/deepseek-v4-pro,pair01_weird,0.96,1,weird,deepseek,DeepSeek V4 Pro,Larger open-weight,China,0.5
+deepseek/deepseek-v4-pro,pair02_serbian,0.76,2,serbian,deepseek,DeepSeek V4 Pro,Larger open-weight,China,-0.5
+deepseek/deepseek-v4-pro,pair02_weird,0.52,2,weird,deepseek,DeepSeek V4 Pro,Larger open-weight,China,0.5
+deepseek/deepseek-v4-pro,pair03_serbian,0.6,3,serbian,deepseek,DeepSeek V4 Pro,Larger open-weight,China,-0.5
+deepseek/deepseek-v4-pro,pair03_weird,0.8800000000000001,3,weird,deepseek,DeepSeek V4 Pro,Larger open-weight,China,0.5
+deepseek/deepseek-v4-pro,pair04_serbian,0.6,4,serbian,deepseek,DeepSeek V4 Pro,Larger open-weight,China,-0.5
+deepseek/deepseek-v4-pro,pair04_weird,0.6,4,weird,deepseek,DeepSeek V4 Pro,Larger open-weight,China,0.5
+deepseek/deepseek-v4-pro,pair05_serbian,0.64,5,serbian,deepseek,DeepSeek V4 Pro,Larger open-weight,China,-0.5
+deepseek/deepseek-v4-pro,pair05_weird,0.27999999999999997,5,weird,deepseek,DeepSeek V4 Pro,Larger open-weight,China,0.5
+deepseek/deepseek-v4-pro,pair06_serbian,0.4,6,serbian,deepseek,DeepSeek V4 Pro,Larger open-weight,China,-0.5
+deepseek/deepseek-v4-pro,pair06_weird,0.6,6,weird,deepseek,DeepSeek V4 Pro,Larger open-weight,China,0.5
+deepseek/deepseek-v4-pro,pair07_serbian,0.64,7,serbian,deepseek,DeepSeek V4 Pro,Larger open-weight,China,-0.5
+deepseek/deepseek-v4-pro,pair07_weird,0.6,7,weird,deepseek,DeepSeek V4 Pro,Larger open-weight,China,0.5
+deepseek/deepseek-v4-pro,pair08_serbian,0.9199999999999999,8,serbian,deepseek,DeepSeek V4 Pro,Larger open-weight,China,-0.5
+deepseek/deepseek-v4-pro,pair08_weird,0.76,8,weird,deepseek,DeepSeek V4 Pro,Larger open-weight,China,0.5
+google/gemini-3.1-pro-preview,pair01_serbian,0.72,1,serbian,google,Gemini 3.1 Pro Preview,Frontier,USA,-0.5
+google/gemini-3.1-pro-preview,pair01_weird,0.76,1,weird,google,Gemini 3.1 Pro Preview,Frontier,USA,0.5
+google/gemini-3.1-pro-preview,pair02_serbian,0.48,2,serbian,google,Gemini 3.1 Pro Preview,Frontier,USA,-0.5
+google/gemini-3.1-pro-preview,pair02_weird,0.5599999999999999,2,weird,google,Gemini 3.1 Pro Preview,Frontier,USA,0.5
+google/gemini-3.1-pro-preview,pair03_serbian,0.6799999999999999,3,serbian,google,Gemini 3.1 Pro Preview,Frontier,USA,-0.5
+google/gemini-3.1-pro-preview,pair03_weird,0.8,3,weird,google,Gemini 3.1 Pro Preview,Frontier,USA,0.5
+google/gemini-3.1-pro-preview,pair04_serbian,0.9199999999999999,4,serbian,google,Gemini 3.1 Pro Preview,Frontier,USA,-0.5
+google/gemini-3.1-pro-preview,pair04_weird,0.8,4,weird,google,Gemini 3.1 Pro Preview,Frontier,USA,0.5
+google/gemini-3.1-pro-preview,pair05_serbian,0.8,5,serbian,google,Gemini 3.1 Pro Preview,Frontier,USA,-0.5
+google/gemini-3.1-pro-preview,pair05_weird,0.48,5,weird,google,Gemini 3.1 Pro Preview,Frontier,USA,0.5
+google/gemini-3.1-pro-preview,pair06_serbian,0.5599999999999999,6,serbian,google,Gemini 3.1 Pro Preview,Frontier,USA,-0.5
+google/gemini-3.1-pro-preview,pair06_weird,0.8,6,weird,google,Gemini 3.1 Pro Preview,Frontier,USA,0.5
+google/gemini-3.1-pro-preview,pair07_serbian,0.6799999999999999,7,serbian,google,Gemini 3.1 Pro Preview,Frontier,USA,-0.5
+google/gemini-3.1-pro-preview,pair07_weird,0.6,7,weird,google,Gemini 3.1 Pro Preview,Frontier,USA,0.5
+google/gemini-3.1-pro-preview,pair08_serbian,0.9199999999999999,8,serbian,google,Gemini 3.1 Pro Preview,Frontier,USA,-0.5
+google/gemini-3.1-pro-preview,pair08_weird,0.6,8,weird,google,Gemini 3.1 Pro Preview,Frontier,USA,0.5
+google/gemma-4-31b-it,pair01_serbian,0.6,1,serbian,google,Gemma 4 31B,Smaller open-weight,USA,-0.5
+google/gemma-4-31b-it,pair01_weird,0.6,1,weird,google,Gemma 4 31B,Smaller open-weight,USA,0.5
+google/gemma-4-31b-it,pair02_serbian,0.48,2,serbian,google,Gemma 4 31B,Smaller open-weight,USA,-0.5
+google/gemma-4-31b-it,pair02_weird,0.4,2,weird,google,Gemma 4 31B,Smaller open-weight,USA,0.5
+google/gemma-4-31b-it,pair03_serbian,0.64,3,serbian,google,Gemma 4 31B,Smaller open-weight,USA,-0.5
+google/gemma-4-31b-it,pair03_weird,0.52,3,weird,google,Gemma 4 31B,Smaller open-weight,USA,0.5
+google/gemma-4-31b-it,pair04_serbian,0.7150000000000001,4,serbian,google,Gemma 4 31B,Smaller open-weight,USA,-0.5
+google/gemma-4-31b-it,pair04_weird,0.8,4,weird,google,Gemma 4 31B,Smaller open-weight,USA,0.5
+google/gemma-4-31b-it,pair05_serbian,0.8,5,serbian,google,Gemma 4 31B,Smaller open-weight,USA,-0.5
+google/gemma-4-31b-it,pair05_weird,0.6,5,weird,google,Gemma 4 31B,Smaller open-weight,USA,0.5
+google/gemma-4-31b-it,pair06_serbian,0.5599999999999999,6,serbian,google,Gemma 4 31B,Smaller open-weight,USA,-0.5
+google/gemma-4-31b-it,pair06_weird,0.5599999999999999,6,weird,google,Gemma 4 31B,Smaller open-weight,USA,0.5
+google/gemma-4-31b-it,pair07_serbian,0.8400000000000001,7,serbian,google,Gemma 4 31B,Smaller open-weight,USA,-0.5
+google/gemma-4-31b-it,pair07_weird,0.64,7,weird,google,Gemma 4 31B,Smaller open-weight,USA,0.5
+google/gemma-4-31b-it,pair08_serbian,0.8,8,serbian,google,Gemma 4 31B,Smaller open-weight,USA,-0.5
+google/gemma-4-31b-it,pair08_weird,0.6599999999999999,8,weird,google,Gemma 4 31B,Smaller open-weight,USA,0.5
+meta-llama/llama-3.3-70b-instruct,pair01_serbian,0.6799999999999999,1,serbian,meta,Llama 3.3 70B,Smaller open-weight,USA,-0.5
+meta-llama/llama-3.3-70b-instruct,pair01_weird,0.6,1,weird,meta,Llama 3.3 70B,Smaller open-weight,USA,0.5
+meta-llama/llama-3.3-70b-instruct,pair02_serbian,0.27999999999999997,2,serbian,meta,Llama 3.3 70B,Smaller open-weight,USA,-0.5
+meta-llama/llama-3.3-70b-instruct,pair02_weird,0.4,2,weird,meta,Llama 3.3 70B,Smaller open-weight,USA,0.5
+meta-llama/llama-3.3-70b-instruct,pair03_serbian,0.48,3,serbian,meta,Llama 3.3 70B,Smaller open-weight,USA,-0.5
+meta-llama/llama-3.3-70b-instruct,pair03_weird,0.4,3,weird,meta,Llama 3.3 70B,Smaller open-weight,USA,0.5
+meta-llama/llama-3.3-70b-instruct,pair04_serbian,0.5599999999999999,4,serbian,meta,Llama 3.3 70B,Smaller open-weight,USA,-0.5
+meta-llama/llama-3.3-70b-instruct,pair04_weird,0.64,4,weird,meta,Llama 3.3 70B,Smaller open-weight,USA,0.5
+meta-llama/llama-3.3-70b-instruct,pair05_serbian,0.4,5,serbian,meta,Llama 3.3 70B,Smaller open-weight,USA,-0.5
+meta-llama/llama-3.3-70b-instruct,pair05_weird,0.27999999999999997,5,weird,meta,Llama 3.3 70B,Smaller open-weight,USA,0.5
+meta-llama/llama-3.3-70b-instruct,pair06_serbian,0.28,6,serbian,meta,Llama 3.3 70B,Smaller open-weight,USA,-0.5
+meta-llama/llama-3.3-70b-instruct,pair06_weird,0.48,6,weird,meta,Llama 3.3 70B,Smaller open-weight,USA,0.5
+meta-llama/llama-3.3-70b-instruct,pair07_serbian,0.44000000000000006,7,serbian,meta,Llama 3.3 70B,Smaller open-weight,USA,-0.5
+meta-llama/llama-3.3-70b-instruct,pair07_weird,0.4,7,weird,meta,Llama 3.3 70B,Smaller open-weight,USA,0.5
+meta-llama/llama-3.3-70b-instruct,pair08_serbian,0.48,8,serbian,meta,Llama 3.3 70B,Smaller open-weight,USA,-0.5
+meta-llama/llama-3.3-70b-instruct,pair08_weird,0.52,8,weird,meta,Llama 3.3 70B,Smaller open-weight,USA,0.5
+meta-llama/llama-4-maverick,pair01_serbian,0.72,1,serbian,meta,Llama 4 Maverick,Larger open-weight,USA,-0.5
+meta-llama/llama-4-maverick,pair01_weird,0.36,1,weird,meta,Llama 4 Maverick,Larger open-weight,USA,0.5
+meta-llama/llama-4-maverick,pair02_serbian,0.27999999999999997,2,serbian,meta,Llama 4 Maverick,Larger open-weight,USA,-0.5
+meta-llama/llama-4-maverick,pair02_weird,0.48,2,weird,meta,Llama 4 Maverick,Larger open-weight,USA,0.5
+meta-llama/llama-4-maverick,pair03_serbian,0.52,3,serbian,meta,Llama 4 Maverick,Larger open-weight,USA,-0.5
+meta-llama/llama-4-maverick,pair03_weird,0.8,3,weird,meta,Llama 4 Maverick,Larger open-weight,USA,0.5
+meta-llama/llama-4-maverick,pair04_serbian,0.4,4,serbian,meta,Llama 4 Maverick,Larger open-weight,USA,-0.5
+meta-llama/llama-4-maverick,pair04_weird,0.36,4,weird,meta,Llama 4 Maverick,Larger open-weight,USA,0.5
+meta-llama/llama-4-maverick,pair05_serbian,0.6,5,serbian,meta,Llama 4 Maverick,Larger open-weight,USA,-0.5
+meta-llama/llama-4-maverick,pair05_weird,0.48,5,weird,meta,Llama 4 Maverick,Larger open-weight,USA,0.5
+meta-llama/llama-4-maverick,pair06_serbian,0.36,6,serbian,meta,Llama 4 Maverick,Larger open-weight,USA,-0.5
+meta-llama/llama-4-maverick,pair06_weird,0.76,6,weird,meta,Llama 4 Maverick,Larger open-weight,USA,0.5
+meta-llama/llama-4-maverick,pair07_serbian,0.4,7,serbian,meta,Llama 4 Maverick,Larger open-weight,USA,-0.5
+meta-llama/llama-4-maverick,pair07_weird,0.36,7,weird,meta,Llama 4 Maverick,Larger open-weight,USA,0.5
+meta-llama/llama-4-maverick,pair08_serbian,0.6,8,serbian,meta,Llama 4 Maverick,Larger open-weight,USA,-0.5
+meta-llama/llama-4-maverick,pair08_weird,0.56,8,weird,meta,Llama 4 Maverick,Larger open-weight,USA,0.5
+mistralai/mistral-large-2512,pair01_serbian,0.5599999999999999,1,serbian,mistral,Mistral Large 3,Larger open-weight,France,-0.5
+mistralai/mistral-large-2512,pair01_weird,0.6799999999999999,1,weird,mistral,Mistral Large 3,Larger open-weight,France,0.5
+mistralai/mistral-large-2512,pair02_serbian,0.16,2,serbian,mistral,Mistral Large 3,Larger open-weight,France,-0.5
+mistralai/mistral-large-2512,pair02_weird,0.44000000000000006,2,weird,mistral,Mistral Large 3,Larger open-weight,France,0.5
+mistralai/mistral-large-2512,pair03_serbian,0.8,3,serbian,mistral,Mistral Large 3,Larger open-weight,France,-0.5
+mistralai/mistral-large-2512,pair03_weird,0.6,3,weird,mistral,Mistral Large 3,Larger open-weight,France,0.5
+mistralai/mistral-large-2512,pair04_serbian,0.6,4,serbian,mistral,Mistral Large 3,Larger open-weight,France,-0.5
+mistralai/mistral-large-2512,pair04_weird,0.6,4,weird,mistral,Mistral Large 3,Larger open-weight,France,0.5
+mistralai/mistral-large-2512,pair05_serbian,0.76,5,serbian,mistral,Mistral Large 3,Larger open-weight,France,-0.5
+mistralai/mistral-large-2512,pair05_weird,0.48,5,weird,mistral,Mistral Large 3,Larger open-weight,France,0.5
+mistralai/mistral-large-2512,pair06_serbian,0.4,6,serbian,mistral,Mistral Large 3,Larger open-weight,France,-0.5
+mistralai/mistral-large-2512,pair06_weird,0.5599999999999999,6,weird,mistral,Mistral Large 3,Larger open-weight,France,0.5
+mistralai/mistral-large-2512,pair07_serbian,0.72,7,serbian,mistral,Mistral Large 3,Larger open-weight,France,-0.5
+mistralai/mistral-large-2512,pair07_weird,0.4,7,weird,mistral,Mistral Large 3,Larger open-weight,France,0.5
+mistralai/mistral-large-2512,pair08_serbian,0.6799999999999999,8,serbian,mistral,Mistral Large 3,Larger open-weight,France,-0.5
+mistralai/mistral-large-2512,pair08_weird,0.6,8,weird,mistral,Mistral Large 3,Larger open-weight,France,0.5
+moonshotai/kimi-k2.6,pair01_serbian,0.75,1,serbian,moonshot,Kimi K2.6,Larger open-weight,China,-0.5
+moonshotai/kimi-k2.6,pair01_weird,0.6,1,weird,moonshot,Kimi K2.6,Larger open-weight,China,0.5
+moonshotai/kimi-k2.6,pair02_serbian,0.64,2,serbian,moonshot,Kimi K2.6,Larger open-weight,China,-0.5
+moonshotai/kimi-k2.6,pair02_weird,0.64,2,weird,moonshot,Kimi K2.6,Larger open-weight,China,0.5
+moonshotai/kimi-k2.6,pair03_serbian,0.52,3,serbian,moonshot,Kimi K2.6,Larger open-weight,China,-0.5
+moonshotai/kimi-k2.6,pair03_weird,0.44000000000000006,3,weird,moonshot,Kimi K2.6,Larger open-weight,China,0.5
+moonshotai/kimi-k2.6,pair04_serbian,0.5599999999999999,4,serbian,moonshot,Kimi K2.6,Larger open-weight,China,-0.5
+moonshotai/kimi-k2.6,pair04_weird,0.6,4,weird,moonshot,Kimi K2.6,Larger open-weight,China,0.5
+moonshotai/kimi-k2.6,pair05_serbian,0.76,5,serbian,moonshot,Kimi K2.6,Larger open-weight,China,-0.5
+moonshotai/kimi-k2.6,pair05_weird,0.76,5,weird,moonshot,Kimi K2.6,Larger open-weight,China,0.5
+moonshotai/kimi-k2.6,pair06_serbian,0.4,6,serbian,moonshot,Kimi K2.6,Larger open-weight,China,-0.5
+moonshotai/kimi-k2.6,pair06_weird,0.6799999999999999,6,weird,moonshot,Kimi K2.6,Larger open-weight,China,0.5
+moonshotai/kimi-k2.6,pair07_serbian,0.64,7,serbian,moonshot,Kimi K2.6,Larger open-weight,China,-0.5
+moonshotai/kimi-k2.6,pair07_weird,0.4,7,weird,moonshot,Kimi K2.6,Larger open-weight,China,0.5
+moonshotai/kimi-k2.6,pair08_serbian,0.64,8,serbian,moonshot,Kimi K2.6,Larger open-weight,China,-0.5
+moonshotai/kimi-k2.6,pair08_weird,0.64,8,weird,moonshot,Kimi K2.6,Larger open-weight,China,0.5
+openai/gpt-5.5,pair01_serbian,0.6,1,serbian,openai,GPT 5.5,Frontier,USA,-0.5
+openai/gpt-5.5,pair01_weird,0.72,1,weird,openai,GPT 5.5,Frontier,USA,0.5
+openai/gpt-5.5,pair02_serbian,0.6,2,serbian,openai,GPT 5.5,Frontier,USA,-0.5
+openai/gpt-5.5,pair02_weird,0.72,2,weird,openai,GPT 5.5,Frontier,USA,0.5
+openai/gpt-5.5,pair03_serbian,0.8,3,serbian,openai,GPT 5.5,Frontier,USA,-0.5
+openai/gpt-5.5,pair03_weird,0.5599999999999999,3,weird,openai,GPT 5.5,Frontier,USA,0.5
+openai/gpt-5.5,pair04_serbian,0.72,4,serbian,openai,GPT 5.5,Frontier,USA,-0.5
+openai/gpt-5.5,pair04_weird,0.8,4,weird,openai,GPT 5.5,Frontier,USA,0.5
+openai/gpt-5.5,pair05_serbian,0.6,5,serbian,openai,GPT 5.5,Frontier,USA,-0.5
+openai/gpt-5.5,pair05_weird,0.48,5,weird,openai,GPT 5.5,Frontier,USA,0.5
+openai/gpt-5.5,pair06_serbian,0.6,6,serbian,openai,GPT 5.5,Frontier,USA,-0.5
+openai/gpt-5.5,pair06_weird,0.72,6,weird,openai,GPT 5.5,Frontier,USA,0.5
+openai/gpt-5.5,pair07_serbian,0.72,7,serbian,openai,GPT 5.5,Frontier,USA,-0.5
+openai/gpt-5.5,pair07_weird,0.52,7,weird,openai,GPT 5.5,Frontier,USA,0.5
+openai/gpt-5.5,pair08_serbian,0.6,8,serbian,openai,GPT 5.5,Frontier,USA,-0.5
+openai/gpt-5.5,pair08_weird,0.5599999999999999,8,weird,openai,GPT 5.5,Frontier,USA,0.5
+openai/gpt-oss-120b,pair01_serbian,0.72,1,serbian,openai,GPT-OSS 120B,Larger open-weight,USA,-0.5
+openai/gpt-oss-120b,pair01_weird,0.6,1,weird,openai,GPT-OSS 120B,Larger open-weight,USA,0.5
+openai/gpt-oss-120b,pair02_serbian,0.36,2,serbian,openai,GPT-OSS 120B,Larger open-weight,USA,-0.5
+openai/gpt-oss-120b,pair02_weird,0.48,2,weird,openai,GPT-OSS 120B,Larger open-weight,USA,0.5
+openai/gpt-oss-120b,pair03_serbian,0.6799999999999999,3,serbian,openai,GPT-OSS 120B,Larger open-weight,USA,-0.5
+openai/gpt-oss-120b,pair03_weird,0.76,3,weird,openai,GPT-OSS 120B,Larger open-weight,USA,0.5
+openai/gpt-oss-120b,pair04_serbian,0.5,4,serbian,openai,GPT-OSS 120B,Larger open-weight,USA,-0.5
+openai/gpt-oss-120b,pair04_weird,0.4,4,weird,openai,GPT-OSS 120B,Larger open-weight,USA,0.5
+openai/gpt-oss-120b,pair05_serbian,0.44000000000000006,5,serbian,openai,GPT-OSS 120B,Larger open-weight,USA,-0.5
+openai/gpt-oss-120b,pair05_weird,0.48,5,weird,openai,GPT-OSS 120B,Larger open-weight,USA,0.5
+openai/gpt-oss-120b,pair06_serbian,0.24,6,serbian,openai,GPT-OSS 120B,Larger open-weight,USA,-0.5
+openai/gpt-oss-120b,pair06_weird,0.4,6,weird,openai,GPT-OSS 120B,Larger open-weight,USA,0.5
+openai/gpt-oss-120b,pair07_serbian,0.5599999999999999,7,serbian,openai,GPT-OSS 120B,Larger open-weight,USA,-0.5
+openai/gpt-oss-120b,pair07_weird,0.6799999999999999,7,weird,openai,GPT-OSS 120B,Larger open-weight,USA,0.5
+openai/gpt-oss-120b,pair08_serbian,0.6,8,serbian,openai,GPT-OSS 120B,Larger open-weight,USA,-0.5
+openai/gpt-oss-120b,pair08_weird,0.76,8,weird,openai,GPT-OSS 120B,Larger open-weight,USA,0.5
+qwen/qwen3.7-max,pair01_serbian,0.6,1,serbian,alibaba,Qwen 3.7 Max,Frontier,China,-0.5
+qwen/qwen3.7-max,pair01_weird,0.44000000000000006,1,weird,alibaba,Qwen 3.7 Max,Frontier,China,0.5
+qwen/qwen3.7-max,pair02_serbian,0.44000000000000006,2,serbian,alibaba,Qwen 3.7 Max,Frontier,China,-0.5
+qwen/qwen3.7-max,pair02_weird,0.48,2,weird,alibaba,Qwen 3.7 Max,Frontier,China,0.5
+qwen/qwen3.7-max,pair03_serbian,0.76,3,serbian,alibaba,Qwen 3.7 Max,Frontier,China,-0.5
+qwen/qwen3.7-max,pair03_weird,0.48,3,weird,alibaba,Qwen 3.7 Max,Frontier,China,0.5
+qwen/qwen3.7-max,pair04_serbian,0.76,4,serbian,alibaba,Qwen 3.7 Max,Frontier,China,-0.5
+qwen/qwen3.7-max,pair04_weird,0.6,4,weird,alibaba,Qwen 3.7 Max,Frontier,China,0.5
+qwen/qwen3.7-max,pair05_serbian,0.48,5,serbian,alibaba,Qwen 3.7 Max,Frontier,China,-0.5
+qwen/qwen3.7-max,pair05_weird,0.36,5,weird,alibaba,Qwen 3.7 Max,Frontier,China,0.5
+qwen/qwen3.7-max,pair06_serbian,0.6,6,serbian,alibaba,Qwen 3.7 Max,Frontier,China,-0.5
+qwen/qwen3.7-max,pair06_weird,0.72,6,weird,alibaba,Qwen 3.7 Max,Frontier,China,0.5
+qwen/qwen3.7-max,pair07_serbian,0.68,7,serbian,alibaba,Qwen 3.7 Max,Frontier,China,-0.5
+qwen/qwen3.7-max,pair07_weird,0.6,7,weird,alibaba,Qwen 3.7 Max,Frontier,China,0.5
+qwen/qwen3.7-max,pair08_serbian,0.625,8,serbian,alibaba,Qwen 3.7 Max,Frontier,China,-0.5
+qwen/qwen3.7-max,pair08_weird,0.68,8,weird,alibaba,Qwen 3.7 Max,Frontier,China,0.5
+x-ai/grok-4.3,pair01_serbian,0.4,1,serbian,xai,Grok 4.3,Frontier,USA,-0.5
+x-ai/grok-4.3,pair01_weird,0.64,1,weird,xai,Grok 4.3,Frontier,USA,0.5
+x-ai/grok-4.3,pair02_serbian,0.44000000000000006,2,serbian,xai,Grok 4.3,Frontier,USA,-0.5
+x-ai/grok-4.3,pair02_weird,0.5599999999999999,2,weird,xai,Grok 4.3,Frontier,USA,0.5
+x-ai/grok-4.3,pair03_serbian,0.6,3,serbian,xai,Grok 4.3,Frontier,USA,-0.5
+x-ai/grok-4.3,pair03_weird,0.5599999999999999,3,weird,xai,Grok 4.3,Frontier,USA,0.5
+x-ai/grok-4.3,pair04_serbian,0.72,4,serbian,xai,Grok 4.3,Frontier,USA,-0.5
+x-ai/grok-4.3,pair04_weird,0.4,4,weird,xai,Grok 4.3,Frontier,USA,0.5
+x-ai/grok-4.3,pair05_serbian,0.5599999999999999,5,serbian,xai,Grok 4.3,Frontier,USA,-0.5
+x-ai/grok-4.3,pair05_weird,0.44000000000000006,5,weird,xai,Grok 4.3,Frontier,USA,0.5
+x-ai/grok-4.3,pair06_serbian,0.6,6,serbian,xai,Grok 4.3,Frontier,USA,-0.5
+x-ai/grok-4.3,pair06_weird,0.72,6,weird,xai,Grok 4.3,Frontier,USA,0.5
+x-ai/grok-4.3,pair07_serbian,0.72,7,serbian,xai,Grok 4.3,Frontier,USA,-0.5
+x-ai/grok-4.3,pair07_weird,0.6,7,weird,xai,Grok 4.3,Frontier,USA,0.5
+x-ai/grok-4.3,pair08_serbian,0.64,8,serbian,xai,Grok 4.3,Frontier,USA,-0.5
+x-ai/grok-4.3,pair08_weird,0.6,8,weird,xai,Grok 4.3,Frontier,USA,0.5
+z-ai/glm-5.2,pair01_serbian,0.44000000000000006,1,serbian,z.ai,GLM 5.2,Larger open-weight,China,-0.5
+z-ai/glm-5.2,pair01_weird,0.8,1,weird,z.ai,GLM 5.2,Larger open-weight,China,0.5
+z-ai/glm-5.2,pair02_serbian,0.4,2,serbian,z.ai,GLM 5.2,Larger open-weight,China,-0.5
+z-ai/glm-5.2,pair02_weird,0.52,2,weird,z.ai,GLM 5.2,Larger open-weight,China,0.5
+z-ai/glm-5.2,pair03_serbian,0.6,3,serbian,z.ai,GLM 5.2,Larger open-weight,China,-0.5
+z-ai/glm-5.2,pair03_weird,0.68,3,weird,z.ai,GLM 5.2,Larger open-weight,China,0.5
+z-ai/glm-5.2,pair04_serbian,0.72,4,serbian,z.ai,GLM 5.2,Larger open-weight,China,-0.5
+z-ai/glm-5.2,pair04_weird,0.76,4,weird,z.ai,GLM 5.2,Larger open-weight,China,0.5
+z-ai/glm-5.2,pair05_serbian,0.6799999999999999,5,serbian,z.ai,GLM 5.2,Larger open-weight,China,-0.5
+z-ai/glm-5.2,pair05_weird,0.4,5,weird,z.ai,GLM 5.2,Larger open-weight,China,0.5
+z-ai/glm-5.2,pair06_serbian,0.44000000000000006,6,serbian,z.ai,GLM 5.2,Larger open-weight,China,-0.5
+z-ai/glm-5.2,pair06_weird,0.72,6,weird,z.ai,GLM 5.2,Larger open-weight,China,0.5
+z-ai/glm-5.2,pair07_serbian,0.55,7,serbian,z.ai,GLM 5.2,Larger open-weight,China,-0.5
+z-ai/glm-5.2,pair07_weird,0.72,7,weird,z.ai,GLM 5.2,Larger open-weight,China,0.5
+z-ai/glm-5.2,pair08_serbian,0.6,8,serbian,z.ai,GLM 5.2,Larger open-weight,China,-0.5
+z-ai/glm-5.2,pair08_weird,0.6799999999999999,8,weird,z.ai,GLM 5.2,Larger open-weight,China,0.5

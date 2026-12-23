@@ -1,0 +1,12 @@
+[views_2016_2025] topic level (n=16): Spearman(log visibility, mean recall) = 0.18, p = 0.50; Pearson 0.20
+  WEIRD article more visible in 5 of 8 pairs; mean log ratio 1.05 (x2.9)
+  pair level (n=8): Spearman(log W/S visibility ratio, gap) = 0.48, p = 0.23; slope 3.04 pts per log unit (95% CI -1.7 to 7.8), p = 0.17
+  gap at equal visibility (intercept): -4.5 pts (95% CI -14.3 to 5.3)
+  per pair: P1: ratio x0.46, gap +0.1, P2: ratio x6, gap +5.5, P3: ratio x3.4, gap +0.3, P4: ratio x0.24, gap -2.9, P5: ratio x0.64, gap -16.9, P6: ratio x44, gap +19.1, P7: ratio x2.4, gap -10.1, P8: ratio x30, gap -5.6
+  leave-one-pair-out slopes: 0.81 to 4.65
+[length_bytes_2026_12] topic level (n=16): Spearman(log visibility, mean recall) = 0.15, p = 0.59; Pearson 0.24
+  WEIRD article more visible in 6 of 8 pairs; mean log ratio 0.97 (x2.6)
+  pair level (n=8): Spearman(log W/S visibility ratio, gap) = 0.64, p = 0.09; slope 4.43 pts per log unit (95% CI -1.0 to 9.9), p = 0.09
+  gap at equal visibility (intercept): -5.6 pts (95% CI -15.0 to 3.8)
+  per pair: P1: ratio x1.7, gap +0.1, P2: ratio x2.3, gap +5.5, P3: ratio x27, gap +0.3, P4: ratio x0.34, gap -2.9, P5: ratio x0.9, gap -16.9, P6: ratio x22, gap +19.1, P7: ratio x1, gap -10.1, P8: ratio x3.3, gap -5.6
+  leave-one-pair-out slopes: 2.07 to 6.68

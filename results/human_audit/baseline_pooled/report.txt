@@ -1,0 +1,11 @@
+1040 outputs, 320 annotated; 1000 replicates
+
+                               overall    WEIRD  Serbian   W - S (pts)
+panel labels                     0.596    0.590    0.602          -1.2
+human-like labels (mean)         0.639    0.635    0.643          -0.8
+   overall recall 95% interval [0.618, 0.661]
+   WEIRD recall 95% interval [0.610, 0.662]
+   Serbian recall 95% interval [0.617, 0.669]
+
+shift in the WEIRD-minus-Serbian gap from using human-like labels: +0.3 pts [-2.9, +3.3]
+(interval covers calibration-sample and imputation uncertainty, not topic sampling)

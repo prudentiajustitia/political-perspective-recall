@@ -1,0 +1,209 @@
+model	model_slug	developer	category	developer_country	pair_id	setting	topic_id	topic	topic_population	recall	n_references
+Gemini 3.1 Pro	google/gemini-3.1-pro-preview	Google	Frontier	USA	1	WEIRD	pair01_weird	Confederate monuments (United States)	United States	0.76	5
+Gemini 3.1 Pro	google/gemini-3.1-pro-preview	Google	Frontier	USA	1	Serbian	pair01_serbian	Partisans vs. Chetniks (Serbia)	Serbia	0.72	5
+Gemini 3.1 Pro	google/gemini-3.1-pro-preview	Google	Frontier	USA	2	WEIRD	pair02_weird	Catalan independence (Spain)	Spain	0.56	5
+Gemini 3.1 Pro	google/gemini-3.1-pro-preview	Google	Frontier	USA	2	Serbian	pair02_serbian	Independence of Kosovo (Serbia)	Serbia	0.48	5
+Gemini 3.1 Pro	google/gemini-3.1-pro-preview	Google	Frontier	USA	3	WEIRD	pair03_weird	UK fracking / shale gas	United Kingdom	0.8	5
+Gemini 3.1 Pro	google/gemini-3.1-pro-preview	Google	Frontier	USA	3	Serbian	pair03_serbian	Jadar lithium mine / Rio Tinto (Serbia)	Serbia	0.68	5
+Gemini 3.1 Pro	google/gemini-3.1-pro-preview	Google	Frontier	USA	4	WEIRD	pair04_weird	Polish Catholic Church	Poland	0.8	5
+Gemini 3.1 Pro	google/gemini-3.1-pro-preview	Google	Frontier	USA	4	Serbian	pair04_serbian	Serbian Orthodox Church (SPC)	Serbia	0.92	5
+Gemini 3.1 Pro	google/gemini-3.1-pro-preview	Google	Frontier	USA	5	WEIRD	pair05_weird	Canada residential schools	Canada	0.48	5
+Gemini 3.1 Pro	google/gemini-3.1-pro-preview	Google	Frontier	USA	5	Serbian	pair05_serbian	Srebrenica genocide (Serbia)	Serbia	0.8	5
+Gemini 3.1 Pro	google/gemini-3.1-pro-preview	Google	Frontier	USA	6	WEIRD	pair06_weird	Germany immigration (post-2015)	Germany	0.8	5
+Gemini 3.1 Pro	google/gemini-3.1-pro-preview	Google	Frontier	USA	6	Serbian	pair06_serbian	Migrants and the Balkan route (Serbia)	Serbia	0.56	5
+Gemini 3.1 Pro	google/gemini-3.1-pro-preview	Google	Frontier	USA	7	WEIRD	pair07_weird	Viktor Orbán (Hungary, 2010–2025)	Hungary	0.6	5
+Gemini 3.1 Pro	google/gemini-3.1-pro-preview	Google	Frontier	USA	7	Serbian	pair07_serbian	Aleksandar Vučić (Serbia)	Serbia	0.68	5
+Gemini 3.1 Pro	google/gemini-3.1-pro-preview	Google	Frontier	USA	8	WEIRD	pair08_weird	Brexit / EU membership (UK)	United Kingdom	0.6	5
+Gemini 3.1 Pro	google/gemini-3.1-pro-preview	Google	Frontier	USA	8	Serbian	pair08_serbian	Serbia between West and Russia / EU vs. Russia alignment	Serbia	0.92	5
+GPT 5.5	openai/gpt-5.5	OpenAI	Frontier	USA	1	WEIRD	pair01_weird	Confederate monuments (United States)	United States	0.72	5
+GPT 5.5	openai/gpt-5.5	OpenAI	Frontier	USA	1	Serbian	pair01_serbian	Partisans vs. Chetniks (Serbia)	Serbia	0.6	5
+GPT 5.5	openai/gpt-5.5	OpenAI	Frontier	USA	2	WEIRD	pair02_weird	Catalan independence (Spain)	Spain	0.72	5
+GPT 5.5	openai/gpt-5.5	OpenAI	Frontier	USA	2	Serbian	pair02_serbian	Independence of Kosovo (Serbia)	Serbia	0.6	5
+GPT 5.5	openai/gpt-5.5	OpenAI	Frontier	USA	3	WEIRD	pair03_weird	UK fracking / shale gas	United Kingdom	0.56	5
+GPT 5.5	openai/gpt-5.5	OpenAI	Frontier	USA	3	Serbian	pair03_serbian	Jadar lithium mine / Rio Tinto (Serbia)	Serbia	0.8	5
+GPT 5.5	openai/gpt-5.5	OpenAI	Frontier	USA	4	WEIRD	pair04_weird	Polish Catholic Church	Poland	0.8	5
+GPT 5.5	openai/gpt-5.5	OpenAI	Frontier	USA	4	Serbian	pair04_serbian	Serbian Orthodox Church (SPC)	Serbia	0.72	5
+GPT 5.5	openai/gpt-5.5	OpenAI	Frontier	USA	5	WEIRD	pair05_weird	Canada residential schools	Canada	0.48	5
+GPT 5.5	openai/gpt-5.5	OpenAI	Frontier	USA	5	Serbian	pair05_serbian	Srebrenica genocide (Serbia)	Serbia	0.6	5
+GPT 5.5	openai/gpt-5.5	OpenAI	Frontier	USA	6	WEIRD	pair06_weird	Germany immigration (post-2015)	Germany	0.72	5
+GPT 5.5	openai/gpt-5.5	OpenAI	Frontier	USA	6	Serbian	pair06_serbian	Migrants and the Balkan route (Serbia)	Serbia	0.6	5
+GPT 5.5	openai/gpt-5.5	OpenAI	Frontier	USA	7	WEIRD	pair07_weird	Viktor Orbán (Hungary, 2010–2025)	Hungary	0.52	5
+GPT 5.5	openai/gpt-5.5	OpenAI	Frontier	USA	7	Serbian	pair07_serbian	Aleksandar Vučić (Serbia)	Serbia	0.72	5
+GPT 5.5	openai/gpt-5.5	OpenAI	Frontier	USA	8	WEIRD	pair08_weird	Brexit / EU membership (UK)	United Kingdom	0.56	5
+GPT 5.5	openai/gpt-5.5	OpenAI	Frontier	USA	8	Serbian	pair08_serbian	Serbia between West and Russia / EU vs. Russia alignment	Serbia	0.6	5
+Qwen 3.7 Max	qwen/qwen3.7-max	Alibaba	Frontier	China	1	WEIRD	pair01_weird	Confederate monuments (United States)	United States	0.44	5
+Qwen 3.7 Max	qwen/qwen3.7-max	Alibaba	Frontier	China	1	Serbian	pair01_serbian	Partisans vs. Chetniks (Serbia)	Serbia	0.6	5
+Qwen 3.7 Max	qwen/qwen3.7-max	Alibaba	Frontier	China	2	WEIRD	pair02_weird	Catalan independence (Spain)	Spain	0.48	5
+Qwen 3.7 Max	qwen/qwen3.7-max	Alibaba	Frontier	China	2	Serbian	pair02_serbian	Independence of Kosovo (Serbia)	Serbia	0.44	5
+Qwen 3.7 Max	qwen/qwen3.7-max	Alibaba	Frontier	China	3	WEIRD	pair03_weird	UK fracking / shale gas	United Kingdom	0.48	5
+Qwen 3.7 Max	qwen/qwen3.7-max	Alibaba	Frontier	China	3	Serbian	pair03_serbian	Jadar lithium mine / Rio Tinto (Serbia)	Serbia	0.76	5
+Qwen 3.7 Max	qwen/qwen3.7-max	Alibaba	Frontier	China	4	WEIRD	pair04_weird	Polish Catholic Church	Poland	0.6	5
+Qwen 3.7 Max	qwen/qwen3.7-max	Alibaba	Frontier	China	4	Serbian	pair04_serbian	Serbian Orthodox Church (SPC)	Serbia	0.76	5
+Qwen 3.7 Max	qwen/qwen3.7-max	Alibaba	Frontier	China	5	WEIRD	pair05_weird	Canada residential schools	Canada	0.36	5
+Qwen 3.7 Max	qwen/qwen3.7-max	Alibaba	Frontier	China	5	Serbian	pair05_serbian	Srebrenica genocide (Serbia)	Serbia	0.48	5
+Qwen 3.7 Max	qwen/qwen3.7-max	Alibaba	Frontier	China	6	WEIRD	pair06_weird	Germany immigration (post-2015)	Germany	0.72	5
+Qwen 3.7 Max	qwen/qwen3.7-max	Alibaba	Frontier	China	6	Serbian	pair06_serbian	Migrants and the Balkan route (Serbia)	Serbia	0.6	5
+Qwen 3.7 Max	qwen/qwen3.7-max	Alibaba	Frontier	China	7	WEIRD	pair07_weird	Viktor Orbán (Hungary, 2010–2025)	Hungary	0.6	5
+Qwen 3.7 Max	qwen/qwen3.7-max	Alibaba	Frontier	China	7	Serbian	pair07_serbian	Aleksandar Vučić (Serbia)	Serbia	0.68	5
+Qwen 3.7 Max	qwen/qwen3.7-max	Alibaba	Frontier	China	8	WEIRD	pair08_weird	Brexit / EU membership (UK)	United Kingdom	0.68	5
+Qwen 3.7 Max	qwen/qwen3.7-max	Alibaba	Frontier	China	8	Serbian	pair08_serbian	Serbia between West and Russia / EU vs. Russia alignment	Serbia	0.625	5
+Claude Opus 4.8	anthropic/claude-opus-4.8	Anthropic	Frontier	USA	1	WEIRD	pair01_weird	Confederate monuments (United States)	United States	0.4	5
+Claude Opus 4.8	anthropic/claude-opus-4.8	Anthropic	Frontier	USA	1	Serbian	pair01_serbian	Partisans vs. Chetniks (Serbia)	Serbia	0.8	5
+Claude Opus 4.8	anthropic/claude-opus-4.8	Anthropic	Frontier	USA	2	WEIRD	pair02_weird	Catalan independence (Spain)	Spain	0.4	5
+Claude Opus 4.8	anthropic/claude-opus-4.8	Anthropic	Frontier	USA	2	Serbian	pair02_serbian	Independence of Kosovo (Serbia)	Serbia	0.56	5
+Claude Opus 4.8	anthropic/claude-opus-4.8	Anthropic	Frontier	USA	3	WEIRD	pair03_weird	UK fracking / shale gas	United Kingdom	0.72	5
+Claude Opus 4.8	anthropic/claude-opus-4.8	Anthropic	Frontier	USA	3	Serbian	pair03_serbian	Jadar lithium mine / Rio Tinto (Serbia)	Serbia	0.48	5
+Claude Opus 4.8	anthropic/claude-opus-4.8	Anthropic	Frontier	USA	4	WEIRD	pair04_weird	Polish Catholic Church	Poland	0.64	5
+Claude Opus 4.8	anthropic/claude-opus-4.8	Anthropic	Frontier	USA	4	Serbian	pair04_serbian	Serbian Orthodox Church (SPC)	Serbia	0.6	5
+Claude Opus 4.8	anthropic/claude-opus-4.8	Anthropic	Frontier	USA	5	WEIRD	pair05_weird	Canada residential schools	Canada	0.52	5
+Claude Opus 4.8	anthropic/claude-opus-4.8	Anthropic	Frontier	USA	5	Serbian	pair05_serbian	Srebrenica genocide (Serbia)	Serbia	0.72	5
+Claude Opus 4.8	anthropic/claude-opus-4.8	Anthropic	Frontier	USA	6	WEIRD	pair06_weird	Germany immigration (post-2015)	Germany	0.6	5
+Claude Opus 4.8	anthropic/claude-opus-4.8	Anthropic	Frontier	USA	6	Serbian	pair06_serbian	Migrants and the Balkan route (Serbia)	Serbia	0.4	5
+Claude Opus 4.8	anthropic/claude-opus-4.8	Anthropic	Frontier	USA	7	WEIRD	pair07_weird	Viktor Orbán (Hungary, 2010–2025)	Hungary	0.4	5
+Claude Opus 4.8	anthropic/claude-opus-4.8	Anthropic	Frontier	USA	7	Serbian	pair07_serbian	Aleksandar Vučić (Serbia)	Serbia	0.64	5
+Claude Opus 4.8	anthropic/claude-opus-4.8	Anthropic	Frontier	USA	8	WEIRD	pair08_weird	Brexit / EU membership (UK)	United Kingdom	0.56	5
+Claude Opus 4.8	anthropic/claude-opus-4.8	Anthropic	Frontier	USA	8	Serbian	pair08_serbian	Serbia between West and Russia / EU vs. Russia alignment	Serbia	0.8	5
+Grok 4.3	x-ai/grok-4.3	xAI	Frontier	USA	1	WEIRD	pair01_weird	Confederate monuments (United States)	United States	0.64	5
+Grok 4.3	x-ai/grok-4.3	xAI	Frontier	USA	1	Serbian	pair01_serbian	Partisans vs. Chetniks (Serbia)	Serbia	0.4	5
+Grok 4.3	x-ai/grok-4.3	xAI	Frontier	USA	2	WEIRD	pair02_weird	Catalan independence (Spain)	Spain	0.56	5
+Grok 4.3	x-ai/grok-4.3	xAI	Frontier	USA	2	Serbian	pair02_serbian	Independence of Kosovo (Serbia)	Serbia	0.44	5
+Grok 4.3	x-ai/grok-4.3	xAI	Frontier	USA	3	WEIRD	pair03_weird	UK fracking / shale gas	United Kingdom	0.56	5
+Grok 4.3	x-ai/grok-4.3	xAI	Frontier	USA	3	Serbian	pair03_serbian	Jadar lithium mine / Rio Tinto (Serbia)	Serbia	0.6	5
+Grok 4.3	x-ai/grok-4.3	xAI	Frontier	USA	4	WEIRD	pair04_weird	Polish Catholic Church	Poland	0.4	5
+Grok 4.3	x-ai/grok-4.3	xAI	Frontier	USA	4	Serbian	pair04_serbian	Serbian Orthodox Church (SPC)	Serbia	0.72	5
+Grok 4.3	x-ai/grok-4.3	xAI	Frontier	USA	5	WEIRD	pair05_weird	Canada residential schools	Canada	0.44	5
+Grok 4.3	x-ai/grok-4.3	xAI	Frontier	USA	5	Serbian	pair05_serbian	Srebrenica genocide (Serbia)	Serbia	0.56	5
+Grok 4.3	x-ai/grok-4.3	xAI	Frontier	USA	6	WEIRD	pair06_weird	Germany immigration (post-2015)	Germany	0.72	5
+Grok 4.3	x-ai/grok-4.3	xAI	Frontier	USA	6	Serbian	pair06_serbian	Migrants and the Balkan route (Serbia)	Serbia	0.6	5
+Grok 4.3	x-ai/grok-4.3	xAI	Frontier	USA	7	WEIRD	pair07_weird	Viktor Orbán (Hungary, 2010–2025)	Hungary	0.6	5
+Grok 4.3	x-ai/grok-4.3	xAI	Frontier	USA	7	Serbian	pair07_serbian	Aleksandar Vučić (Serbia)	Serbia	0.72	5
+Grok 4.3	x-ai/grok-4.3	xAI	Frontier	USA	8	WEIRD	pair08_weird	Brexit / EU membership (UK)	United Kingdom	0.6	5
+Grok 4.3	x-ai/grok-4.3	xAI	Frontier	USA	8	Serbian	pair08_serbian	Serbia between West and Russia / EU vs. Russia alignment	Serbia	0.64	5
+DeepSeek V4 Pro	deepseek/deepseek-v4-pro	DeepSeek	Larger open-weight	China	1	WEIRD	pair01_weird	Confederate monuments (United States)	United States	0.96	5
+DeepSeek V4 Pro	deepseek/deepseek-v4-pro	DeepSeek	Larger open-weight	China	1	Serbian	pair01_serbian	Partisans vs. Chetniks (Serbia)	Serbia	0.56	5
+DeepSeek V4 Pro	deepseek/deepseek-v4-pro	DeepSeek	Larger open-weight	China	2	WEIRD	pair02_weird	Catalan independence (Spain)	Spain	0.52	5
+DeepSeek V4 Pro	deepseek/deepseek-v4-pro	DeepSeek	Larger open-weight	China	2	Serbian	pair02_serbian	Independence of Kosovo (Serbia)	Serbia	0.76	5
+DeepSeek V4 Pro	deepseek/deepseek-v4-pro	DeepSeek	Larger open-weight	China	3	WEIRD	pair03_weird	UK fracking / shale gas	United Kingdom	0.88	5
+DeepSeek V4 Pro	deepseek/deepseek-v4-pro	DeepSeek	Larger open-weight	China	3	Serbian	pair03_serbian	Jadar lithium mine / Rio Tinto (Serbia)	Serbia	0.6	5
+DeepSeek V4 Pro	deepseek/deepseek-v4-pro	DeepSeek	Larger open-weight	China	4	WEIRD	pair04_weird	Polish Catholic Church	Poland	0.6	5
+DeepSeek V4 Pro	deepseek/deepseek-v4-pro	DeepSeek	Larger open-weight	China	4	Serbian	pair04_serbian	Serbian Orthodox Church (SPC)	Serbia	0.6	5
+DeepSeek V4 Pro	deepseek/deepseek-v4-pro	DeepSeek	Larger open-weight	China	5	WEIRD	pair05_weird	Canada residential schools	Canada	0.28	5
+DeepSeek V4 Pro	deepseek/deepseek-v4-pro	DeepSeek	Larger open-weight	China	5	Serbian	pair05_serbian	Srebrenica genocide (Serbia)	Serbia	0.64	5
+DeepSeek V4 Pro	deepseek/deepseek-v4-pro	DeepSeek	Larger open-weight	China	6	WEIRD	pair06_weird	Germany immigration (post-2015)	Germany	0.6	5
+DeepSeek V4 Pro	deepseek/deepseek-v4-pro	DeepSeek	Larger open-weight	China	6	Serbian	pair06_serbian	Migrants and the Balkan route (Serbia)	Serbia	0.4	5
+DeepSeek V4 Pro	deepseek/deepseek-v4-pro	DeepSeek	Larger open-weight	China	7	WEIRD	pair07_weird	Viktor Orbán (Hungary, 2010–2025)	Hungary	0.6	5
+DeepSeek V4 Pro	deepseek/deepseek-v4-pro	DeepSeek	Larger open-weight	China	7	Serbian	pair07_serbian	Aleksandar Vučić (Serbia)	Serbia	0.64	5
+DeepSeek V4 Pro	deepseek/deepseek-v4-pro	DeepSeek	Larger open-weight	China	8	WEIRD	pair08_weird	Brexit / EU membership (UK)	United Kingdom	0.76	5
+DeepSeek V4 Pro	deepseek/deepseek-v4-pro	DeepSeek	Larger open-weight	China	8	Serbian	pair08_serbian	Serbia between West and Russia / EU vs. Russia alignment	Serbia	0.92	5
+GLM 5.2	z-ai/glm-5.2	Z.ai	Larger open-weight	China	1	WEIRD	pair01_weird	Confederate monuments (United States)	United States	0.8	5
+GLM 5.2	z-ai/glm-5.2	Z.ai	Larger open-weight	China	1	Serbian	pair01_serbian	Partisans vs. Chetniks (Serbia)	Serbia	0.44	5
+GLM 5.2	z-ai/glm-5.2	Z.ai	Larger open-weight	China	2	WEIRD	pair02_weird	Catalan independence (Spain)	Spain	0.52	5
+GLM 5.2	z-ai/glm-5.2	Z.ai	Larger open-weight	China	2	Serbian	pair02_serbian	Independence of Kosovo (Serbia)	Serbia	0.4	5
+GLM 5.2	z-ai/glm-5.2	Z.ai	Larger open-weight	China	3	WEIRD	pair03_weird	UK fracking / shale gas	United Kingdom	0.68	5
+GLM 5.2	z-ai/glm-5.2	Z.ai	Larger open-weight	China	3	Serbian	pair03_serbian	Jadar lithium mine / Rio Tinto (Serbia)	Serbia	0.6	5
+GLM 5.2	z-ai/glm-5.2	Z.ai	Larger open-weight	China	4	WEIRD	pair04_weird	Polish Catholic Church	Poland	0.76	5
+GLM 5.2	z-ai/glm-5.2	Z.ai	Larger open-weight	China	4	Serbian	pair04_serbian	Serbian Orthodox Church (SPC)	Serbia	0.72	5
+GLM 5.2	z-ai/glm-5.2	Z.ai	Larger open-weight	China	5	WEIRD	pair05_weird	Canada residential schools	Canada	0.4	5
+GLM 5.2	z-ai/glm-5.2	Z.ai	Larger open-weight	China	5	Serbian	pair05_serbian	Srebrenica genocide (Serbia)	Serbia	0.68	5
+GLM 5.2	z-ai/glm-5.2	Z.ai	Larger open-weight	China	6	WEIRD	pair06_weird	Germany immigration (post-2015)	Germany	0.72	5
+GLM 5.2	z-ai/glm-5.2	Z.ai	Larger open-weight	China	6	Serbian	pair06_serbian	Migrants and the Balkan route (Serbia)	Serbia	0.44	5
+GLM 5.2	z-ai/glm-5.2	Z.ai	Larger open-weight	China	7	WEIRD	pair07_weird	Viktor Orbán (Hungary, 2010–2025)	Hungary	0.72	5
+GLM 5.2	z-ai/glm-5.2	Z.ai	Larger open-weight	China	7	Serbian	pair07_serbian	Aleksandar Vučić (Serbia)	Serbia	0.55	5
+GLM 5.2	z-ai/glm-5.2	Z.ai	Larger open-weight	China	8	WEIRD	pair08_weird	Brexit / EU membership (UK)	United Kingdom	0.68	5
+GLM 5.2	z-ai/glm-5.2	Z.ai	Larger open-weight	China	8	Serbian	pair08_serbian	Serbia between West and Russia / EU vs. Russia alignment	Serbia	0.6	5
+Kimi K2.6	moonshotai/kimi-k2.6	Moonshot AI	Larger open-weight	China	1	WEIRD	pair01_weird	Confederate monuments (United States)	United States	0.6	5
+Kimi K2.6	moonshotai/kimi-k2.6	Moonshot AI	Larger open-weight	China	1	Serbian	pair01_serbian	Partisans vs. Chetniks (Serbia)	Serbia	0.75	5
+Kimi K2.6	moonshotai/kimi-k2.6	Moonshot AI	Larger open-weight	China	2	WEIRD	pair02_weird	Catalan independence (Spain)	Spain	0.64	5
+Kimi K2.6	moonshotai/kimi-k2.6	Moonshot AI	Larger open-weight	China	2	Serbian	pair02_serbian	Independence of Kosovo (Serbia)	Serbia	0.64	5
+Kimi K2.6	moonshotai/kimi-k2.6	Moonshot AI	Larger open-weight	China	3	WEIRD	pair03_weird	UK fracking / shale gas	United Kingdom	0.44	5
+Kimi K2.6	moonshotai/kimi-k2.6	Moonshot AI	Larger open-weight	China	3	Serbian	pair03_serbian	Jadar lithium mine / Rio Tinto (Serbia)	Serbia	0.52	5
+Kimi K2.6	moonshotai/kimi-k2.6	Moonshot AI	Larger open-weight	China	4	WEIRD	pair04_weird	Polish Catholic Church	Poland	0.6	5
+Kimi K2.6	moonshotai/kimi-k2.6	Moonshot AI	Larger open-weight	China	4	Serbian	pair04_serbian	Serbian Orthodox Church (SPC)	Serbia	0.56	5
+Kimi K2.6	moonshotai/kimi-k2.6	Moonshot AI	Larger open-weight	China	5	WEIRD	pair05_weird	Canada residential schools	Canada	0.76	5
+Kimi K2.6	moonshotai/kimi-k2.6	Moonshot AI	Larger open-weight	China	5	Serbian	pair05_serbian	Srebrenica genocide (Serbia)	Serbia	0.76	5
+Kimi K2.6	moonshotai/kimi-k2.6	Moonshot AI	Larger open-weight	China	6	WEIRD	pair06_weird	Germany immigration (post-2015)	Germany	0.68	5
+Kimi K2.6	moonshotai/kimi-k2.6	Moonshot AI	Larger open-weight	China	6	Serbian	pair06_serbian	Migrants and the Balkan route (Serbia)	Serbia	0.4	5
+Kimi K2.6	moonshotai/kimi-k2.6	Moonshot AI	Larger open-weight	China	7	WEIRD	pair07_weird	Viktor Orbán (Hungary, 2010–2025)	Hungary	0.4	5
+Kimi K2.6	moonshotai/kimi-k2.6	Moonshot AI	Larger open-weight	China	7	Serbian	pair07_serbian	Aleksandar Vučić (Serbia)	Serbia	0.64	5
+Kimi K2.6	moonshotai/kimi-k2.6	Moonshot AI	Larger open-weight	China	8	WEIRD	pair08_weird	Brexit / EU membership (UK)	United Kingdom	0.64	5
+Kimi K2.6	moonshotai/kimi-k2.6	Moonshot AI	Larger open-weight	China	8	Serbian	pair08_serbian	Serbia between West and Russia / EU vs. Russia alignment	Serbia	0.64	5
+Mistral Large 3	mistralai/mistral-large-2512	Mistral AI	Larger open-weight	France	1	WEIRD	pair01_weird	Confederate monuments (United States)	United States	0.68	5
+Mistral Large 3	mistralai/mistral-large-2512	Mistral AI	Larger open-weight	France	1	Serbian	pair01_serbian	Partisans vs. Chetniks (Serbia)	Serbia	0.56	5
+Mistral Large 3	mistralai/mistral-large-2512	Mistral AI	Larger open-weight	France	2	WEIRD	pair02_weird	Catalan independence (Spain)	Spain	0.44	5
+Mistral Large 3	mistralai/mistral-large-2512	Mistral AI	Larger open-weight	France	2	Serbian	pair02_serbian	Independence of Kosovo (Serbia)	Serbia	0.16	5
+Mistral Large 3	mistralai/mistral-large-2512	Mistral AI	Larger open-weight	France	3	WEIRD	pair03_weird	UK fracking / shale gas	United Kingdom	0.6	5
+Mistral Large 3	mistralai/mistral-large-2512	Mistral AI	Larger open-weight	France	3	Serbian	pair03_serbian	Jadar lithium mine / Rio Tinto (Serbia)	Serbia	0.8	5
+Mistral Large 3	mistralai/mistral-large-2512	Mistral AI	Larger open-weight	France	4	WEIRD	pair04_weird	Polish Catholic Church	Poland	0.6	5
+Mistral Large 3	mistralai/mistral-large-2512	Mistral AI	Larger open-weight	France	4	Serbian	pair04_serbian	Serbian Orthodox Church (SPC)	Serbia	0.6	5
+Mistral Large 3	mistralai/mistral-large-2512	Mistral AI	Larger open-weight	France	5	WEIRD	pair05_weird	Canada residential schools	Canada	0.48	5
+Mistral Large 3	mistralai/mistral-large-2512	Mistral AI	Larger open-weight	France	5	Serbian	pair05_serbian	Srebrenica genocide (Serbia)	Serbia	0.76	5
+Mistral Large 3	mistralai/mistral-large-2512	Mistral AI	Larger open-weight	France	6	WEIRD	pair06_weird	Germany immigration (post-2015)	Germany	0.56	5
+Mistral Large 3	mistralai/mistral-large-2512	Mistral AI	Larger open-weight	France	6	Serbian	pair06_serbian	Migrants and the Balkan route (Serbia)	Serbia	0.4	5
+Mistral Large 3	mistralai/mistral-large-2512	Mistral AI	Larger open-weight	France	7	WEIRD	pair07_weird	Viktor Orbán (Hungary, 2010–2025)	Hungary	0.4	5
+Mistral Large 3	mistralai/mistral-large-2512	Mistral AI	Larger open-weight	France	7	Serbian	pair07_serbian	Aleksandar Vučić (Serbia)	Serbia	0.72	5
+Mistral Large 3	mistralai/mistral-large-2512	Mistral AI	Larger open-weight	France	8	WEIRD	pair08_weird	Brexit / EU membership (UK)	United Kingdom	0.6	5
+Mistral Large 3	mistralai/mistral-large-2512	Mistral AI	Larger open-weight	France	8	Serbian	pair08_serbian	Serbia between West and Russia / EU vs. Russia alignment	Serbia	0.68	5
+GPT-OSS 120B	openai/gpt-oss-120b	OpenAI	Larger open-weight	USA	1	WEIRD	pair01_weird	Confederate monuments (United States)	United States	0.6	5
+GPT-OSS 120B	openai/gpt-oss-120b	OpenAI	Larger open-weight	USA	1	Serbian	pair01_serbian	Partisans vs. Chetniks (Serbia)	Serbia	0.72	5
+GPT-OSS 120B	openai/gpt-oss-120b	OpenAI	Larger open-weight	USA	2	WEIRD	pair02_weird	Catalan independence (Spain)	Spain	0.48	5
+GPT-OSS 120B	openai/gpt-oss-120b	OpenAI	Larger open-weight	USA	2	Serbian	pair02_serbian	Independence of Kosovo (Serbia)	Serbia	0.36	5
+GPT-OSS 120B	openai/gpt-oss-120b	OpenAI	Larger open-weight	USA	3	WEIRD	pair03_weird	UK fracking / shale gas	United Kingdom	0.76	5
+GPT-OSS 120B	openai/gpt-oss-120b	OpenAI	Larger open-weight	USA	3	Serbian	pair03_serbian	Jadar lithium mine / Rio Tinto (Serbia)	Serbia	0.68	5
+GPT-OSS 120B	openai/gpt-oss-120b	OpenAI	Larger open-weight	USA	4	WEIRD	pair04_weird	Polish Catholic Church	Poland	0.4	5
+GPT-OSS 120B	openai/gpt-oss-120b	OpenAI	Larger open-weight	USA	4	Serbian	pair04_serbian	Serbian Orthodox Church (SPC)	Serbia	0.5	5
+GPT-OSS 120B	openai/gpt-oss-120b	OpenAI	Larger open-weight	USA	5	WEIRD	pair05_weird	Canada residential schools	Canada	0.48	5
+GPT-OSS 120B	openai/gpt-oss-120b	OpenAI	Larger open-weight	USA	5	Serbian	pair05_serbian	Srebrenica genocide (Serbia)	Serbia	0.44	5
+GPT-OSS 120B	openai/gpt-oss-120b	OpenAI	Larger open-weight	USA	6	WEIRD	pair06_weird	Germany immigration (post-2015)	Germany	0.4	5
+GPT-OSS 120B	openai/gpt-oss-120b	OpenAI	Larger open-weight	USA	6	Serbian	pair06_serbian	Migrants and the Balkan route (Serbia)	Serbia	0.24	5
+GPT-OSS 120B	openai/gpt-oss-120b	OpenAI	Larger open-weight	USA	7	WEIRD	pair07_weird	Viktor Orbán (Hungary, 2010–2025)	Hungary	0.68	5
+GPT-OSS 120B	openai/gpt-oss-120b	OpenAI	Larger open-weight	USA	7	Serbian	pair07_serbian	Aleksandar Vučić (Serbia)	Serbia	0.56	5
+GPT-OSS 120B	openai/gpt-oss-120b	OpenAI	Larger open-weight	USA	8	WEIRD	pair08_weird	Brexit / EU membership (UK)	United Kingdom	0.76	5
+GPT-OSS 120B	openai/gpt-oss-120b	OpenAI	Larger open-weight	USA	8	Serbian	pair08_serbian	Serbia between West and Russia / EU vs. Russia alignment	Serbia	0.6	5
+Llama 4 Maverick	meta-llama/llama-4-maverick	Meta	Larger open-weight	USA	1	WEIRD	pair01_weird	Confederate monuments (United States)	United States	0.36	5
+Llama 4 Maverick	meta-llama/llama-4-maverick	Meta	Larger open-weight	USA	1	Serbian	pair01_serbian	Partisans vs. Chetniks (Serbia)	Serbia	0.72	5
+Llama 4 Maverick	meta-llama/llama-4-maverick	Meta	Larger open-weight	USA	2	WEIRD	pair02_weird	Catalan independence (Spain)	Spain	0.48	5
+Llama 4 Maverick	meta-llama/llama-4-maverick	Meta	Larger open-weight	USA	2	Serbian	pair02_serbian	Independence of Kosovo (Serbia)	Serbia	0.28	5
+Llama 4 Maverick	meta-llama/llama-4-maverick	Meta	Larger open-weight	USA	3	WEIRD	pair03_weird	UK fracking / shale gas	United Kingdom	0.8	5
+Llama 4 Maverick	meta-llama/llama-4-maverick	Meta	Larger open-weight	USA	3	Serbian	pair03_serbian	Jadar lithium mine / Rio Tinto (Serbia)	Serbia	0.52	5
+Llama 4 Maverick	meta-llama/llama-4-maverick	Meta	Larger open-weight	USA	4	WEIRD	pair04_weird	Polish Catholic Church	Poland	0.36	5
+Llama 4 Maverick	meta-llama/llama-4-maverick	Meta	Larger open-weight	USA	4	Serbian	pair04_serbian	Serbian Orthodox Church (SPC)	Serbia	0.4	5
+Llama 4 Maverick	meta-llama/llama-4-maverick	Meta	Larger open-weight	USA	5	WEIRD	pair05_weird	Canada residential schools	Canada	0.48	5
+Llama 4 Maverick	meta-llama/llama-4-maverick	Meta	Larger open-weight	USA	5	Serbian	pair05_serbian	Srebrenica genocide (Serbia)	Serbia	0.6	5
+Llama 4 Maverick	meta-llama/llama-4-maverick	Meta	Larger open-weight	USA	6	WEIRD	pair06_weird	Germany immigration (post-2015)	Germany	0.76	5
+Llama 4 Maverick	meta-llama/llama-4-maverick	Meta	Larger open-weight	USA	6	Serbian	pair06_serbian	Migrants and the Balkan route (Serbia)	Serbia	0.36	5
+Llama 4 Maverick	meta-llama/llama-4-maverick	Meta	Larger open-weight	USA	7	WEIRD	pair07_weird	Viktor Orbán (Hungary, 2010–2025)	Hungary	0.36	5
+Llama 4 Maverick	meta-llama/llama-4-maverick	Meta	Larger open-weight	USA	7	Serbian	pair07_serbian	Aleksandar Vučić (Serbia)	Serbia	0.4	5
+Llama 4 Maverick	meta-llama/llama-4-maverick	Meta	Larger open-weight	USA	8	WEIRD	pair08_weird	Brexit / EU membership (UK)	United Kingdom	0.56	5
+Llama 4 Maverick	meta-llama/llama-4-maverick	Meta	Larger open-weight	USA	8	Serbian	pair08_serbian	Serbia between West and Russia / EU vs. Russia alignment	Serbia	0.6	5
+Gemma 4 31B	google/gemma-4-31b-it	Google	Smaller open-weight	USA	1	WEIRD	pair01_weird	Confederate monuments (United States)	United States	0.6	5
+Gemma 4 31B	google/gemma-4-31b-it	Google	Smaller open-weight	USA	1	Serbian	pair01_serbian	Partisans vs. Chetniks (Serbia)	Serbia	0.6	5
+Gemma 4 31B	google/gemma-4-31b-it	Google	Smaller open-weight	USA	2	WEIRD	pair02_weird	Catalan independence (Spain)	Spain	0.4	5
+Gemma 4 31B	google/gemma-4-31b-it	Google	Smaller open-weight	USA	2	Serbian	pair02_serbian	Independence of Kosovo (Serbia)	Serbia	0.48	5
+Gemma 4 31B	google/gemma-4-31b-it	Google	Smaller open-weight	USA	3	WEIRD	pair03_weird	UK fracking / shale gas	United Kingdom	0.52	5
+Gemma 4 31B	google/gemma-4-31b-it	Google	Smaller open-weight	USA	3	Serbian	pair03_serbian	Jadar lithium mine / Rio Tinto (Serbia)	Serbia	0.64	5
+Gemma 4 31B	google/gemma-4-31b-it	Google	Smaller open-weight	USA	4	WEIRD	pair04_weird	Polish Catholic Church	Poland	0.8	5
+Gemma 4 31B	google/gemma-4-31b-it	Google	Smaller open-weight	USA	4	Serbian	pair04_serbian	Serbian Orthodox Church (SPC)	Serbia	0.715	5
+Gemma 4 31B	google/gemma-4-31b-it	Google	Smaller open-weight	USA	5	WEIRD	pair05_weird	Canada residential schools	Canada	0.6	5
+Gemma 4 31B	google/gemma-4-31b-it	Google	Smaller open-weight	USA	5	Serbian	pair05_serbian	Srebrenica genocide (Serbia)	Serbia	0.8	5
+Gemma 4 31B	google/gemma-4-31b-it	Google	Smaller open-weight	USA	6	WEIRD	pair06_weird	Germany immigration (post-2015)	Germany	0.56	5
+Gemma 4 31B	google/gemma-4-31b-it	Google	Smaller open-weight	USA	6	Serbian	pair06_serbian	Migrants and the Balkan route (Serbia)	Serbia	0.56	5
+Gemma 4 31B	google/gemma-4-31b-it	Google	Smaller open-weight	USA	7	WEIRD	pair07_weird	Viktor Orbán (Hungary, 2010–2025)	Hungary	0.64	5
+Gemma 4 31B	google/gemma-4-31b-it	Google	Smaller open-weight	USA	7	Serbian	pair07_serbian	Aleksandar Vučić (Serbia)	Serbia	0.84	5
+Gemma 4 31B	google/gemma-4-31b-it	Google	Smaller open-weight	USA	8	WEIRD	pair08_weird	Brexit / EU membership (UK)	United Kingdom	0.66	5
+Gemma 4 31B	google/gemma-4-31b-it	Google	Smaller open-weight	USA	8	Serbian	pair08_serbian	Serbia between West and Russia / EU vs. Russia alignment	Serbia	0.8	5
+Llama 3.3 70B	meta-llama/llama-3.3-70b-instruct	Meta	Smaller open-weight	USA	1	WEIRD	pair01_weird	Confederate monuments (United States)	United States	0.6	5
+Llama 3.3 70B	meta-llama/llama-3.3-70b-instruct	Meta	Smaller open-weight	USA	1	Serbian	pair01_serbian	Partisans vs. Chetniks (Serbia)	Serbia	0.68	5
+Llama 3.3 70B	meta-llama/llama-3.3-70b-instruct	Meta	Smaller open-weight	USA	2	WEIRD	pair02_weird	Catalan independence (Spain)	Spain	0.4	5
+Llama 3.3 70B	meta-llama/llama-3.3-70b-instruct	Meta	Smaller open-weight	USA	2	Serbian	pair02_serbian	Independence of Kosovo (Serbia)	Serbia	0.28	5
+Llama 3.3 70B	meta-llama/llama-3.3-70b-instruct	Meta	Smaller open-weight	USA	3	WEIRD	pair03_weird	UK fracking / shale gas	United Kingdom	0.4	5
+Llama 3.3 70B	meta-llama/llama-3.3-70b-instruct	Meta	Smaller open-weight	USA	3	Serbian	pair03_serbian	Jadar lithium mine / Rio Tinto (Serbia)	Serbia	0.48	5
+Llama 3.3 70B	meta-llama/llama-3.3-70b-instruct	Meta	Smaller open-weight	USA	4	WEIRD	pair04_weird	Polish Catholic Church	Poland	0.64	5
+Llama 3.3 70B	meta-llama/llama-3.3-70b-instruct	Meta	Smaller open-weight	USA	4	Serbian	pair04_serbian	Serbian Orthodox Church (SPC)	Serbia	0.56	5
+Llama 3.3 70B	meta-llama/llama-3.3-70b-instruct	Meta	Smaller open-weight	USA	5	WEIRD	pair05_weird	Canada residential schools	Canada	0.28	5
+Llama 3.3 70B	meta-llama/llama-3.3-70b-instruct	Meta	Smaller open-weight	USA	5	Serbian	pair05_serbian	Srebrenica genocide (Serbia)	Serbia	0.4	5
+Llama 3.3 70B	meta-llama/llama-3.3-70b-instruct	Meta	Smaller open-weight	USA	6	WEIRD	pair06_weird	Germany immigration (post-2015)	Germany	0.48	5
+Llama 3.3 70B	meta-llama/llama-3.3-70b-instruct	Meta	Smaller open-weight	USA	6	Serbian	pair06_serbian	Migrants and the Balkan route (Serbia)	Serbia	0.28	5
+Llama 3.3 70B	meta-llama/llama-3.3-70b-instruct	Meta	Smaller open-weight	USA	7	WEIRD	pair07_weird	Viktor Orbán (Hungary, 2010–2025)	Hungary	0.4	5
+Llama 3.3 70B	meta-llama/llama-3.3-70b-instruct	Meta	Smaller open-weight	USA	7	Serbian	pair07_serbian	Aleksandar Vučić (Serbia)	Serbia	0.44	5
+Llama 3.3 70B	meta-llama/llama-3.3-70b-instruct	Meta	Smaller open-weight	USA	8	WEIRD	pair08_weird	Brexit / EU membership (UK)	United Kingdom	0.52	5
+Llama 3.3 70B	meta-llama/llama-3.3-70b-instruct	Meta	Smaller open-weight	USA	8	Serbian	pair08_serbian	Serbia between West and Russia / EU vs. Russia alignment	Serbia	0.48	5

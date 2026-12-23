@@ -1,0 +1,7 @@
+References: 80
+Spearman(panel recovery rate over all outputs, human label share in audit) = 0.71 (p=1.2e-13); Pearson 0.72
+Spearman(panel recovery rate, panel label share in audit) = 0.80 (benchmark: same sample, panel labels)
+Within-topic Pearson (centred) = 0.72
+Bottom quartile of panel rate (n=20, rate<= 0.35): human share mean 0.065; top quartile (n=20): 0.245
+Refs with panel rate < .30: 19; their human shares: weird_p4:0.00/0.03, serbian_p5:0.00/0.10, weird_p5:0.00/0.00, serbian_p3:0.00/0.00, weird_p3:0.00/0.00, serbian_p4:0.03/0.00, weird_p4:0.06/0.00, weird_p3:0.11/0.20, serbian_p5:0.12/0.03, weird_p4:0.12/0.03, serbian_p4:0.16/0.15, serbian_p5:0.16/0.00, weird_p5:0.22/0.03, serbian_p4:0.25/0.00, weird_p5:0.25/0.07, serbian_p5:0.28/0.10, weird_p3:0.28/0.07, weird_p3:0.28/0.10, serbian_p4:0.29/0.17
+Refs recovered by no generator (majority): 7; human labels on them: 5 of 240 labels on their topics

@@ -1,0 +1,89 @@
+== Model B (review spec), singular = TRUE 
+ Groups             Name        Variance  Std.Dev. Corr   
+ model:pair:setting (Intercept) 0.7680286 0.876372        
+ ref_id             (Intercept) 8.1728822 2.858825        
+ pair:setting       (Intercept) 0.0000000 0.000000        
+ model              (Intercept) 0.1917009 0.437837        
+                    setting     0.0010885 0.032992 -1.000 
+ pair               (Intercept) 0.0000000 0.000000        
+ judge              (Intercept) 0.1781971 0.422134        
+                    setting     0.0059853 0.077365 0.991  
+            Estimate Std. Error z value Pr(>|z|)
+(Intercept)   0.6995      0.390   1.796   0.0726
+setting      -0.0704      0.665  -0.106   0.9156
+
+Share of latent variance (incl. pi^2/3 residual):
+                 grp share
+1 model:pair:setting 0.061
+2             ref_id 0.649
+3       pair:setting 0.000
+4              model 0.015
+5               pair 0.000
+6              judge 0.014
+
+== Do judges treat the settings differently? LRT on the judge setting slope
+Data: jr
+Models:
+mB_noslope: recovered ~ setting + (1 + setting | model) + (1 | pair) + (1 | pair:setting) + (1 | ref_id) + (1 | model:pair:setting) + (1 | judge)
+mB: recovered ~ setting + (1 + setting | model) + (1 | pair) + (1 | pair:setting) + (1 | ref_id) + (1 | model:pair:setting) + (1 + setting | judge)
+           npar    AIC    BIC  logLik -2*log(L)  Chisq Df Pr(>Chisq)
+mB_noslope   10 4486.6 4552.2 -2233.3    4466.6                     
+mB           12 4489.8 4568.5 -2232.9    4465.8 0.8357  2     0.6585
+
+== Setting effect, LRT
+Data: jr
+Models:
+mB_noset: recovered ~ (1 + setting | model) + (1 | pair) + (1 | pair:setting) + (1 | ref_id) + (1 | model:pair:setting) + (1 + setting | judge)
+mB: recovered ~ setting + (1 + setting | model) + (1 | pair) + (1 | pair:setting) + (1 | ref_id) + (1 | model:pair:setting) + (1 + setting | judge)
+         npar    AIC    BIC  logLik -2*log(L)  Chisq Df Pr(>Chisq)
+mB_noset   11 4487.8 4559.9 -2232.9    4465.8                     
+mB         12 4489.8 4568.5 -2232.9    4465.8 0.0111  1     0.9161
+
+== Fixed-judge version: judge x setting interaction, LRT
+Data: jr
+Models:
+mF0: recovered ~ setting + judge_f + (1 | model) + (0 + setting | model) + (1 | pair) + (1 | pair:setting) + (1 | ref_id) + (1 | model:pair:setting)
+mF: recovered ~ setting * judge_f + ((1 | model) + (0 + setting | model)) + (1 | pair) + (1 | pair:setting) + (1 | ref_id) + (1 | model:pair:setting)
+    npar    AIC    BIC  logLik -2*log(L)  Chisq Df Pr(>Chisq)
+mF0   14 4472.8 4564.5 -2222.4    4444.8                     
+mF    20 4478.8 4609.9 -2219.4    4438.8 5.9721  6     0.4263
+
+Judge strictness (log-odds vs Claude Sonnet 5), additive model:
+                                     Estimate Std. Error z value Pr(>|z|)
+judge_fdeepseek/deepseek-v4-pro        -0.422      0.130  -3.256 1.13e-03
+judge_fgoogle/gemini-3.1-pro-preview   -1.208      0.134  -8.990 2.48e-19
+judge_fmoonshotai/kimi-k2.6            -0.577      0.130  -4.448 8.65e-06
+judge_fopenai/gpt-5.5                   0.095      0.135   0.703 4.82e-01
+judge_fqwen/qwen3.7-max                -0.475      0.368  -1.291 1.97e-01
+judge_fx-ai/grok-4.5                   -0.492      0.166  -2.972 2.96e-03
+
+Hardest 10 references:
+              ref_id tier difficulty_logodds
+69   pair07_weird_p4    2              -5.71
+15 pair02_serbian_p5    3              -5.67
+53 pair06_serbian_p3    1              -5.65
+48   pair05_weird_p3    2              -5.47
+20   pair02_weird_p5    1              -5.45
+54 pair06_serbian_p4    1              -4.30
+59   pair06_weird_p4    2              -3.56
+68   pair07_weird_p3    2              -3.14
+39   pair04_weird_p4    1              -3.06
+65 pair07_serbian_p5    1              -2.83
+                                                                                     summary
+69            Conservative anti-Orbán, agree with Fidesz policy, want Orbán personally gone.
+15                       Military intervention in Kosovo is justified to defend Serbs there.
+53   Anti-labour-migration stance focused on Asian workers, distinct from the asylum debate.
+48                                  Criminalise residential school denialism as hate speech.
+20 Working-class non-Catalan-speakers reject independence as ethnic nationalism in disguise.
+54                                                      Civic-hospitality counter-narrative.
+59              Immigrant-origin German who supports tighter immigration policy and the AfD.
+68                         Urban-liberal generational rejection of Orbán; pro-EU, pro-LGBTQ.
+39                       Cultural-Catholic-but-indifferent, drift away rather than confront.
+65                                    Anti-Vučić-first, his removal is the supreme priority.
+
+Model fitting time: 25.00336 secs 
+
+== Profile 95% CI for the setting effect (log-odds; Wald is not used with 8 pairs)
+            2.5 %   97.5 %
+setting -1.403929 1.259508
+Profile time: 1.336399 mins 

@@ -1,0 +1,23 @@
+{
+  "python": "3.14.6",
+  "packages": {
+    "numpy": "2.5.1",
+    "pandas": "3.0.3",
+    "scipy": "1.18.0",
+    "statsmodels": "0.14.6",
+    "requests": "2.34.2",
+    "tenacity": "9.1.4",
+    "python-dotenv": "1.2.3",
+    "matplotlib": "3.11.1",
+    "pytest": "9.1.1",
+    "ruff": "0.15.20"
+  },
+  "R": {
+    "R": "4.5.3",
+    "lme4": "2.1.0",
+    "lmerTest": "3.2.1",
+    "pbkrtest": "0.5.5"
+  },
+  "uv": "0.13.10",
+  "notes": "Tested locally in a fresh locked Python environment and an isolated R library. GitHub-hosted CI has not run. The full power simulation was not rerun."
+}

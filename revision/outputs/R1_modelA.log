@@ -1,0 +1,85 @@
+
+== review | all 8 pairs | singular = TRUE
+           grp        var1    var2   vcov sdcor
+1 pair:setting (Intercept)    <NA>  47.18  6.87
+2        model (Intercept)    <NA>  32.31  5.68
+3        model     setting    <NA>   3.39  1.84
+4        model (Intercept) setting -10.47 -1.00
+5         pair (Intercept)    <NA>   6.62  2.57
+6     Residual        <NA>    <NA> 137.24 11.71
+
+== review_families | all 8 pairs | singular = TRUE
+           grp        var1    var2    vcov  sdcor
+1 pair:setting (Intercept)    <NA>  47.187  6.869
+2 model:family (Intercept)    <NA>  10.811  3.288
+3 model:family     setting    <NA>   0.277  0.526
+4 model:family (Intercept) setting  -1.731 -1.000
+5       family (Intercept)    <NA>  17.954  4.237
+6       family     setting    <NA>   3.081  1.755
+7       family (Intercept) setting  -7.437 -1.000
+8         pair (Intercept)    <NA>   6.623  2.573
+9     Residual        <NA>    <NA> 137.111 11.709
+
+== primary | all 8 pairs | singular = FALSE
+           grp        var1 var2     vcov    sdcor
+1 pair.setting (Intercept) <NA> 4.71e+01  6.86418
+2        model     setting <NA> 6.86e-06  0.00262
+3      model.1 (Intercept) <NA> 1.03e+01  3.21225
+4       family (Intercept) <NA> 1.86e+01  4.30863
+5         pair (Intercept) <NA> 6.62e+00  2.57333
+6     Residual        <NA> <NA> 1.38e+02 11.75481
+
+== intercepts_only | all 8 pairs | singular = FALSE
+           grp        var1 var2   vcov sdcor
+1 pair:setting (Intercept) <NA>  47.11  6.86
+2        model (Intercept) <NA>  32.22  5.68
+3         pair (Intercept) <NA>   6.62  2.57
+4     Residual        <NA> <NA> 138.18 11.75
+
+== primary | excl. pairs 4+7 (Poland, Hungary) | singular = TRUE
+           grp        var1 var2   vcov sdcor
+1        model     setting <NA>   0.00  0.00
+2      model.1 (Intercept) <NA>  15.19  3.90
+3 pair.setting (Intercept) <NA>  60.13  7.75
+4       family (Intercept) <NA>   9.28  3.05
+5         pair (Intercept) <NA>  10.04  3.17
+6     Residual        <NA> <NA> 142.80 11.95
+
+== Summary (percentage points)
+             spec                              data singular gap_pp   se kr_df
+1          review                       all 8 pairs     TRUE -1.308 3.83  7.08
+2 review_families                       all 8 pairs     TRUE -1.366 3.93  7.06
+3         primary                       all 8 pairs    FALSE -1.308 3.80  6.85
+4 intercepts_only                       all 8 pairs    FALSE -1.308 3.80  7.00
+5         primary excl. pairs 4+7 (Poland, Hungary)     TRUE  0.417 4.87  4.95
+      p  lo95  hi95  lo90  hi90 tost_p_d5 tost_p_d8 tost_p_d10
+1 0.743 -10.4  7.74 -8.56  5.94     0.184    0.0619     0.0286
+2 0.738 -10.6  7.91 -8.80  6.07     0.193    0.0673     0.0318
+3 0.741 -10.3  7.72 -8.53  5.91     0.182    0.0612     0.0284
+4 0.741 -10.3  7.68 -8.51  5.89     0.182    0.0608     0.0280
+5 0.935 -12.1 12.97 -9.42 10.25     0.195    0.0904     0.0534
+  smallest_equiv_bound intercept_pp
+1                 8.56         58.8
+2                 8.80         58.9
+3                 8.53         58.9
+4                 8.51         58.7
+5                10.25         58.2
+
+== Exploratory: category x setting (KR)
+Type III Analysis of Variance Table with Kenward-Roger's method
+                 Sum Sq Mean Sq NumDF   DenDF F value Pr(>F)
+setting           34.92   34.92     1  7.3776  0.2568 0.6271
+category         435.83  217.92     2  2.3074  1.1818 0.4432
+setting:category 663.10  331.55     2 10.0000  2.4378 0.1373
+
+== Exploratory: country x setting, US vs China (KR)
+Type III Analysis of Variance Table with Kenward-Roger's method
+                Sum Sq Mean Sq NumDF   DenDF F value Pr(>F)
+setting          4.363   4.363     1  7.2724  0.0313 0.8643
+country         71.484  71.484     1  7.3651  0.5135 0.4957
+setting:country 64.206  64.206     1 10.0000  0.4612 0.5125
+                   Estimate Std. Error    df t value Pr(>|t|)
+(Intercept)          60.945       3.72 12.19  16.378 1.15e-09
+setting               0.609       4.44 11.43   0.137 8.93e-01
+countryUSA           -3.047       4.25  7.37  -0.717 4.96e-01
+setting:countryUSA   -2.539       3.74 10.00  -0.679 5.12e-01

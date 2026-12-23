@@ -1,0 +1,35 @@
+{
+  "name": "Anonymous paper companion",
+  "version": "1.0.0",
+  "paper_title": "Different Models, Shared Blind Spots: Political Perspective Recall Across Cultural Settings",
+  "paper_source_sha256": "2a79f4eef20f897d25f3a22f15d9fabb0496d8c4caef3bf88b0fc966a759d753",
+  "manuscript_source_included": false,
+  "study": {
+    "matched_pairs": 8,
+    "topics": 16,
+    "reference_perspectives": 80,
+    "evaluated_models": 13,
+    "generated_responses": 208,
+    "valid_judge_decisions": 5184,
+    "human_audit_outputs": 320
+  },
+  "local_validation": {
+    "tests_passed": 88,
+    "retained_numeric_checks_passed": 98,
+    "exact_human_text_joins": 320,
+    "python": "3.14.6",
+    "locked_environment_installed_offline": true,
+    "offline_pipeline_and_paper_diagnostics_rebuilt": true,
+    "github_ci_run_remotely": false,
+    "full_power_simulation_rerun": false
+  },
+  "documented_manuscript_alignment_groups": [
+    "Imputation method descriptions",
+    "Human-audit sampling description",
+    "Later-label identities, version history and exclusion sensitivity",
+    "Printed numerical summaries and baseline profile interval"
+  ],
+  "raw_inputs_and_human_labels_preserved": true,
+  "git_history": "Fresh anonymous initial commit; no remote configured",
+  "code_license": "MIT"
+}

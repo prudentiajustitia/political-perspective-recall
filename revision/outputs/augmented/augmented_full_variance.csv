@@ -1,0 +1,8 @@
+"grp","var1","var2","vcov","sdcor"
+"model.ref_id","(Intercept)",NA,11.8071574601651,3.43615445813559
+"model.pair.setting","(Intercept)",NA,0,0
+"ref_id","(Intercept)",NA,25.9448711290402,5.09361081444589
+"pair.setting","(Intercept)",NA,9.90689792828549e-15,9.95334010686136e-08
+"model","setting",NA,0,0
+"model.1","(Intercept)",NA,0.55162855923484,0.742717011542647
+"pair","(Intercept)",NA,0,0

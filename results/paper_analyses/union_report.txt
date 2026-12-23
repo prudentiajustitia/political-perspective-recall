@@ -1,0 +1,17 @@
+countries {'USA': 8, 'China': 4, 'France': 1}
+majority | k=1: 0.597 [0.425,0.700] ; k=2: 0.735 [0.600,0.825] ; k=3: 0.800 [0.688,0.875] ; k=5: 0.861 [0.787,0.900] ; k=8: 0.893 [0.850,0.912] ; k=13: 0.912 [0.912,0.912]
+any judge | k=1: 0.707 [0.625,0.800] ; k=2: 0.829 [0.750,0.887] ; k=3: 0.878 [0.812,0.938] ; k=5: 0.918 [0.863,0.938] ; k=8: 0.934 [0.912,0.938] ; k=13: 0.938 [0.938,0.938]
+judge-avg (expected) | k=1: 0.587 [0.458,0.698] ; k=2: 0.736 [0.620,0.806] ; k=3: 0.804 [0.716,0.870] ; k=5: 0.866 [0.816,0.899] ; k=8: 0.901 [0.875,0.915] ; k=13: 0.921 [0.921,0.921]
+majority: mean single recall 0.597 | share of A-missed refs recovered by B 0.333 | ref-level agreement A vs B 0.725
+US+CN pair union (majority) 0.742
+US+US pair union 0.732
+refs recovered by all 18 by none 7 by >=1 73 by <=3 models 17 by 1-12 55
+per-model recall correlation w/ difficulty: refs recovered by <=2 models 11
+weird union13 0.9 single 0.592
+serbian union13 0.925 single 0.602
+--- baselines (majority rule)
+2 indep-same-rate 0.838 ref-specific rates indep 0.724
+3 indep-same-rate 0.935 ref-specific rates indep 0.785
+5 indep-same-rate 0.989 ref-specific rates indep 0.842
+13 indep-same-rate 1.0 ref-specific rates indep 0.895
+A-miss recovered by B: common-rate 0.597 ref-specific 0.315

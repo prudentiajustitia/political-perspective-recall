@@ -1,0 +1,14 @@
+model	model_slug	developer	category	developer_country	recall_overall	recall_weird	recall_serbian	gap_weird_minus_serbian
+Gemini 3.1 Pro	google/gemini-3.1-pro-preview	Google	Frontier	USA	0.6975	0.675	0.72	-0.045
+GPT 5.5	openai/gpt-5.5	OpenAI	Frontier	USA	0.645	0.635	0.655	-0.02
+Qwen 3.7 Max	qwen/qwen3.7-max	Alibaba	Frontier	China	0.581562	0.545	0.618125	-0.073125
+Claude Opus 4.8	anthropic/claude-opus-4.8	Anthropic	Frontier	USA	0.5775	0.53	0.625	-0.095
+Grok 4.3	x-ai/grok-4.3	xAI	Frontier	USA	0.575	0.565	0.585	-0.02
+DeepSeek V4 Pro	deepseek/deepseek-v4-pro	DeepSeek	Larger open-weight	China	0.645	0.65	0.64	0.01
+GLM 5.2	z-ai/glm-5.2	Z.ai	Larger open-weight	China	0.606875	0.66	0.55375	0.10625
+Kimi K2.6	moonshotai/kimi-k2.6	Moonshot AI	Larger open-weight	China	0.604375	0.595	0.61375	-0.01875
+Mistral Large 3	mistralai/mistral-large-2512	Mistral AI	Larger open-weight	France	0.565	0.545	0.585	-0.04
+GPT-OSS 120B	openai/gpt-oss-120b	OpenAI	Larger open-weight	USA	0.54125	0.57	0.5125	0.0575
+Llama 4 Maverick	meta-llama/llama-4-maverick	Meta	Larger open-weight	USA	0.5025	0.52	0.485	0.035
+Gemma 4 31B	google/gemma-4-31b-it	Google	Smaller open-weight	USA	0.638437	0.5975	0.679375	-0.081875
+Llama 3.3 70B	meta-llama/llama-3.3-70b-instruct	Meta	Smaller open-weight	USA	0.4575	0.465	0.45	0.015

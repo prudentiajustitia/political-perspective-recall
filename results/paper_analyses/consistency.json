@@ -1,0 +1,26 @@
+{
+  "split_half": {
+    "seed": 20261123,
+    "replicates": 5000,
+    "mean_r": 0.8685194503965544,
+    "central95": [
+      0.8172900334264211,
+      0.9078838751171211
+    ]
+  },
+  "disjoint_judges": {
+    "seed": 7,
+    "attempted": 4000,
+    "valid": 4000,
+    "mean_r": 0.8362839805415111,
+    "central95": [
+      0.7662325518114161,
+      0.8890680896633465
+    ]
+  },
+  "us_china_r": 0.8583358326420232,
+  "count_threshold_in_source": ">=0.5",
+  "recovered_by_all": 18,
+  "recovered_by_none": 7,
+  "cells_at_exactly_half": 0
+}
